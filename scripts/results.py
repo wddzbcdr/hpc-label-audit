@@ -542,6 +542,9 @@ _of = _cr["march_august"]["minutes_to_event"] + _cr["september"]["minutes_to_eve
 _of = [v - 15 for v in _of]  # a reading counts as available at the end of its slot
 assert sum(15 <= v <= 90 for v in _of) == len(_of) - 1
 M["CrN"], M["CrMed"] = str(len(_of)), "%.0f" % np.median(_of)
+for _w, _n in (("short", "S"), ("long", "L")):
+    _x = json.load(open(f"results/counter_rule_{_w}.json"))
+    M["Pa" + _n], M["Ps" + _n] = str(_x["march_august"]["timely"]), str(_x["september"]["timely"])
 M["PaRate"] = "%.3f" % _cr["march_august"]["false_rate"]
 M["PaShare"] = "%.0f" % (100 * _cr["march_august"]["timely_isolated"] / _cr["march_august"]["isolated"])
 _ey = json.load(open("results/eye_compare.json"))

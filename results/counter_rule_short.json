@@ -1,0 +1,108 @@
+{
+ "march_august": {
+  "node_days": 133988.69791666666,
+  "events": 3280,
+  "isolated": 1132,
+  "rises": 25,
+  "minutes_to_event": [
+   630,
+   75,
+   75,
+   90,
+   90,
+   105,
+   60,
+   60,
+   45,
+   60,
+   90,
+   45,
+   105,
+   75,
+   60,
+   90,
+   75,
+   60,
+   90,
+   75,
+   60,
+   90,
+   90,
+   45,
+   30
+  ],
+  "alerts": 25,
+  "timely": 22,
+  "timely_isolated": 22,
+  "outcomes": {
+   "0": 3,
+   "1": 22
+  },
+  "false": 3,
+  "false_rate": 0.022389948157163445,
+  "followed_two_hours": 24
+ },
+ "september": {
+  "node_days": 19918.291666666668,
+  "events": 866,
+  "isolated": 126,
+  "rises": 9,
+  "minutes_to_event": [
+   90,
+   60,
+   60,
+   45,
+   90,
+   90,
+   105,
+   90,
+   60
+  ],
+  "alerts": 9,
+  "timely": 8,
+  "timely_isolated": 8,
+  "outcomes": {
+   "0": 1,
+   "1": 8
+  },
+  "false": 1,
+  "false_rate": 0.050205108788195105,
+  "followed_two_hours": 9
+ },
+ "corrected_march_august": {
+  "node_days": 133988.69791666666,
+  "events": 3280,
+  "isolated": 1132,
+  "rises": 1487,
+  "minutes_to_event": null,
+  "alerts": 636,
+  "timely": 21,
+  "timely_isolated": 21,
+  "outcomes": {
+   "0": 612,
+   "1": 21,
+   "4": 3
+  },
+  "false": 612,
+  "false_rate": 4.567549424061342,
+  "followed_two_hours": 31
+ },
+ "xid_march_august": {
+  "node_days": 133988.69791666666,
+  "events": 3280,
+  "isolated": 1132,
+  "rises": 1134,
+  "minutes_to_event": null,
+  "alerts": 948,
+  "timely": 3,
+  "timely_isolated": 3,
+  "outcomes": {
+   "0": 943,
+   "1": 3,
+   "3": 2
+  },
+  "false": 945,
+  "false_rate": 7.052833669506485,
+  "followed_two_hours": 7
+ }
+}

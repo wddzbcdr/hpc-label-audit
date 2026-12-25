@@ -51,7 +51,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | AUC among samples with the same job status | same_status.py | same_status.json | public release |
 | Replay with recent sensor trends | trend1.py to trend4.py | replay_trend.json | public release |
 | Finer raw metrics, 2022 | tarls.py (list of an archive), rawmetrics.py (fetch and reduce), raw_feats.py, raw_model.py, raw_overlap.py | replay_raw.json, replay_raw2.json, raw_overlap2.json | raw Marconi100 months |
-| Retired pages: the rule, and how often counters move | counter_rule.py, raw_counters.py | counter_rule.json, raw_counters.json | raw Marconi100 months |
+| Retired pages: the rule, and how often counters move | counter_rule.py, raw_counters.py | counter_rule.json (_short, _long), raw_counters.json | raw Marconi100 months |
 | Checks followed by the drain flag | check_drain.py | check_drain.json | data/nagios |
 | Plans and outcomes, in time order | | PLAN_LOG.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |

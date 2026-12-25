@@ -2,7 +2,12 @@
 import sys, json, os, calendar
 
 sys.path.insert(0, "scripts")
+import replay_core
 from replay_core import *
+
+# usage: counter_rule.py [short|long]   other lead windows: 15 to 75 or 60 to 120 minutes
+W = sys.argv[1] if len(sys.argv) > 1 else "main"
+replay_core.WIN["main"] = {"main": (2, 6), "short": (1, 5), "long": (4, 8)}[W]
 
 LN = sorted(map(int, json.load(open("work/tarindex.json"))))
 MONTHS = ["22-%02d" % m for m in range(2, 10)]
@@ -79,4 +84,4 @@ for name, counter, a, b in (
         followed_two_hours=int(sum(o is not None and o <= 120 for o in off)),
     )
     print(name, R[name], flush=True)
-json.dump(R, open("work/rep/v3/counter_rule.json", "w"), indent=1)
+json.dump(R, open("work/rep/v3/counter_rule" + ("" if W == "main" else "_" + W) + ".json", "w"), indent=1)
