@@ -47,8 +47,16 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Candidate thresholds, shared hits, silence across blocks | review4_checks.py | review4.json | none needed |
 | Forest trained again with sensors from past rows | strict_rerun.py | strict_rerun.json | public release |
 | Boosting and logistic regression in the rolling test | roll_other.py, roll_other_sum.py | roll_other.json | public release |
+| Events of the replay by type (Table 7) | event_groups.py | event_groups.json | public release, data/nagios |
+| AUC among samples with the same job status | same_status.py | same_status.json | public release |
+| Replay with recent sensor trends | trend1.py to trend4.py | replay_trend.json | public release |
+| Finer raw metrics, 2022 | tarls.py (list of an archive), rawmetrics.py (fetch and reduce), raw_feats.py, raw_model.py, raw_overlap.py | replay_raw.json, replay_raw2.json, raw_overlap2.json | raw Marconi100 months |
+| Retired pages: the rule, and how often counters move | counter_rule.py, raw_counters.py | counter_rule.json, raw_counters.json | raw Marconi100 months |
+| Checks followed by the drain flag | check_drain.py | check_drain.json | data/nagios |
 | Plans and outcomes, in time order | | PLAN_LOG.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |
 | Replay with sensor extremes | replay_x1.py to replay_x4.py, replay_xchance.py | replay_xmain.json, replay_chance_xmain.json, replay_x_days.json | public release |
 | Checks after the read-through | readthrough_a.py, readthrough_b.py, readthrough_c.py | readthrough_a.json, readthrough_b.json, readthrough_c.json | public release |
+
+Scripts that are in no row are helper modules imported by the listed ones, steps between two listed ones, or earlier exploration that is kept so that the log can be followed.

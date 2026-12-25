@@ -1,4 +1,5 @@
 """The replay rules on small hand-made cases."""
+
 import sys
 from pathlib import Path
 

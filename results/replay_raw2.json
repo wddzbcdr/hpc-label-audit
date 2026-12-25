@@ -1,0 +1,286 @@
+{
+ "nd": 46305.947916666664,
+ "val_nd": 21892.0,
+ "events": 2217,
+ "shared": 1907,
+ "A_trees_5": {
+  "alerts": 90,
+  "timely": 0,
+  "isolated": 0,
+  "days": 0,
+  "top_day": 0,
+  "false": 1.9435948090721786,
+  "chance": 0.19,
+  "chance95": [
+   0.0,
+   1.0
+  ],
+  "same_block": 0
+ },
+ "A_trees_50": {
+  "alerts": 482,
+  "timely": 0,
+  "isolated": 0,
+  "days": 0,
+  "top_day": 0,
+  "false": 10.409029977475447,
+  "chance": 1.2566666666666666,
+  "chance95": [
+   0.0,
+   4.0
+  ],
+  "same_block": 0
+ },
+ "A_linear_5": {
+  "alerts": 1749,
+  "timely": 62,
+  "isolated": 1,
+  "days": 2,
+  "top_day": 41,
+  "false": 36.06448145722821,
+  "chance": 4.183333333333334,
+  "chance95": [
+   1.0,
+   8.0
+  ],
+  "same_block": 3
+ },
+ "A_linear_50": {
+  "alerts": 8575,
+  "timely": 165,
+  "isolated": 13,
+  "days": 5,
+  "top_day": 122,
+  "false": 180.43038477553395,
+  "chance": 19.756666666666668,
+  "chance95": [
+   12.0,
+   28.0
+  ],
+  "same_block": 80
+ },
+ "B_trees_5": {
+  "alerts": 772,
+  "timely": 6,
+  "isolated": 1,
+  "days": 3,
+  "top_day": 4,
+  "false": 16.5421513749921,
+  "chance": 1.81,
+  "chance95": [
+   0.0,
+   4.524999999999977
+  ],
+  "same_block": 0
+ },
+ "B_trees_50": {
+  "alerts": 4097,
+  "timely": 28,
+  "isolated": 5,
+  "days": 6,
+  "top_day": 22,
+  "false": 87.69931688491242,
+  "chance": 9.713333333333333,
+  "chance95": [
+   5.0,
+   16.0
+  ],
+  "same_block": 17
+ },
+ "B_linear_5": {
+  "alerts": 6976,
+  "timely": 95,
+  "isolated": 6,
+  "days": 7,
+  "top_day": 64,
+  "false": 147.75639648524276,
+  "chance": 16.463333333333335,
+  "chance95": [
+   9.0,
+   24.0
+  ],
+  "same_block": 8
+ },
+ "B_linear_50": {
+  "alerts": 20188,
+  "timely": 170,
+  "isolated": 7,
+  "days": 8,
+  "top_day": 84,
+  "false": 430.8517781755449,
+  "chance": 47.89,
+  "chance95": [
+   33.475,
+   61.0
+  ],
+  "same_block": 59
+ },
+ "R_trees_5": {
+  "alerts": 226,
+  "timely": 11,
+  "isolated": 8,
+  "days": 5,
+  "top_day": 4,
+  "false": 4.6430320438946495,
+  "chance": 0.4666666666666667,
+  "chance95": [
+   0.0,
+   2.0
+  ],
+  "same_block": 11
+ },
+ "R_trees_50": {
+  "alerts": 1467,
+  "timely": 24,
+  "isolated": 14,
+  "days": 7,
+  "top_day": 10,
+  "false": 31.162303438790598,
+  "chance": 3.4766666666666666,
+  "chance95": [
+   0.0,
+   7.524999999999977
+  ],
+  "same_block": 24
+ },
+ "R_linear_5": {
+  "alerts": 683,
+  "timely": 4,
+  "isolated": 4,
+  "days": 4,
+  "top_day": 1,
+  "false": 14.64174756167708,
+  "chance": 1.57,
+  "chance95": [
+   0.0,
+   4.524999999999977
+  ],
+  "same_block": 2
+ },
+ "R_linear_50": {
+  "alerts": 3053,
+  "timely": 13,
+  "isolated": 11,
+  "days": 10,
+  "top_day": 2,
+  "false": 65.60712255512533,
+  "chance": 7.29,
+  "chance95": [
+   3.0,
+   14.0
+  ],
+  "same_block": 11
+ },
+ "T_trees_5": {
+  "alerts": 307,
+  "timely": 13,
+  "isolated": 8,
+  "days": 5,
+  "top_day": 5,
+  "false": 6.349076376302451,
+  "chance": 0.69,
+  "chance95": [
+   0.0,
+   3.0
+  ],
+  "same_block": 8
+ },
+ "T_trees_50": {
+  "alerts": 2102,
+  "timely": 33,
+  "isolated": 14,
+  "days": 9,
+  "top_day": 11,
+  "false": 44.68108511078153,
+  "chance": 4.736666666666666,
+  "chance95": [
+   1.0,
+   9.0
+  ],
+  "same_block": 33
+ },
+ "T_linear_5": {
+  "alerts": 775,
+  "timely": 4,
+  "isolated": 4,
+  "days": 4,
+  "top_day": 1,
+  "false": 16.650128864384996,
+  "chance": 1.8866666666666667,
+  "chance95": [
+   0.0,
+   5.0
+  ],
+  "same_block": 3
+ },
+ "T_linear_50": {
+  "alerts": 3985,
+  "timely": 9,
+  "isolated": 9,
+  "days": 9,
+  "top_day": 1,
+  "false": 85.86369956523313,
+  "chance": 9.29,
+  "chance95": [
+   4.0,
+   15.0
+  ],
+  "same_block": 8
+ },
+ "C_trees_5": {
+  "alerts": 702,
+  "timely": 14,
+  "isolated": 9,
+  "days": 6,
+  "top_day": 5,
+  "false": 14.857702540462878,
+  "chance": 1.6333333333333333,
+  "chance95": [
+   0.0,
+   5.0
+  ],
+  "same_block": 6
+ },
+ "C_trees_50": {
+  "alerts": 4067,
+  "timely": 36,
+  "isolated": 16,
+  "days": 9,
+  "top_day": 19,
+  "false": 87.02985645067645,
+  "chance": 9.286666666666667,
+  "chance95": [
+   4.0,
+   16.0
+  ],
+  "same_block": 28
+ },
+ "C_linear_5": {
+  "alerts": 495,
+  "timely": 7,
+  "isolated": 7,
+  "days": 7,
+  "top_day": 1,
+  "false": 10.538602964746925,
+  "chance": 1.09,
+  "chance95": [
+   0.0,
+   4.0
+  ],
+  "same_block": 3
+ },
+ "C_linear_50": {
+  "alerts": 2755,
+  "timely": 25,
+  "isolated": 9,
+  "days": 10,
+  "top_day": 12,
+  "false": 58.91251821276559,
+  "chance": 6.536666666666667,
+  "chance95": [
+   2.0,
+   11.0
+  ],
+  "same_block": 22
+ }
+}

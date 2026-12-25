@@ -4,11 +4,12 @@ Checks what a node-anomaly score measures before you report it. One file, needs 
 
 ```python
 import labelaudit as la
-la.describe(df)                  # are the labels concentrated on a few days, or on nodes without a job?
-la.check_jobs(df)                # is the job table complete? (needs `busy` and `power`)
-la.audit(df)                     # detection: all samples / no job / outside machine-wide slots
-la.audit_forecast(df, "1h")      # prediction: all / currently normal nodes / nodes at work
-la.replay_alerts(df, "2022-05-01", budget=5)   # events caught 30 to 90 min ahead, limit fixed before the date
+
+la.describe(df)  # are the labels concentrated on a few days, or on nodes without a job?
+la.check_jobs(df)  # is the job table complete? (needs `busy` and `power`)
+la.audit(df)  # detection: all samples / no job / outside machine-wide slots
+la.audit_forecast(df, "1h")  # prediction: all / currently normal nodes / nodes at work
+la.replay_alerts(df, "2022-05-01", budget=5)  # events caught 30 to 90 min ahead, limit fixed before the date
 ```
 
 `df` has one row per node and time slot: `node`, `time`, `label` (True = anomalous), `score` (higher = more anomalous), and optionally `busy` (True = a job runs on the node).

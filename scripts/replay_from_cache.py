@@ -5,15 +5,16 @@ Usage: python scripts/replay_from_cache.py [results/cache_main.npz] [results/rep
 Written separately from replay_core.py, from the rules in the paper, and compared with the stored counts.
 Slots are 15 minutes. A slot t is known at its end, so an event that starts in slot k comes (k - t - 1) * 15 minutes after an alert at t.
 """
+
 import json
 import sys
 
 import numpy as np
 from numba import njit
 
-LEAD_MIN, LEAD_MAX = 2, 6      # 30 to 90 minutes, in slots
-SILENCE = 4                    # 60 minutes
-TARGETS = (1, 5, 10, 50)       # false alerts per 1,000 node-days on the validation block
+LEAD_MIN, LEAD_MAX = 2, 6  # 30 to 90 minutes, in slots
+SILENCE = 4  # 60 minutes
+TARGETS = (1, 5, 10, 50)  # false alerts per 1,000 node-days on the validation block
 UNMATCHED, TIMELY, LATE, REPEAT, UNKNOWN = range(5)
 
 
@@ -21,7 +22,7 @@ UNMATCHED, TIMELY, LATE, REPEAT, UNKNOWN = range(5)
 def replay(node, slot, start, observed):
     """Outcome of every alert. node and slot are the slots above the threshold, sorted. start marks slots where a new event starts."""
     slots = start.shape[1]
-    seen = {np.int64(-1)}                      # events already counted, as node * slots + slot
+    seen = {np.int64(-1)}  # events already counted, as node * slots + slot
     outcome = np.full(len(node), -1, np.int8)
     quiet_until, last_node = -1, -1
     for i in range(len(node)):
@@ -47,12 +48,15 @@ def replay(node, slot, start, observed):
                     outcome[i] = TIMELY
                 break
             if not observed[a, k]:
-                outcome[i] = UNKNOWN      # an event found later in the window overrides this
+                outcome[i] = UNKNOWN  # an event found later in the window overrides this
     return outcome
 
 
 def count(outcome):
-    return {name: int((outcome == code).sum()) for name, code in (("timely", TIMELY), ("late", LATE), ("unmatched", UNMATCHED), ("open", UNKNOWN))}
+    return {
+        name: int((outcome == code).sum())
+        for name, code in (("timely", TIMELY), ("late", LATE), ("unmatched", UNMATCHED), ("open", UNKNOWN))
+    }
 
 
 def false_alerts(outcome):
@@ -91,7 +95,11 @@ def main(cache="results/cache_main.npz", stored="results/replay_main.json"):
     test = np.isin(block, list(folds))
     node_days = scorable[:, test].sum() / 96
     # events with at least one scorable slot 30 to 90 minutes before the start
-    reach = [(a, k) for a, k in zip(*np.nonzero(start)) if k > LEAD_MAX + 1 and block[k - LEAD_MIN - 1] in folds and scorable[a, k - 1 - LEAD_MAX:k - LEAD_MIN].any()]
+    reach = [
+        (a, k)
+        for a, k in zip(*np.nonzero(start))
+        if k > LEAD_MAX + 1 and block[k - LEAD_MIN - 1] in folds and scorable[a, k - 1 - LEAD_MAX : k - LEAD_MIN].any()
+    ]
     print(f"{node_days:,.0f} node-days, {len(reach):,} new events")
     result = {}
     for s in "ABC":
@@ -105,7 +113,13 @@ def main(cache="results/cache_main.npz", stored="results/replay_main.json"):
                 for k, v in count(replay(n[m], t[m], start, observed)).items():
                     total[k] += v
             result[f"{s}_{target}"] = total
-            print({"A": "job history", "B": "sensors", "C": "both"}[s], "target", target, total, "false per 1,000 node-days %.1f" % ((total["late"] + total["unmatched"]) / node_days * 1000))
+            print(
+                {"A": "job history", "B": "sensors", "C": "both"}[s],
+                "target",
+                target,
+                total,
+                "false per 1,000 node-days %.1f" % ((total["late"] + total["unmatched"]) / node_days * 1000),
+            )
     if stored:
         r = json.load(open(stored))
         assert r["events"] == len(reach)

@@ -1,0 +1,143 @@
+{
+ "A_trees_5": {
+  "timely": 0,
+  "isolated": 0,
+  "after_page": 0,
+  "isolated_slots": 0,
+  "isolated_top_day": 0
+ },
+ "A_trees_50": {
+  "timely": 7,
+  "isolated": 4,
+  "after_page": 0,
+  "isolated_slots": 4,
+  "isolated_top_day": 1
+ },
+ "A_linear_5": {
+  "timely": 1,
+  "isolated": 0,
+  "after_page": 0,
+  "isolated_slots": 0,
+  "isolated_top_day": 0
+ },
+ "A_linear_50": {
+  "timely": 41,
+  "isolated": 1,
+  "after_page": 0,
+  "isolated_slots": 1,
+  "isolated_top_day": 1
+ },
+ "B_trees_5": {
+  "timely": 6,
+  "isolated": 3,
+  "after_page": 0,
+  "isolated_slots": 3,
+  "isolated_top_day": 1
+ },
+ "B_trees_50": {
+  "timely": 26,
+  "isolated": 8,
+  "after_page": 0,
+  "isolated_slots": 7,
+  "isolated_top_day": 2
+ },
+ "B_linear_5": {
+  "timely": 78,
+  "isolated": 8,
+  "after_page": 0,
+  "isolated_slots": 8,
+  "isolated_top_day": 1
+ },
+ "B_linear_50": {
+  "timely": 131,
+  "isolated": 12,
+  "after_page": 0,
+  "isolated_slots": 12,
+  "isolated_top_day": 1
+ },
+ "R_trees_5": {
+  "timely": 1,
+  "isolated": 1,
+  "after_page": 0,
+  "isolated_slots": 1,
+  "isolated_top_day": 1
+ },
+ "R_trees_50": {
+  "timely": 18,
+  "isolated": 12,
+  "after_page": 0,
+  "isolated_slots": 9,
+  "isolated_top_day": 4
+ },
+ "R_linear_5": {
+  "timely": 8,
+  "isolated": 8,
+  "after_page": 4,
+  "isolated_slots": 8,
+  "isolated_top_day": 1
+ },
+ "R_linear_50": {
+  "timely": 31,
+  "isolated": 13,
+  "after_page": 4,
+  "isolated_slots": 12,
+  "isolated_top_day": 2
+ },
+ "T_trees_5": {
+  "timely": 1,
+  "isolated": 1,
+  "after_page": 0,
+  "isolated_slots": 1,
+  "isolated_top_day": 1
+ },
+ "T_trees_50": {
+  "timely": 15,
+  "isolated": 13,
+  "after_page": 0,
+  "isolated_slots": 7,
+  "isolated_top_day": 7
+ },
+ "T_linear_5": {
+  "timely": 17,
+  "isolated": 8,
+  "after_page": 4,
+  "isolated_slots": 8,
+  "isolated_top_day": 1
+ },
+ "T_linear_50": {
+  "timely": 57,
+  "isolated": 14,
+  "after_page": 4,
+  "isolated_slots": 13,
+  "isolated_top_day": 2
+ },
+ "C_trees_5": {
+  "timely": 2,
+  "isolated": 2,
+  "after_page": 0,
+  "isolated_slots": 2,
+  "isolated_top_day": 1
+ },
+ "C_trees_50": {
+  "timely": 7,
+  "isolated": 7,
+  "after_page": 0,
+  "isolated_slots": 4,
+  "isolated_top_day": 5
+ },
+ "C_linear_5": {
+  "timely": 14,
+  "isolated": 9,
+  "after_page": 4,
+  "isolated_slots": 9,
+  "isolated_top_day": 1
+ },
+ "C_linear_50": {
+  "timely": 43,
+  "isolated": 14,
+  "after_page": 4,
+  "isolated_slots": 13,
+  "isolated_top_day": 2
+ },
+ "events_after_page": 18
+}

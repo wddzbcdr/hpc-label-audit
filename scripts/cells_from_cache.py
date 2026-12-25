@@ -5,6 +5,7 @@ Usage: python scripts/cells_from_cache.py [results/cache_pairs.npz] [results/cel
 Each row of the cache holds, for one node, the pairs of an anomalous sample from one week and a normal sample from another, in one of four cells:
 0: neither has a job, 1: only the normal one, 2: only the anomalous one, 3: both. wins_x2 counts a pair twice if the anomalous sample scores higher and once for a tie.
 """
+
 import json
 import sys
 
@@ -31,7 +32,12 @@ def main(cache="results/cache_pairs.npz", stored="results/cells_ci.json", draws=
 
     skill, share, absence = split(np.ones(len(weeks)))
     rng = np.random.default_rng(1)
-    boot = np.array([split(np.bincount(rng.integers(0, len(weeks), len(weeks)), minlength=len(weeks)).astype(float))[1:] for _ in range(draws)])
+    boot = np.array(
+        [
+            split(np.bincount(rng.integers(0, len(weeks), len(weeks)), minlength=len(weeks)).astype(float))[1:]
+            for _ in range(draws)
+        ]
+    )
     ci = np.quantile(boot, [0.025, 0.975], axis=0)
     print(f"{len(nodes)} nodes, {len(weeks)} weeks; mean AUC of the forest {0.5 + skill.sum():.3f}")
     for name, v in zip(("no job / no job", "no job / job", "job / no job", "job / job"), skill):
@@ -40,7 +46,11 @@ def main(cache="results/cache_pairs.npz", stored="results/cells_ci.json", draws=
     print(f"mean AUC of the absence of a job alone: {absence:.3f} [{ci[0, 1]:.3f}, {ci[1, 1]:.3f}]")
     if stored:
         r = json.load(open(stored))
-        assert np.isclose(share, r["ratio"][0]) and np.isclose(absence, r["job_absence"]["mean"][0]) and np.isclose(0.5 + skill.sum(), r["job_absence"]["rf_mean"][0])
+        assert (
+            np.isclose(share, r["ratio"][0])
+            and np.isclose(absence, r["job_absence"]["mean"][0])
+            and np.isclose(0.5 + skill.sum(), r["job_absence"]["rf_mean"][0])
+        )
         print("equal to the stored result (the intervals differ slightly, they come from other random draws)")
 
 

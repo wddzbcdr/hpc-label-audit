@@ -1,0 +1,12462 @@
+[
+{
+"month": "20-05",
+"checks": {
+"alive::ping": {
+"onsets": 119,
+"drained": 0,
+"control": 119,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+119,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 850,
+"drained": 0,
+"control": 849,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+849,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 129,
+"drained": 0,
+"control": 129,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+129,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 997,
+"drained": 0,
+"control": 993,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+148,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+849,
+0
+]
+}
+},
+"isolated": 95,
+"isolated_drained_first": 5,
+"isolated_after": {
+"alive::ping": 71,
+"batchs::client": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"ssh::daemon": 80,
+"sys::gpfs::status": 0
+},
+"isolated_after_any": 82
+},
+{
+"month": "20-06",
+"checks": {
+"alive::ping": {
+"onsets": 94,
+"drained": 0,
+"control": 93,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+93,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 367,
+"drained": 17,
+"control": 346,
+"control_drained": 0,
+"minutes": [
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+367,
+17
+]
+},
+"batchs::manager::state": {
+"onsets": 850,
+"drained": 0,
+"control": 850,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+850,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 856,
+"drained": 0,
+"control": 811,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+854,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 98,
+"drained": 0,
+"control": 97,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+98,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 909,
+"drained": 0,
+"control": 857,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+55,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+854,
+0
+]
+}
+},
+"isolated": 232,
+"isolated_drained_first": 116,
+"isolated_after": {
+"alive::ping": 76,
+"batchs::client": 17,
+"batchs::manager::state": 0,
+"filesys::eurofusion::mount": 24,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"nvidia::configuration": 1,
+"ssh::daemon": 77,
+"sys::gpfs::status": 24
+},
+"isolated_after_any": 107
+},
+{
+"month": "20-07",
+"checks": {
+"alive::ping": {
+"onsets": 629,
+"drained": 2,
+"control": 626,
+"control_drained": 0,
+"minutes": [
+15,
+30
+],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+34,
+2
+],
+"3": [
+61,
+0
+]
+},
+"mass": [
+533,
+0
+]
+},
+"batchs::client": {
+"onsets": 14,
+"drained": 0,
+"control": 14,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+14,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 81,
+"drained": 0,
+"control": 81,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+81,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"globus::gridftp": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 831,
+"drained": 1,
+"control": 828,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+34,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+797,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 389,
+"drained": 0,
+"control": 389,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+382,
+0
+]
+}
+},
+"isolated": 88,
+"isolated_drained_first": 40,
+"isolated_after": {
+"alive::ping": 27,
+"batchs::client": 2,
+"filesys::eurofusion::mount": 2,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"globus::gridftp": 0,
+"nvidia::configuration": 0,
+"ssh::daemon": 25,
+"sys::gpfs::status": 3
+},
+"isolated_after_any": 27
+},
+{
+"month": "20-08",
+"checks": {
+"alive::ping": {
+"onsets": 25,
+"drained": 0,
+"control": 24,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+25,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 1,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 5,
+"drained": 0,
+"control": 5,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"globus::gridftp": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 428,
+"drained": 0,
+"control": 428,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+428,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 433,
+"drained": 5,
+"control": 433,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+5
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+428,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 22,
+"drained": 0,
+"control": 21,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+22,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 1,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 99,
+"isolated_drained_first": 34,
+"isolated_after": {
+"alive::ping": 25,
+"batchs::client": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"globus::gridftp": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 3,
+"nvidia::memory::retirement": 8,
+"ssh::daemon": 22,
+"sys::gpfs::status": 0
+},
+"isolated_after_any": 37
+},
+{
+"month": "20-09",
+"checks": {
+"alive::ping": {
+"onsets": 1512,
+"drained": 14,
+"control": 1509,
+"control_drained": 0,
+"minutes": [
+15,
+45,
+15,
+15,
+15,
+45,
+45,
+15,
+45,
+45,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+29,
+0
+],
+"3": [
+66,
+0
+]
+},
+"mass": [
+1412,
+14
+]
+},
+"batchs::client": {
+"onsets": 178,
+"drained": 13,
+"control": 178,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+13,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+165,
+13
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 598,
+"drained": 13,
+"control": 598,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+52,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+546,
+13
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 363,
+"drained": 2,
+"control": 363,
+"control_drained": 0,
+"minutes": [
+15,
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+361,
+1
+]
+},
+"nvidia::memory::replace": {
+"onsets": 8,
+"drained": 7,
+"control": 8,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+7
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 611,
+"drained": 31,
+"control": 610,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+60,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+16,
+16
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+595,
+15
+]
+},
+"ssh::daemon": {
+"onsets": 1584,
+"drained": 15,
+"control": 1580,
+"control_drained": 0,
+"minutes": [
+45,
+15,
+15,
+15,
+15,
+15,
+45,
+15,
+15,
+45,
+15,
+15,
+15,
+15,
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+39,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1545,
+14
+]
+},
+"sys::gpfs::status": {
+"onsets": 415,
+"drained": 13,
+"control": 415,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+78,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+337,
+13
+]
+}
+},
+"isolated": 181,
+"isolated_drained_first": 29,
+"isolated_after": {
+"alive::ping": 23,
+"batchs::client": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"nvidia::configuration": 1,
+"nvidia::memory::replace": 7,
+"nvidia::memory::retirement": 16,
+"ssh::daemon": 22,
+"sys::gpfs::status": 0
+},
+"isolated_after_any": 41
+},
+{
+"month": "20-10",
+"checks": {
+"alive::ping": {
+"onsets": 879,
+"drained": 0,
+"control": 869,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+31,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+848,
+0
+]
+},
+"batchs::client": {
+"onsets": 136,
+"drained": 0,
+"control": 136,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+136,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 137,
+"drained": 0,
+"control": 137,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+137,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 6,
+"drained": 6,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+6
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 6,
+"drained": 6,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+6
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 880,
+"drained": 0,
+"control": 870,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+32,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+848,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 144,
+"drained": 0,
+"control": 144,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+139,
+0
+]
+}
+},
+"isolated": 72,
+"isolated_drained_first": 9,
+"isolated_after": {
+"alive::ping": 31,
+"batchs::client": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 6,
+"nvidia::memory::retirement": 6,
+"ssh::daemon": 32,
+"sys::gpfs::status": 0
+},
+"isolated_after_any": 38
+},
+{
+"month": "20-11",
+"checks": {
+"alive::ping": {
+"onsets": 16,
+"drained": 2,
+"control": 16,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+16,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 1,
+"drained": 1,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 1,
+"drained": 1,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 6,
+"drained": 3,
+"control": 4,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+3
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 14,
+"drained": 5,
+"control": 12,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+14,
+5
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 19,
+"drained": 2,
+"control": 19,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+19,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 87,
+"drained": 1,
+"control": 87,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+87,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 113,
+"isolated_drained_first": 14,
+"isolated_after": {
+"alive::ping": 13,
+"batchs::client": 1,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 5,
+"nvidia::memory::retirement": 7,
+"ssh::daemon": 14,
+"sys::gpfs::status": 1
+},
+"isolated_after_any": 21
+},
+{
+"month": "20-12",
+"checks": {
+"alive::ping": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 115,
+"drained": 0,
+"control": 115,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+113,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 3,
+"drained": 3,
+"control": 0,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 66,
+"drained": 0,
+"control": 66,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+66,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 24,
+"isolated_drained_first": 18,
+"isolated_after": {
+"alive::ping": 2,
+"batchs::client": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 0,
+"ssh::daemon": 1,
+"sys::gpfs::status": 0
+},
+"isolated_after_any": 3
+},
+{
+"month": "21-01",
+"checks": {
+"alive::ping": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 41,
+"drained": 0,
+"control": 41,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+41,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 852,
+"drained": 0,
+"control": 846,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+850,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 3,
+"drained": 2,
+"control": 2,
+"control_drained": 0,
+"minutes": [
+15,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 11,
+"drained": 8,
+"control": 9,
+"control_drained": 0,
+"minutes": [
+15,
+30,
+15,
+15,
+15,
+15,
+15,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+11,
+8
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 448,
+"drained": 0,
+"control": 395,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+160,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+288,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 609,
+"drained": 0,
+"control": 609,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+609,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 35,
+"isolated_drained_first": 31,
+"isolated_after": {
+"alive::ping": 3,
+"batchs::client": 0,
+"bmc::events": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 3,
+"nvidia::memory::retirement": 8,
+"ssh::daemon": 4,
+"sys::gpfs::status": 0,
+"sys::rvitals": 0
+},
+"isolated_after_any": 12
+},
+{
+"month": "21-02",
+"checks": {
+"alive::ping": {
+"onsets": 40,
+"drained": 0,
+"control": 40,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+19,
+0
+],
+"3": [
+21,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 27,
+"drained": 0,
+"control": 24,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+26,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 845,
+"drained": 0,
+"control": 845,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+845,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 2,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 2,
+"drained": 1,
+"control": 2,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 7,
+"drained": 7,
+"control": 7,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+7
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 18,
+"drained": 0,
+"control": 18,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+18,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 115,
+"drained": 0,
+"control": 115,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+115,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1841,
+"drained": 2,
+"control": 1506,
+"control_drained": 0,
+"minutes": [
+30,
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1012,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+829,
+0
+]
+}
+},
+"isolated": 77,
+"isolated_drained_first": 56,
+"isolated_after": {
+"alive::ping": 17,
+"batchs::client": 0,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 7,
+"ssh::daemon": 18,
+"sys::gpfs::status": 3,
+"sys::rvitals": 3
+},
+"isolated_after_any": 28
+},
+{
+"month": "21-03",
+"checks": {
+"alive::ping": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 2,
+"drained": 1,
+"control": 0,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 3,
+"drained": 2,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 13,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+13,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 34,
+"drained": 0,
+"control": 20,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+34,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 3,
+"isolated_drained_first": 2,
+"isolated_after": {
+"alive::ping": 1,
+"batchs::client": 0,
+"bmc::events": 0,
+"filesys::eurofusion::mount": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 2,
+"ssh::daemon": 1,
+"sys::gpfs::status": 0,
+"sys::rvitals": 0
+},
+"isolated_after_any": 3
+},
+{
+"month": "21-04",
+"checks": {
+"alive::ping": {
+"onsets": 11,
+"drained": 0,
+"control": 7,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+10,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 2,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 5,
+"drained": 2,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 16,
+"drained": 0,
+"control": 15,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+16,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 74,
+"drained": 3,
+"control": 74,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+74,
+3
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 17,
+"isolated_drained_first": 11,
+"isolated_after": {
+"alive::ping": 0,
+"batchs::client": 0,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"memory::phys::total": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 2,
+"ssh::daemon": 1,
+"sys::gpfs::status": 0,
+"sys::rvitals": 2
+},
+"isolated_after_any": 5
+},
+{
+"month": "21-05",
+"checks": {
+"alive::ping": {
+"onsets": 11,
+"drained": 4,
+"control": 11,
+"control_drained": 0,
+"minutes": [
+30,
+30,
+30,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+11,
+4
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 840,
+"drained": 0,
+"control": 839,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+840,
+0
+]
+},
+"bmc::events": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 7,
+"drained": 4,
+"control": 7,
+"control_drained": 0,
+"minutes": [
+30,
+30,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+4
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 2,
+"drained": 2,
+"control": 2,
+"control_drained": 0,
+"minutes": [
+30,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 836,
+"drained": 0,
+"control": 836,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+834,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1,
+"drained": 1,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 6,
+"drained": 6,
+"control": 6,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+6
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 12,
+"drained": 6,
+"control": 12,
+"control_drained": 0,
+"minutes": [
+30,
+30,
+30,
+30,
+30,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+12,
+6
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 122,
+"drained": 4,
+"control": 122,
+"control_drained": 0,
+"minutes": [
+30,
+30,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+122,
+4
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1622,
+"drained": 2,
+"control": 1614,
+"control_drained": 0,
+"minutes": [
+30,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1622,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 89,
+"isolated_drained_first": 12,
+"isolated_after": {
+"alive::ping": 4,
+"batchs::client": 0,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 5,
+"ssh::daemon": 4,
+"sys::gpfs::status": 23,
+"sys::rvitals": 0
+},
+"isolated_after_any": 32
+},
+{
+"month": "21-06",
+"checks": {
+"alive::ping": {
+"onsets": 13,
+"drained": 1,
+"control": 12,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+9,
+0
+],
+"2": [
+4,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 1,
+"drained": 1,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 1,
+"drained": 1,
+"control": 1,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 6,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 2,
+"drained": 2,
+"control": 2,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 9,
+"drained": 7,
+"control": 9,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+9,
+7
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 6,
+"drained": 1,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 356,
+"drained": 2,
+"control": 241,
+"control_drained": 0,
+"minutes": [
+15,
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+243,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+113,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 3335,
+"drained": 21,
+"control": 3253,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+45,
+15,
+15,
+15,
+30,
+15,
+15,
+60,
+15,
+15,
+15,
+15,
+30,
+15,
+15,
+60,
+15,
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2899,
+21
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+436,
+0
+]
+}
+},
+"isolated": 239,
+"isolated_drained_first": 131,
+"isolated_after": {
+"alive::ping": 3,
+"batchs::client": 1,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 2,
+"nvidia::memory::retirement": 7,
+"ssh::daemon": 4,
+"sys::gpfs::status": 4,
+"sys::rvitals": 27
+},
+"isolated_after_any": 41
+},
+{
+"month": "21-07",
+"checks": {
+"alive::ping": {
+"onsets": 364,
+"drained": 1,
+"control": 357,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+11,
+0
+],
+"2": [
+6,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+347,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 5,
+"drained": 5,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+5
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 355,
+"drained": 1,
+"control": 348,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+347,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 3508,
+"drained": 40,
+"control": 3435,
+"control_drained": 1,
+"minutes": [
+45,
+45,
+30,
+15,
+15,
+60,
+45,
+15,
+15,
+15,
+15,
+45,
+15,
+45,
+15,
+15,
+15,
+15,
+15,
+30,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+60,
+15,
+15,
+30,
+15,
+15,
+15,
+15,
+15,
+45,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3508,
+40
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 170,
+"isolated_drained_first": 128,
+"isolated_after": {
+"alive::ping": 6,
+"batchs::client": 0,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 5,
+"ssh::daemon": 8,
+"sys::gpfs::status": 0,
+"sys::rvitals": 48
+},
+"isolated_after_any": 59
+},
+{
+"month": "21-08",
+"checks": {
+"alive::ping": {
+"onsets": 24,
+"drained": 0,
+"control": 24,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+3,
+0
+],
+"2": [
+21,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 7,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+7,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 8,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 3,
+"drained": 3,
+"control": 2,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 21,
+"drained": 0,
+"control": 21,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+21,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 5,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 2357,
+"drained": 59,
+"control": 2244,
+"control_drained": 0,
+"minutes": [
+15,
+30,
+30,
+30,
+30,
+15,
+15,
+30,
+30,
+30,
+15,
+30,
+30,
+30,
+30,
+30,
+30,
+15,
+30,
+15,
+30,
+30,
+15,
+15,
+30,
+15,
+15,
+30,
+30,
+30,
+30,
+30,
+30,
+15,
+15,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+15,
+30,
+30,
+30,
+30,
+60,
+60,
+15,
+30,
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2357,
+59
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 22,
+"drained": 0,
+"control": 22,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+22,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 83,
+"isolated_drained_first": 12,
+"isolated_after": {
+"alive::ping": 21,
+"batchs::client": 0,
+"bmc::events": 0,
+"filesys::eurofusion::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 21,
+"sys::gpfs::status": 0,
+"sys::rvitals": 3,
+"sys::sssd::events": 0
+},
+"isolated_after_any": 24
+},
+{
+"month": "21-09",
+"checks": {
+"alive::ping": {
+"onsets": 20,
+"drained": 1,
+"control": 20,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+18,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 825,
+"drained": 0,
+"control": 825,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+819,
+0
+]
+},
+"bmc::events": {
+"onsets": 840,
+"drained": 0,
+"control": 839,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+839,
+0
+]
+},
+"file::integrity": {
+"onsets": 4,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 7,
+"drained": 0,
+"control": 7,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 7,
+"drained": 0,
+"control": 7,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 6,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+5,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 5,
+"drained": 0,
+"control": 5,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+5,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 10,
+"drained": 5,
+"control": 8,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+5
+],
+"3": [
+5,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 25,
+"drained": 1,
+"control": 25,
+"control_drained": 0,
+"minutes": [
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+25,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 8,
+"drained": 0,
+"control": 8,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 2833,
+"drained": 1,
+"control": 2708,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1171,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1662,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 8,
+"drained": 0,
+"control": 8,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 238,
+"isolated_drained_first": 24,
+"isolated_after": {
+"alive::ping": 17,
+"batchs::client": 6,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 6,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 6,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 5,
+"ssh::daemon": 24,
+"sys::gpfs::status": 7,
+"sys::rvitals": 4,
+"sys::sssd::events": 6
+},
+"isolated_after_any": 31
+},
+{
+"month": "21-10",
+"checks": {
+"alive::ping": {
+"onsets": 1806,
+"drained": 0,
+"control": 1805,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+105,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"batchs::client": {
+"onsets": 1704,
+"drained": 0,
+"control": 1703,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"bmc::events": {
+"onsets": 1697,
+"drained": 0,
+"control": 1696,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1696,
+0
+]
+},
+"file::integrity": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 1704,
+"drained": 0,
+"control": 1703,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 1712,
+"drained": 0,
+"control": 1711,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 1704,
+"drained": 0,
+"control": 1703,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 1704,
+"drained": 0,
+"control": 1703,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"net::ib::status": {
+"onsets": 1704,
+"drained": 0,
+"control": 1703,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 1702,
+"drained": 0,
+"control": 1701,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+14,
+0
+]
+},
+"mass": [
+1687,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1718,
+"drained": 0,
+"control": 1717,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+74,
+0
+]
+},
+"mass": [
+1644,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 1722,
+"drained": 4,
+"control": 1721,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+4
+],
+"3": [
+74,
+0
+]
+},
+"mass": [
+1644,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 1714,
+"drained": 0,
+"control": 1712,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+13,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1701,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 2428,
+"drained": 0,
+"control": 2427,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+527,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1898,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 3320,
+"drained": 0,
+"control": 3226,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1661,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1659,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 1685,
+"drained": 0,
+"control": 1684,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1677,
+0
+]
+}
+},
+"isolated": 54,
+"isolated_drained_first": 6,
+"isolated_after": {
+"alive::ping": 1,
+"batchs::client": 1,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 1,
+"filesys::local::mount": 1,
+"memory::phys::total": 1,
+"net::ib::status": 1,
+"nvidia::configuration": 1,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 5,
+"ssh::daemon": 2,
+"sys::gpfs::status": 8,
+"sys::rvitals": 0,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 13
+},
+{
+"month": "21-11",
+"checks": {
+"alive::ping": {
+"onsets": 516,
+"drained": 0,
+"control": 510,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+6,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+507,
+0
+]
+},
+"batchs::client": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 36,
+"drained": 1,
+"control": 35,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+1
+],
+"3": [
+32,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 832,
+"drained": 0,
+"control": 813,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+830,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 9,
+"drained": 0,
+"control": 9,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+4,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 5,
+"drained": 1,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+1
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 5,
+"drained": 3,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 290,
+"drained": 0,
+"control": 286,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+288,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 21,
+"drained": 0,
+"control": 21,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+20,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1906,
+"drained": 1,
+"control": 1830,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1906,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 328,
+"isolated_drained_first": 69,
+"isolated_after": {
+"alive::ping": 1,
+"batchs::client": 0,
+"bmc::events": 1,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 39,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 1,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 1,
+"sys::gpfs::status": 0,
+"sys::rvitals": 4,
+"sys::sssd::events": 0
+},
+"isolated_after_any": 46
+},
+{
+"month": "21-12",
+"checks": {
+"alive::ping": {
+"onsets": 8,
+"drained": 0,
+"control": 7,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+7,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 10,
+"drained": 0,
+"control": 10,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+10,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 16,
+"drained": 0,
+"control": 16,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+12,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 3,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 6,
+"drained": 3,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 20,
+"drained": 0,
+"control": 20,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+17,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1854,
+"drained": 8,
+"control": 1792,
+"control_drained": 0,
+"minutes": [
+60,
+60,
+60,
+45,
+60,
+60,
+45,
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1854,
+8
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 179,
+"isolated_drained_first": 55,
+"isolated_after": {
+"alive::ping": 1,
+"batchs::client": 1,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 1,
+"filesys::local::mount": 1,
+"memory::phys::total": 1,
+"net::ib::status": 1,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 1,
+"sys::gpfs::status": 2,
+"sys::rvitals": 8,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 15
+},
+{
+"month": "22-01",
+"checks": {
+"alive::ping": {
+"onsets": 1252,
+"drained": 1,
+"control": 1252,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+17,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1233,
+0
+]
+},
+"batchs::client": {
+"onsets": 570,
+"drained": 14,
+"control": 570,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+18,
+0
+]
+},
+"mass": [
+550,
+14
+]
+},
+"bmc::events": {
+"onsets": 79,
+"drained": 1,
+"control": 78,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+11,
+0
+],
+"3": [
+68,
+1
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 5,
+"drained": 0,
+"control": 5,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 372,
+"drained": 14,
+"control": 372,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+18,
+0
+]
+},
+"mass": [
+349,
+14
+]
+},
+"filesys::local::avail": {
+"onsets": 393,
+"drained": 15,
+"control": 393,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+6,
+0
+],
+"2": [
+24,
+1
+],
+"3": [
+14,
+0
+]
+},
+"mass": [
+349,
+14
+]
+},
+"filesys::local::mount": {
+"onsets": 369,
+"drained": 15,
+"control": 369,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+1
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+349,
+14
+]
+},
+"memory::phys::total": {
+"onsets": 370,
+"drained": 15,
+"control": 370,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+4,
+1
+],
+"3": [
+17,
+0
+]
+},
+"mass": [
+349,
+14
+]
+},
+"net::ib::status": {
+"onsets": 373,
+"drained": 15,
+"control": 373,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+1
+],
+"3": [
+17,
+0
+]
+},
+"mass": [
+349,
+14
+]
+},
+"nvidia::configuration": {
+"onsets": 1295,
+"drained": 15,
+"control": 1295,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+12,
+1
+],
+"3": [
+36,
+0
+]
+},
+"mass": [
+1247,
+14
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1074,
+"drained": 15,
+"control": 1074,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+0
+],
+"3": [
+80,
+1
+]
+},
+"mass": [
+989,
+14
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 1076,
+"drained": 17,
+"control": 1076,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+14,
+3
+],
+"3": [
+73,
+0
+]
+},
+"mass": [
+989,
+14
+]
+},
+"ssh::daemon": {
+"onsets": 925,
+"drained": 0,
+"control": 925,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+12,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+913,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 1319,
+"drained": 14,
+"control": 1319,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+305,
+0
+],
+"3": [
+17,
+0
+]
+},
+"mass": [
+997,
+14
+]
+},
+"sys::rvitals": {
+"onsets": 3356,
+"drained": 0,
+"control": 3293,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1676,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1680,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 361,
+"drained": 12,
+"control": 361,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+339,
+12
+]
+}
+},
+"isolated": 149,
+"isolated_drained_first": 59,
+"isolated_after": {
+"alive::ping": 13,
+"batchs::client": 0,
+"bmc::events": 1,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 1,
+"filesys::local::mount": 1,
+"memory::phys::total": 1,
+"net::ib::status": 1,
+"nvidia::configuration": 1,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 9,
+"sys::gpfs::status": 1,
+"sys::rvitals": 1,
+"sys::sssd::events": 0
+},
+"isolated_after_any": 16
+},
+{
+"month": "22-02",
+"checks": {
+"alive::ping": {
+"onsets": 39,
+"drained": 0,
+"control": 39,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+37,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 363,
+"drained": 0,
+"control": 363,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+350,
+0
+]
+},
+"bmc::events": {
+"onsets": 6,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 369,
+"drained": 0,
+"control": 369,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+356,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 375,
+"drained": 0,
+"control": 375,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+12,
+0
+]
+},
+"mass": [
+360,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 354,
+"drained": 0,
+"control": 354,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+341,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 370,
+"drained": 0,
+"control": 370,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+357,
+0
+]
+},
+"net::ib::status": {
+"onsets": 355,
+"drained": 0,
+"control": 355,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+342,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 452,
+"drained": 14,
+"control": 433,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+32,
+0
+]
+},
+"mass": [
+418,
+14
+]
+},
+"nvidia::memory::replace": {
+"onsets": 610,
+"drained": 14,
+"control": 591,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+32,
+0
+]
+},
+"mass": [
+576,
+14
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 619,
+"drained": 17,
+"control": 600,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+32,
+0
+]
+},
+"mass": [
+584,
+14
+]
+},
+"ssh::daemon": {
+"onsets": 16,
+"drained": 0,
+"control": 16,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+16,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 366,
+"drained": 0,
+"control": 365,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+351,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 2159,
+"drained": 14,
+"control": 2121,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1322,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+837,
+14
+]
+},
+"sys::sssd::events": {
+"onsets": 367,
+"drained": 0,
+"control": 367,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+352,
+0
+]
+}
+},
+"isolated": 134,
+"isolated_drained_first": 21,
+"isolated_after": {
+"alive::ping": 6,
+"batchs::client": 0,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 14,
+"nvidia::memory::replace": 16,
+"nvidia::memory::retirement": 17,
+"ssh::daemon": 5,
+"sys::gpfs::status": 0,
+"sys::rvitals": 14,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 26
+},
+{
+"month": "22-03",
+"checks": {
+"alive::ping": {
+"onsets": 319,
+"drained": 0,
+"control": 299,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+9,
+0
+],
+"2": [
+19,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+291,
+0
+]
+},
+"batchs::client": {
+"onsets": 189,
+"drained": 0,
+"control": 188,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+7,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"bmc::events": {
+"onsets": 831,
+"drained": 0,
+"control": 831,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+0
+],
+"3": [
+6,
+0
+]
+},
+"mass": [
+817,
+0
+]
+},
+"dev::raid::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 192,
+"drained": 0,
+"control": 191,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+9,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 193,
+"drained": 0,
+"control": 192,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+8,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 193,
+"drained": 0,
+"control": 192,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+10,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"firewalld::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 191,
+"drained": 0,
+"control": 190,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+9,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"net::ib::status": {
+"onsets": 189,
+"drained": 0,
+"control": 188,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+6,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 1003,
+"drained": 0,
+"control": 995,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+13,
+0
+]
+},
+"mass": [
+983,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1507,
+"drained": 0,
+"control": 1487,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1504,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 1512,
+"drained": 5,
+"control": 1492,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+5,
+5
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+1504,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 170,
+"drained": 0,
+"control": 170,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+162,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 268,
+"drained": 0,
+"control": 266,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+78,
+0
+],
+"3": [
+8,
+0
+]
+},
+"mass": [
+182,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 2051,
+"drained": 0,
+"control": 2033,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+384,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1667,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 190,
+"drained": 0,
+"control": 189,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+8,
+0
+]
+},
+"mass": [
+182,
+0
+]
+}
+},
+"isolated": 237,
+"isolated_drained_first": 35,
+"isolated_after": {
+"alive::ping": 7,
+"batchs::client": 1,
+"bmc::events": 0,
+"dev::raid::status": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 1,
+"filesys::local::mount": 1,
+"firewalld::status": 0,
+"memory::phys::total": 1,
+"net::ib::status": 1,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 5,
+"ssh::daemon": 8,
+"sys::gpfs::status": 1,
+"sys::rvitals": 0,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 13
+},
+{
+"month": "22-04",
+"checks": {
+"alive::ping": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+3,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+4,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 2,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 3,
+"drained": 2,
+"control": 3,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+2
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 354,
+"drained": 0,
+"control": 341,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+354,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 385,
+"isolated_drained_first": 7,
+"isolated_after": {
+"alive::ping": 1,
+"batchs::client": 2,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 2,
+"filesys::local::avail": 1,
+"filesys::local::mount": 1,
+"memory::phys::total": 2,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 1,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 3,
+"sys::gpfs::status": 2,
+"sys::rvitals": 1,
+"sys::sssd::events": 2
+},
+"isolated_after_any": 6
+},
+{
+"month": "22-05",
+"checks": {
+"alive::ping": {
+"onsets": 648,
+"drained": 0,
+"control": 648,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+4,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+643,
+0
+]
+},
+"batchs::client": {
+"onsets": 13,
+"drained": 0,
+"control": 13,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 6,
+"drained": 0,
+"control": 6,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 13,
+"drained": 0,
+"control": 13,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 16,
+"drained": 0,
+"control": 16,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+10,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 11,
+"drained": 0,
+"control": 11,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 12,
+"drained": 0,
+"control": 12,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 11,
+"drained": 0,
+"control": 11,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 13,
+"drained": 0,
+"control": 13,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 12,
+"drained": 0,
+"control": 11,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+12,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 18,
+"drained": 6,
+"control": 17,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+6
+],
+"3": [
+12,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 137,
+"drained": 0,
+"control": 137,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+134,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 18,
+"drained": 0,
+"control": 18,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+7,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 449,
+"drained": 0,
+"control": 445,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+449,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 12,
+"drained": 0,
+"control": 12,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+11,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 109,
+"isolated_drained_first": 28,
+"isolated_after": {
+"alive::ping": 4,
+"batchs::client": 1,
+"bmc::events": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 1,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 1,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 6,
+"ssh::daemon": 3,
+"sys::gpfs::status": 1,
+"sys::rvitals": 0,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 10
+},
+{
+"month": "22-06",
+"checks": {
+"alive::ping": {
+"onsets": 39,
+"drained": 30,
+"control": 38,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+3,
+0
+],
+"2": [
+36,
+30
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 9,
+"drained": 3,
+"control": 9,
+"control_drained": 0,
+"minutes": [
+60,
+60,
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+3
+],
+"3": [
+3,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 2468,
+"drained": 845,
+"control": 2445,
+"control_drained": 0,
+"minutes": [
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+30,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45,
+45
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+12,
+4
+],
+"3": [
+24,
+0
+]
+},
+"mass": [
+2432,
+841
+]
+},
+"nvidia::memory::replace": {
+"onsets": 6,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+6,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 9,
+"drained": 3,
+"control": 3,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+3
+],
+"3": [
+6,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 90,
+"drained": 82,
+"control": 90,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+90,
+82
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1321,
+"drained": 23,
+"control": 1283,
+"control_drained": 1,
+"minutes": [
+15,
+15,
+15,
+30,
+15,
+45,
+30,
+15,
+30,
+15,
+30,
+45,
+45,
+45,
+45,
+30,
+60,
+60,
+30,
+30,
+60,
+45,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+577,
+23
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+744,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 215,
+"isolated_drained_first": 31,
+"isolated_after": {
+"alive::ping": 6,
+"batchs::client": 0,
+"bmc::events": 4,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 4,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 3,
+"ssh::daemon": 8,
+"sys::gpfs::status": 0,
+"sys::rvitals": 6,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 19
+},
+{
+"month": "22-07",
+"checks": {
+"alive::ping": {
+"onsets": 1445,
+"drained": 0,
+"control": 1445,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1438,
+0
+]
+},
+"batchs::client": {
+"onsets": 930,
+"drained": 0,
+"control": 930,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+59,
+0
+],
+"3": [
+35,
+0
+]
+},
+"mass": [
+836,
+0
+]
+},
+"bmc::events": {
+"onsets": 841,
+"drained": 0,
+"control": 837,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+8,
+0
+],
+"3": [
+23,
+0
+]
+},
+"mass": [
+810,
+0
+]
+},
+"dev::raid::status": {
+"onsets": 0,
+"drained": 0,
+"control": 0,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 931,
+"drained": 0,
+"control": 931,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+61,
+0
+],
+"3": [
+34,
+0
+]
+},
+"mass": [
+836,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 872,
+"drained": 0,
+"control": 872,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+35,
+0
+]
+},
+"mass": [
+836,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 871,
+"drained": 0,
+"control": 871,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+35,
+0
+]
+},
+"mass": [
+836,
+0
+]
+},
+"firewalld::status": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 929,
+"drained": 0,
+"control": 929,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+54,
+0
+],
+"3": [
+40,
+0
+]
+},
+"mass": [
+835,
+0
+]
+},
+"net::ib::status": {
+"onsets": 871,
+"drained": 0,
+"control": 871,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+36,
+0
+]
+},
+"mass": [
+835,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 1263,
+"drained": 0,
+"control": 1259,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+1255,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 807,
+"drained": 0,
+"control": 807,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+805,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 813,
+"drained": 6,
+"control": 813,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+6
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+805,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 1021,
+"drained": 0,
+"control": 1021,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+15,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1006,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 1526,
+"drained": 0,
+"control": 1526,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+85,
+0
+],
+"3": [
+44,
+0
+]
+},
+"mass": [
+1397,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1781,
+"drained": 0,
+"control": 1749,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+494,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+1287,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 921,
+"drained": 0,
+"control": 921,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+59,
+0
+],
+"3": [
+39,
+0
+]
+},
+"mass": [
+823,
+0
+]
+}
+},
+"isolated": 197,
+"isolated_drained_first": 20,
+"isolated_after": {
+"alive::ping": 2,
+"batchs::client": 0,
+"bmc::events": 0,
+"dev::raid::status": 0,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"firewalld::status": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 6,
+"ssh::daemon": 6,
+"sys::gpfs::status": 0,
+"sys::rvitals": 0,
+"sys::sssd::events": 1
+},
+"isolated_after_any": 13
+},
+{
+"month": "22-08",
+"checks": {
+"alive::ping": {
+"onsets": 92,
+"drained": 1,
+"control": 92,
+"control_drained": 0,
+"minutes": [
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+92,
+1
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 51,
+"drained": 1,
+"control": 51,
+"control_drained": 0,
+"minutes": [
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+21,
+1
+],
+"3": [
+30,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 1,
+"drained": 0,
+"control": 1,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+1,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 39,
+"drained": 0,
+"control": 7,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+24,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 5,
+"drained": 1,
+"control": 5,
+"control_drained": 0,
+"minutes": [
+60
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+1
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 4,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+4,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 6,
+"drained": 2,
+"control": 6,
+"control_drained": 0,
+"minutes": [
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+2
+],
+"3": [
+4,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 18,
+"drained": 0,
+"control": 18,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+18,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 15,
+"drained": 0,
+"control": 4,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 2126,
+"drained": 9,
+"control": 2087,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+60,
+15,
+60,
+15,
+60,
+15,
+30
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2126,
+9
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 16,
+"drained": 0,
+"control": 5,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+15,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 163,
+"isolated_drained_first": 34,
+"isolated_after": {
+"alive::ping": 7,
+"batchs::client": 2,
+"bmc::events": 3,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 2,
+"filesys::local::avail": 2,
+"filesys::local::mount": 2,
+"memory::phys::total": 2,
+"net::ib::status": 2,
+"nvidia::configuration": 3,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 2,
+"ssh::daemon": 18,
+"sys::gpfs::status": 2,
+"sys::rvitals": 11,
+"sys::sssd::events": 2
+},
+"isolated_after_any": 35
+},
+{
+"month": "22-09",
+"checks": {
+"alive::ping": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+3,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"batchs::client": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"bmc::events": {
+"onsets": 11,
+"drained": 0,
+"control": 11,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+9,
+0
+],
+"3": [
+2,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"file::integrity": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+2,
+0
+],
+"2": [
+0,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::eurofusion::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::avail": {
+"onsets": 8,
+"drained": 0,
+"control": 8,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+5,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"filesys::local::mount": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"memory::phys::total": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"net::ib::status": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"nvidia::configuration": {
+"onsets": 647,
+"drained": 0,
+"control": 647,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+4,
+0
+]
+},
+"mass": [
+642,
+0
+]
+},
+"nvidia::memory::replace": {
+"onsets": 426,
+"drained": 0,
+"control": 426,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+424,
+0
+]
+},
+"nvidia::memory::retirement": {
+"onsets": 434,
+"drained": 9,
+"control": 434,
+"control_drained": 0,
+"minutes": [
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+9,
+9
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+424,
+0
+]
+},
+"ssh::daemon": {
+"onsets": 6,
+"drained": 0,
+"control": 5,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+6,
+0
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::gpfs::status": {
+"onsets": 2,
+"drained": 0,
+"control": 2,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+1,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+},
+"sys::rvitals": {
+"onsets": 1698,
+"drained": 2,
+"control": 1606,
+"control_drained": 0,
+"minutes": [
+30,
+15
+],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+976,
+2
+],
+"3": [
+0,
+0
+]
+},
+"mass": [
+722,
+0
+]
+},
+"sys::sssd::events": {
+"onsets": 3,
+"drained": 0,
+"control": 3,
+"control_drained": 0,
+"minutes": [],
+"levels": {
+"1": [
+0,
+0
+],
+"2": [
+2,
+0
+],
+"3": [
+1,
+0
+]
+},
+"mass": [
+0,
+0
+]
+}
+},
+"isolated": 151,
+"isolated_drained_first": 41,
+"isolated_after": {
+"alive::ping": 3,
+"batchs::client": 0,
+"bmc::events": 1,
+"file::integrity": 0,
+"filesys::eurofusion::mount": 0,
+"filesys::local::avail": 0,
+"filesys::local::mount": 0,
+"memory::phys::total": 0,
+"net::ib::status": 0,
+"nvidia::configuration": 0,
+"nvidia::memory::replace": 0,
+"nvidia::memory::retirement": 9,
+"ssh::daemon": 4,
+"sys::gpfs::status": 0,
+"sys::rvitals": 4,
+"sys::sssd::events": 0
+},
+"isolated_after_any": 18
+}
+]

@@ -1,0 +1,45 @@
+{
+ "nodes": 846,
+ "events": 3432,
+ "isolated": 1118,
+ "ecc_sbe_volatile_total": {
+  "nodes_moved": 53,
+  "slots_moved": 1487,
+  "events_before": 28,
+  "isolated_before": 26,
+  "share_isolated": 0.023255813953488372,
+  "share_slots": 0.0015717277149075463
+ },
+ "ecc_dbe_volatile_total": {
+  "nodes_moved": 2,
+  "slots_moved": 3,
+  "events_before": 2,
+  "isolated_before": 2,
+  "share_isolated": 0.0017889087656529517,
+  "share_slots": 3.498429399556788e-06
+ },
+ "retired_pages_sbe": {
+  "nodes_moved": 22,
+  "slots_moved": 22,
+  "events_before": 22,
+  "isolated_before": 22,
+  "share_isolated": 0.01967799642218247,
+  "share_slots": 1.8191832877695298e-05
+ },
+ "retired_pages_dbe": {
+  "nodes_moved": 2,
+  "slots_moved": 3,
+  "events_before": 2,
+  "isolated_before": 2,
+  "share_isolated": 0.0017889087656529517,
+  "share_slots": 3.498429399556788e-06
+ },
+ "xid_errors": {
+  "nodes_moved": 463,
+  "slots_moved": 1134,
+  "events_before": 48,
+  "isolated_before": 37,
+  "share_isolated": 0.03309481216457961,
+  "share_slots": 0.006712941817620656
+ }
+}

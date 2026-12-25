@@ -1,5 +1,6 @@
 """Rebuild job occupancy from the raw job tables job by job (no code shared with occ.py) and compare it with occ.npy.
 A node is busy in every 15-minute slot that overlaps one of its recorded jobs."""
+
 import ast, glob, json
 import numpy as np
 import pandas as pd

@@ -11,6 +11,7 @@ Four functions:
 AUCs are medians over nodes. The intervals resample whole weeks for all nodes at once, because nodes
 fail together. block=None resamples nodes instead, which is faster but usually too narrow.
 """
+
 import numpy as np
 import pandas as pd
 
@@ -147,8 +148,14 @@ def audit(df, share=0.10, boot=200, seed=0, block="7D"):
         scores["no job (baseline)"] = ~df["busy"]
         scopes["no job"] = ~df["busy"]
         scopes["no job, not shared"] = ~df["busy"] & ~sh
-    return _table([[n, k, *_score(df, y, s, m, boot, rng, block)] for n, s in scores.items() for k, m in scopes.items()
-                   if not (n.startswith("no job") and k.startswith("no job"))])
+    return _table(
+        [
+            [n, k, *_score(df, y, s, m, boot, rng, block)]
+            for n, s in scores.items()
+            for k, m in scopes.items()
+            if not (n.startswith("no job") and k.startswith("no job"))
+        ]
+    )
 
 
 def audit_forecast(df, horizon, share=0.10, boot=200, seed=0, block="7D"):
@@ -168,8 +175,14 @@ def audit_forecast(df, horizon, share=0.10, boot=200, seed=0, block="7D"):
         scores["no job (baseline)"] = ~df["busy"]
         scopes["now normal, busy"] = normal & df["busy"]
         scopes["now normal, busy, not shared"] = normal & df["busy"] & ~to_shared
-    return _table([[n, k, *_score(df, y, s, m, boot, rng, block)] for n, s in scores.items() for k, m in scopes.items()
-                   if not (n.startswith("current") and k != "all") and not (n.startswith("no job") and "busy" in k)])
+    return _table(
+        [
+            [n, k, *_score(df, y, s, m, boot, rng, block)]
+            for n, s in scores.items()
+            for k, m in scopes.items()
+            if not (n.startswith("current") and k != "all") and not (n.startswith("no job") and "busy" in k)
+        ]
+    )
 
 
 def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min", clean="6h", boot=200, seed=0):
@@ -200,7 +213,7 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
     # rows since the last anomaly or gap, counted within the node
     new = np.r_[True, np.diff(key) != 1]
     start = np.maximum.accumulate(np.where(new | y, np.arange(len(key)) + y, 0))
-    run = np.arange(len(key)) - start + 1                       # normal slots in a row, this one included
+    run = np.arange(len(key)) - start + 1  # normal slots in a row, this one included
     ready = ~y & (run >= c) & df["score"].notna().to_numpy()
     if "busy" in df:
         ready &= df["busy"].to_numpy()
@@ -222,9 +235,9 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
             i = np.searchsorted(events, k + 1)
             gap = events[i] - k - 1 if i < len(events) else width
             if lo <= gap <= hi:
-                hit.add(events[i])                              # a repeat for the same event is not false
+                hit.add(events[i])  # a repeat for the same event is not false
             elif gap > hi and np.searchsorted(key, k + hi + 2) - np.searchsorted(key, k + 1) <= hi:
-                unknown += 1                                    # a slot of the window was not seen
+                unknown += 1  # a slot of the window was not seen
             else:
                 false += 1
         return hit, sent, false, unknown, raised
@@ -237,18 +250,18 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         raise ValueError("no slot can be scored before limit_until")
     deepest = max(int(min(len(levels) - 1, 60 * allowed)), 1) if len(levels) > 1 else 0
     tries = np.unique(np.r_[0, np.round(np.geomspace(1, deepest, 400)).astype(int)]) if deepest else np.array([0])
-    a = max(m for m in tries if run_alerts(fit, levels[m])[2] <= allowed)       # score > levels[0] raises no alert
+    a = max(m for m in tries if run_alerts(fit, levels[m])[2] <= allowed)  # score > levels[0] raises no alert
     hit, sent, false, unknown, raised = run_alerts(test, levels[a])
     k = key[test]
     i = np.searchsorted(events, k + 1 + lo)
-    after = np.r_[events, np.iinfo(np.int64).max][i]           # first event a timely alert could meet; none left: never
+    after = np.r_[events, np.iinfo(np.int64).max][i]  # first event a timely alert could meet; none left: never
     e = np.where(after <= k + 1 + hi, i, -1)
     reachable = np.unique(e[e >= 0])
     rng = np.random.default_rng(seed)
 
     def random_hits():
         order, n = rng.permutation(len(k)), sent
-        for _ in range(6):                                      # silence drops some alerts: take more slots until the number fits
+        for _ in range(6):  # silence drops some alerts: take more slots until the number fits
             got = follow(np.sort(k[order[:n]]))
             if got[1] == sent or (n >= len(k) and got[1] < sent):
                 break
@@ -256,11 +269,17 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         return len(got[0])
 
     chance = [random_hits() for _ in range(boot)] if sent else [0]
-    def same_times():                                           # each alert keeps its slot, its node is drawn among those ready then
-        at, ahead = np.asarray(raised, int) % width, np.where(e >= 0, events[np.maximum(e, 0)] if len(events) else -1, -1)
-        slots = k % width; order = np.argsort(slots, kind="stable"); quiet_until, taken, total = {}, set(), 0.0
+
+    def same_times():  # each alert keeps its slot, its node is drawn among those ready then
+        at, ahead = (
+            np.asarray(raised, int) % width,
+            np.where(e >= 0, events[np.maximum(e, 0)] if len(events) else -1, -1),
+        )
+        slots = k % width
+        order = np.argsort(slots, kind="stable")
+        quiet_until, taken, total = {}, set(), 0.0
         for t in np.unique(at):
-            here = order[np.searchsorted(slots[order], t):np.searchsorted(slots[order], t, "right")]
+            here = order[np.searchsorted(slots[order], t) : np.searchsorted(slots[order], t, "right")]
             free = np.array([quiet_until.get(x // width, -1) <= t for x in k[here]])
             good = np.array([x >= 0 and x not in taken for x in ahead[here]])
             batch = np.asarray(raised, int)[at == t]
@@ -270,7 +289,18 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         return total
 
     day = {int((x % width) * step / pd.Timedelta("1D")) for x in hit}
-    return pd.Series({"node_days": days(test), "events": len(reachable), "alerts": sent, "in_time": len(hit), "unknown": unknown,
-                      "days_with_hits": len(day), "recall": len(hit) / len(reachable) if len(reachable) else np.nan,
-                      "false_per_1000_node_days": 1000 * false / max(days(test), 1e-9),
-                      "chance": float(np.mean(chance)), "chance_same_times": same_times(), "limit": levels[a]})
+    return pd.Series(
+        {
+            "node_days": days(test),
+            "events": len(reachable),
+            "alerts": sent,
+            "in_time": len(hit),
+            "unknown": unknown,
+            "days_with_hits": len(day),
+            "recall": len(hit) / len(reachable) if len(reachable) else np.nan,
+            "false_per_1000_node_days": 1000 * false / max(days(test), 1e-9),
+            "chance": float(np.mean(chance)),
+            "chance_same_times": same_times(),
+            "limit": levels[a],
+        }
+    )
