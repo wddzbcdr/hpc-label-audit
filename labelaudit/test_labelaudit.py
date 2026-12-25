@@ -132,3 +132,18 @@ def test_replay_ignores_gaps_repeats_and_nodes_without_a_job():
     d2 = d.copy(); k = d2.index[(d2.score > 4)] + 1; d2.loc[k, "score"] += 5            # a second alert for the same event
     assert la.replay_alerts(d2, HALF, 5).in_time == 20 and la.replay_alerts(d2, HALF, 5, quiet="15min").in_time == 20
     d["busy"] = d.node > 4; assert la.replay_alerts(d, HALF, 5).events == 15
+
+
+def test_replay_tries_every_candidate_because_a_lower_limit_can_give_fewer_false_alerts():
+    d = warned(3); d["score"] = 0.0; t0 = d.time.min(); at = lambda n, k, v: d.__setitem__("score", d.score.where(~((d.node == n) & (d.time == t0 + k * pd.Timedelta("15min"))), v))
+    for n in range(20): at(n, 500 + 31 * n - 1, .9); at(n, 500 + 31 * n - 4, .6)     # .9 alone is late and false; .6 comes in time and silences it
+    x = la.replay_alerts(d, HALF, 1); assert x.limit < .6
+    for n in range(20): at(n, 2000 + 31 * n - 4, .6)
+    assert la.replay_alerts(d, HALF, 1).in_time == 20
+
+
+def test_replay_lists_alerts_with_an_unknown_outcome():
+    d = warned(3); t0 = d.time.min(); k = 2900
+    d.loc[(d.node == 0) & (d.time == t0 + k * pd.Timedelta("15min")), "score"] = 9
+    x = la.replay_alerts(d, HALF, 5); hole = d[~((d.node == 0) & (d.time == t0 + (k + 2) * pd.Timedelta("15min")))]; y = la.replay_alerts(hole, HALF, 5)
+    assert x.unknown == 0 and y.unknown == 1 and y.in_time == x.in_time == 20

@@ -177,9 +177,13 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
 
     A slot is scored if the node was seen and normal during the last `clean` hours. An event is the first
     anomalous slot after such a period. A reading counts as available when its slot ends. An alert is in
-    time if an event starts between the two `lead` values later; each event counts once. Everything else is
-    false. The limit is the lowest score that keeps false alerts within `budget` per 1,000 node-days before
-    `limit_until`; it is then frozen for the time after it. `chance` places as many alerts at random.
+    time if an event starts between the two `lead` values later; each event counts once. An alert is false
+    if every slot up to the end of the lead window was seen and no such event starts, or if the event comes
+    too soon. With a slot missing and no event seen, its outcome is `unknown`. The limit is the lowest of up
+    to 400 fixed candidates that keeps false alerts within `budget` per 1,000 node-days before `limit_until`;
+    it is then frozen. Every candidate is replayed, because a lower limit can give fewer false alerts: an
+    earlier alert may silence a false one. `chance` gives the same slots random scores and raises about as
+    many alerts under the same rules.
     """
     df = _prepare(df, ["node", "time", "label", "score"])
     step = df.groupby("node")["time"].diff().min()
@@ -200,15 +204,15 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         ready &= df["busy"].to_numpy()
     before = np.r_[0, run[:-1]]
     events = key[y & ~new & (before >= c)]
-    last = np.zeros(node.max() + 1, int)
-    np.maximum.at(last, node, slot)
-    ready &= slot + hi + 1 <= last[node]                        # the whole lead window must be observed
     score = df["score"].to_numpy(float)
 
     def run_alerts(mask, limit):
-        hit, sent, false = set(), 0, 0
+        return follow(key[mask & (score > limit)])
+
+    def follow(alerts):
+        hit, sent, false, unknown = set(), 0, 0, 0
         quiet_until = -1
-        for k in key[mask & (score > limit)]:
+        for k in alerts:
             if k < quiet_until:
                 continue
             quiet_until, sent = k + q, sent + 1
@@ -216,27 +220,40 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
             gap = events[i] - k - 1 if i < len(events) else width
             if lo <= gap <= hi:
                 hit.add(events[i])                              # a repeat for the same event is not false
+            elif gap > hi and np.searchsorted(key, k + hi + 2) - np.searchsorted(key, k + 1) <= hi:
+                unknown += 1                                    # a slot of the window was not seen
             else:
                 false += 1
-        return hit, sent, false
+        return hit, sent, false, unknown
 
     fit, test = ready & (slot + hi + 1 < cut), ready & (slot >= cut)
     days = lambda m: m.sum() * (step / pd.Timedelta("1D"))
     allowed = budget * days(fit) / 1000
     levels = np.unique(score[fit])[::-1]
-    a, b = 0, len(levels) - 1                                   # score > levels[0] raises no alert
-    while a < b:
-        m = (a + b + 1) // 2
-        a, b = (m, b) if run_alerts(fit, levels[m])[2] <= allowed else (a, m - 1)
-    hit, sent, false = run_alerts(test, levels[a])
+    if not len(levels):
+        raise ValueError("no slot can be scored before limit_until")
+    deepest = max(int(min(len(levels) - 1, 60 * allowed)), 1) if len(levels) > 1 else 0
+    tries = np.unique(np.r_[0, np.round(np.geomspace(1, deepest, 400)).astype(int)]) if deepest else np.array([0])
+    a = max(m for m in tries if run_alerts(fit, levels[m])[2] <= allowed)       # score > levels[0] raises no alert
+    hit, sent, false, unknown = run_alerts(test, levels[a])
     k = key[test]
     i = np.searchsorted(events, k + 1 + lo)
     e = np.where((i < len(events)) & (events[np.minimum(i, len(events) - 1)] <= k + 1 + hi), i, -1)
     reachable = np.unique(e[e >= 0])
     rng = np.random.default_rng(seed)
-    chance = [len(np.unique(p[p >= 0])) for p in (rng.choice(e, sent) for _ in range(boot))] if sent else [0]
+
+    def random_hits():
+        order, n = rng.permutation(len(k)), sent
+        for _ in range(6):                                      # silence drops some alerts: take more slots until the number fits
+            got = follow(np.sort(k[order[:n]]))
+            if got[1] == sent or (n >= len(k) and got[1] < sent):
+                break
+            n = int(np.clip(n + sent - got[1], 1, len(k)))
+        return len(got[0])
+
+    chance = [random_hits() for _ in range(boot)] if sent else [0]
     day = {int((x % width) * step / pd.Timedelta("1D")) for x in hit}
-    return pd.Series({"node_days": days(test), "events": len(reachable), "alerts": sent, "in_time": len(hit),
+    return pd.Series({"node_days": days(test), "events": len(reachable), "alerts": sent, "in_time": len(hit), "unknown": unknown,
                       "days_with_hits": len(day), "recall": len(hit) / max(len(reachable), 1),
                       "false_per_1000_node_days": 1000 * false / max(days(test), 1e-9),
                       "chance": float(np.mean(chance)), "limit": levels[a]})
