@@ -189,6 +189,10 @@ _ro3=json.load(open('results/roll_other.json'));assert _ro3['nodes']==846 and _r
 for _k,_K in(('gb','Gb'),('lr','Lr')):
     for _e,_E in(('all','All'),('idle','Idle'),('iso','Iso'),('drop','Diff')):_v=_ro3[f'{_k}_{_e}'];M['Ro'+_K+_E]='%.2f'%_v[0];M['Ro'+_K+_E+'CI']='[%.2f, %.2f]'%tuple(_v[1:3])
     M['Ro'+_K+'Share']='%.0f'%(100*_ro3[_k+'_share'])
+_wk=json.load(open('results/replay_weeks.json'));_pc=lambda v:('%.2f'%v).replace('-','$-$');assert all(_wk['kept'][f'{x}_{b}']['timely']==json.load(open('results/replay_main.json'))[f'{x}_{b}']['timely'] for x in'ABC' for b in(5,50)) and all(_wk[m][f'diff_{b}'][1]<0<_wk[m][f'diff_{b}'][2] for m in('all','prev') for b in(5,50))
+for _m,_mn in(('all','Wa'),('prev','Wp')):
+    _x=_wk[_m];M.update({_mn+'Wk':str(_x['weeks']),_mn+'Ev':'{:,}'.format(_x['events']).replace(',','{,}'),_mn+'X':'%.1f'%_x['B_5']['chance'],_mn+'F':'%.0f'%_x['B_5']['false'],_mn+'XF':'%.0f'%_x['B_50']['chance'],_mn+'XFCI':'%.0f to %.0f'%tuple(_x['B_50']['chance95'])})
+    for _s in'ABC':M[_mn+_s]=str(_x[f'{_s}_5']['timely']);M[_mn+_s+'F']=str(_x[f'{_s}_50']['timely'])
 WB=json.load(open('results/weekblock.json'));M['WbLo']='%.2f'%WB['rf_idle']['loo'][0];M['WbHi']='%.2f'%WB['rf_idle']['loo'][1]
 M['WbTwo'],M['WbFour']=['[%.2f, %.2f]'%tuple(WB['rf_idle'][q]) for q in('ci2','ci4')]
 LL=json.load(open('results/lisa_loo.json'));_d=LL['days'];_q=lambda k,m:[LL[x][k][m][0] for x in _d]

@@ -42,6 +42,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Job occupancy rebuilt from the raw job tables with separate code | occupancy_check.py | compared with occ.npy | raw jobs |
 | Random seeds of the replay models | replay2s.py, replay3s.py, seed_split.py, seedsum.py | seeds.json | same |
 | Same alert times, nodes at random; events with the state unknown | fixed_time.py, fixed_time_alt.py | fixed_time.json, fixed_time_alt.json | none needed for the first script |
+| Replay without the choice of weeks | replay3w.py, replay_weeks.py | replay_weeks.json | public release |
 | Samples without a score | unscored.py | unscored.json | public release |
 | Candidate thresholds, shared hits, silence across blocks | review4_checks.py | review4.json | none needed |
 | Forest trained again with sensors from past rows | strict_rerun.py | strict_rerun.json | public release |
