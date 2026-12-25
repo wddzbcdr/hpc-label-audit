@@ -164,6 +164,14 @@ for _z in'LSR':
         for _B,_bn in((5,'Five'),(50,'Fifty')):
             _x=_al.get(f'{_z}_{_s}_{_B}')
             if _x:M.update({f'Al{_z}{_s}{_bn}T':str(_x['timely']),f'Al{_z}{_s}{_bn}F':'%.0f'%_x['false'],f'Al{_z}{_s}{_bn}X':'%.1f'%_x['chance'],f'Al{_z}{_s}{_bn}CI':'%.0f to %.0f'%tuple(_x['chance95']),f'Al{_z}{_s}{_bn}I':str(_x['isolated']),f'Al{_z}{_s}{_bn}D':str(_x['days'])})
+_sl=json.load(open('results/select.json'))
+for _s in'ABC':
+    for _B,_bn in((5,'Five'),(50,'Fifty')):
+        _x=_sl[f'{_s}_{_B}'];M.update({f'Sl{_s}{_bn}T':str(_x['timely']),f'Sl{_s}{_bn}F':'%.0f'%_x['false'],f'Sl{_s}{_bn}X':'%.1f'%_x['chance'],f'Sl{_s}{_bn}CI':'%.0f to %.0f'%tuple(_x['chance95'])})
+        for _z in'FQ':M[f'Al{_z}{_s}{_bn}T']=str(_sl['settings'][f'{_z}_{_s}_{_B}']['timely'])
+M.update(SlVal=str(_sl['B_50']['val_timely'][5]),SlTest=str(_sl['B_50']['by_block'][5]),SlTop=str(max(_sl['B_50']['by_block'])))
+_rb=lambda k:[_se[f'{z}_{k}_5']['timely'] for z in(0,1,2)]+[_al[f'{z}_{k}_5']['timely'] for z in'LSR']+[_sl['settings'][f'{z}_{k}_5']['timely'] for z in'FQ']+[_sl[f'{k}_5']['timely']];M.update(RbSLo=str(min(_rb('B'))),RbSHi=str(max(_rb('B'))),RbHLo=str(min(_rb('A'))),RbHHi=str(max(_rb('A'))))
+_as=json.load(open('results/altR_same.json'));M.update(AsFifty=str(_as['B_50']['timely']),AsFiftyR='%.1f'%(100*_as['B_50']['timely']/4900),AsFiftyX='%.1f'%_as['B_50']['chance'],AsFiftyI=str(_as['B_50']['isolated']),AsFiftyD=str(_as['B_50']['days']),AsTop=str(_as['B_50']['top']['2022-07-04']),AsFive=str(_as['B_5']['timely']))
 M['AlRBFiftyR']='%.1f'%(100*_al['R_B_50']['timely']/4900)
 _lr=json.load(open('results/lisa_replay.json'));_r3=lambda k,t,f='timely':[_lr[f'{k}_{t}_{q}'][f] for q in(0,1,2)];_l3=lambda v:'%d, %d and %d'%tuple(v)
 M.update(LrEv=str(_lr['events']),LrDays=str(_lr['event_days']),LrNd='{:,}'.format(round(_lr['node_days'])).replace(',','{,}'),LrMax=str(max(max(_r3(k,5)) for k in('history','sensors','both'))),LrHist=_l3(_r3('history',50)),LrSens=_l3(_r3('sensors',50)),LrBoth=_l3(_r3('both',50)),LrCh='%.1f to %.1f'%(min(_r3('sensors',50,'chance')),max(_r3('sensors',50,'chance'))))

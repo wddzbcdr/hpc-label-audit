@@ -37,6 +37,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Graph model in the replay, every third rack | replay_g7.py 17 | replay_g_17.json | same |
 | Graph model, two more seeds | graafe_t3.py, replay_g7.py s1, replay_g7.py s2 | graafe_t_seeds.jsonl, replay_g_s1.json, replay_g_s2.json | same |
 | Other model settings in the replay | alt_models.py, replay_alt_train.py, replay_alt_score.py, replay5.py, altsum.py | alt.json | same |
+| Model setting chosen on the validation block | select_model.py, select_diff.py, altR_same.py | select.json, select_diff.json, altR_same.json | same |
 | Replay on Lisa (Appendix B) | lisa_lab.py, lisa_grid.py, lisa_replay.py | lisa_replay.json | Zenodo 13685426 |
 | Job occupancy rebuilt from the raw job tables with separate code | occupancy_check.py | compared with occ.npy | raw jobs |
 | Random seeds of the replay models | replay2s.py, replay3s.py, seed_split.py, seedsum.py | seeds.json | same |

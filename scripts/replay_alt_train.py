@@ -5,7 +5,7 @@ from alt_models import make
 K=sys.argv[1];os.makedirs('work/rep/alt',exist_ok=True);Z=[np.load(f) for f in sorted(glob.glob('work/rep/s1/*.npz'))]
 t=np.concatenate([z['t'] for z in Z]);L=np.concatenate([z['lead'] for z in Z]);A=np.concatenate([z['A'] for z in Z]);B=np.concatenate([z['B'] for z in Z]);y=(L>=2)&(L<=6);neg=L>8;b=BLK[t];st=time.time()
 end={q:np.flatnonzero(BLK==q)[-1] for q in np.unique(BLK)}
-for q in range(153,159):
+for q in [int(a) for a in sys.argv[2:]] or range(153,159):
     tr=(b<q-1)&(y|neg)&(t<end[q-2]-96)
     for s in 'ABC':
         f=f'work/rep/alt/{K}_{q}_{s}.pkl'
