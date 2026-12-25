@@ -2,8 +2,8 @@
 import re,json,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
 P='';N=dict(re.findall(r'\\newcommand\{\\(\w+)\}\{(.*)\}\n',open(P+'paper/numbers.tex').read()));L=json.load(open(P+'results/lisa_full_oct.json'))
 ci=lambda k:tuple(float(x) for x in re.findall(r'[\d.]+',N[k]));m=lambda k:(float(N[k]),*(ci(k+'CI') if k+'CI' in N else (None,None)));l=lambda k:tuple(L[k]['node'])
-A=[('Marconi100: detection',['All\nsamples','Nodes\nwithout a job','... and outside\nshared events'],{'Random forest':[m('RqRfAll'),m('RqRfIdle'),m('RqRfIso')],'Low power':[m('RqPwAll'),m('RqPwIdle'),m('RqPwIso')]}),
-('Lisa: detection',['All\nsamples','Nodes\nwithout a job','... and outside\nshared events'],{'Random forest':[l('forest_all'),l('forest_jobless'),l('forest_jobless_unshared')],'Low power':[l('power_all'),l('power_jobless'),l('power_jobless_unshared')]}),
+A=[('Marconi100: detection',['All\nsamples','Unallocated\nnodes','... and outside\nshared events'],{'Random forest':[m('RqRfAll'),m('RqRfIdle'),m('RqRfIso')],'Low power':[m('RqPwAll'),m('RqPwIdle'),m('RqPwIso')]}),
+('Lisa: detection',['All\nsamples','Unallocated\nnodes','... and outside\nshared events'],{'Random forest':[l('forest_all'),l('forest_jobless'),l('forest_jobless_unshared')],'Low power':[l('power_all'),l('power_jobless'),l('power_jobless_unshared')]}),
 ('Marconi100: one hour ahead',['All\nsamples','Currently\nnormal','Running\na job'],{'Sensor model':[m('FullAll'),m('FullOnset'),m('AjOneAll')],'GRAAFE rerun':[m('GfOneOAll'),m('GbNorm'),m('GbBusy')]})]
 plt.rcParams.update({'font.size':8,'axes.spines.top':False,'axes.spines.right':False});F,X=plt.subplots(1,3,figsize=(7.2,2.35),sharey=True)
 for a,(t,x,S) in zip(X,A):

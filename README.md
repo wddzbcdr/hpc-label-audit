@@ -6,7 +6,7 @@ Code, logs and result files for the paper "Auditing Scheduler-Based Anomaly Labe
 - `scripts/`: the scripts used for the paper. `MANIFEST.md` says which script and which result file stand behind each table and figure. Scripts that it does not list are earlier steps, exploratory runs and dead ends, kept for the record.
 - `results/`: the result files the scripts wrote. `results/months/` lists every anomalous sample of Marconi100 with its scheduler state and flags.
 - `labelaudit/`: a small tool that runs the main checks of the paper on your own table of node, time, label and score.
-- `PLAN_LOG.md`: plans, expectations, outcomes and corrections in time order. Names of people were replaced by roles.
+- `PLAN_LOG.md`: plans, expectations, outcomes and corrections in time order. Names of people were replaced by roles. The log and some scripts use older words: "jobless" is "unallocated" in the paper, and "nodes at work" is "busy nodes".
 
 ## Rebuild the numbers of the paper
 ```
