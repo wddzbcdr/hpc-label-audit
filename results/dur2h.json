@@ -1,0 +1,30 @@
+{
+ "events": 25859,
+ "samples": 1321467,
+ "kept": {
+  "events": 14534,
+  "event_share": 0.5620480296995244,
+  "sample_share": 0.9791027698762058,
+  "machine_wide": 0.8006054768129902,
+  "drained": 0.1581120132104032,
+  "either": 0.9042245768542727,
+  "hw": 0.35846979496353376,
+  "isolated": 2898,
+  "isolated_drained": 0.5196687370600414,
+  "isolated_hw": 0.4917184265010352,
+  "iso_drained_or_hw_neither": 0.38923395445134573
+ },
+ "dropped": {
+  "events": 11325,
+  "event_share": 0.43795197030047567,
+  "sample_share": 0.020897230123794238,
+  "machine_wide": 0.9027814569536424,
+  "drained": 0.011920529801324504,
+  "either": 0.9137306843267108,
+  "hw": 0.24609271523178808,
+  "isolated": 1101,
+  "isolated_drained": 0.11262488646684832,
+  "isolated_hw": 0.08446866485013624,
+  "iso_drained_or_hw_neither": 0.8410535876475931
+ }
+}

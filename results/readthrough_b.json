@@ -1,0 +1,144 @@
+{
+ "late_A_5": {
+  "0.0": 2,
+  "15.0": 1
+ },
+ "late_A_5_shared": 0,
+ "late_A_5_days": [
+  2,
+  2,
+  "2022-01-05"
+ ],
+ "late_A_50": {
+  "0.0": 5,
+  "15.0": 7
+ },
+ "late_A_50_shared": 0,
+ "late_A_50_days": [
+  3,
+  7,
+  "2022-07-04"
+ ],
+ "late_B_5": {
+  "0.0": 22,
+  "15.0": 295
+ },
+ "late_B_5_shared": 290,
+ "late_B_5_days": [
+  23,
+  294,
+  "2022-07-04"
+ ],
+ "late_B_50": {
+  "0.0": 29,
+  "15.0": 315
+ },
+ "late_B_50_shared": 305,
+ "late_B_50_days": [
+  34,
+  309,
+  "2022-07-04"
+ ],
+ "late_C_5": {
+  "0.0": 4,
+  "15.0": 1
+ },
+ "late_C_5_shared": 1,
+ "late_C_5_days": [
+  5,
+  1,
+  "2022-01-19"
+ ],
+ "late_C_50": {
+  "0.0": 13,
+  "15.0": 6
+ },
+ "late_C_50_shared": 3,
+ "late_C_50_days": [
+  15,
+  3,
+  "2022-07-04"
+ ],
+ "same_A_5": {
+  "unmatched": 1145,
+  "false": 4.321967212263912
+ },
+ "same_A_10": {
+  "unmatched": 2351,
+  "timely": 10,
+  "false": 8.874187699591666
+ },
+ "same_A_50": {
+  "unmatched": 12852,
+  "late": 13,
+  "timely": 54,
+  "false": 48.560793175349545
+ },
+ "same_B_5": {
+  "unmatched": 1002,
+  "late": 320,
+  "timely": 1,
+  "false": 4.9900791743344035
+ },
+ "same_B_10": {
+  "unmatched": 2304,
+  "timely": 4,
+  "late": 338,
+  "false": 9.972609060961794
+ },
+ "same_B_50": {
+  "unmatched": 12871,
+  "late": 347,
+  "timely": 11,
+  "repeat": 1,
+  "false": 49.89324245563702
+ },
+ "same_C_5": {
+  "unmatched": 1320,
+  "timely": 1,
+  "late": 2,
+  "false": 4.9900791743344035
+ },
+ "same_C_10": {
+  "unmatched": 2638,
+  "timely": 3,
+  "late": 4,
+  "false": 9.972609060961794
+ },
+ "same_C_50": {
+  "unmatched": 13201,
+  "timely": 58,
+  "late": 24,
+  "false": 49.91966496261156
+ },
+ "chance_silence_A_50": [
+  12.23,
+  6.0,
+  19.0
+ ],
+ "chance_silence_B_50": [
+  7.22,
+  2.475,
+  12.524999999999991
+ ],
+ "chance_silence_C_50": [
+  10.05,
+  5.475,
+  15.524999999999991
+ ],
+ "chance_silence_B_5": [
+  0.91,
+  0.0,
+  3.0
+ ],
+ "win": {
+  "short": 4730,
+  "main": 4898,
+  "long": 5401
+ },
+ "all_three": 4628,
+ "long_not_main": 583,
+ "main_not_long": 80,
+ "long_not_main_shared": 0.9656946826758147,
+ "long_not_main_nojob_in_last_30_90": 0.9965694682675815
+}

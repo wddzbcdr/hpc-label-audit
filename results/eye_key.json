@@ -1,0 +1,302 @@
+{
+ "1": {
+  "node": 21,
+  "s": 1594021500,
+  "t": 1594114200,
+  "sh": false,
+  "dr0": false,
+  "dr": true,
+  "hw": false,
+  "h": 26.0
+ },
+ "2": {
+  "node": 800,
+  "s": 1656957600,
+  "t": 1657031400,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 20.75
+ },
+ "3": {
+  "node": 647,
+  "s": 1592296200,
+  "t": 1592470800,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 48.75
+ },
+ "4": {
+  "node": 211,
+  "s": 1600281900,
+  "t": 1600323300,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 11.75
+ },
+ "5": {
+  "node": 915,
+  "s": 1648620900,
+  "t": 1648649700,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 8.25
+ },
+ "6": {
+  "node": 289,
+  "s": 1599411600,
+  "t": 1599462000,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 14.25
+ },
+ "7": {
+  "node": 551,
+  "s": 1648428300,
+  "t": 1648460700,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 9.25
+ },
+ "8": {
+  "node": 118,
+  "s": 1649427300,
+  "t": 1649667600,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 67.0
+ },
+ "9": {
+  "node": 866,
+  "s": 1660047300,
+  "t": 1660149900,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": true,
+  "h": 28.75
+ },
+ "10": {
+  "node": 3,
+  "s": 1596719700,
+  "t": 1596794400,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": false,
+  "h": 21.0
+ },
+ "11": {
+  "node": 65,
+  "s": 1594366200,
+  "t": 1594395000,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": false,
+  "h": 8.25
+ },
+ "12": {
+  "node": 431,
+  "s": 1643094900,
+  "t": 1643108400,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 4.0
+ },
+ "13": {
+  "node": 925,
+  "s": 1654228800,
+  "t": 1654238700,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 3.0
+ },
+ "14": {
+  "node": 202,
+  "s": 1645686900,
+  "t": 1645717500,
+  "sh": false,
+  "dr0": false,
+  "dr": true,
+  "hw": true,
+  "h": 8.75
+ },
+ "15": {
+  "node": 288,
+  "s": 1599087600,
+  "t": 1599115500,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 8.0
+ },
+ "16": {
+  "node": 440,
+  "s": 1591667100,
+  "t": 1591794900,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": false,
+  "h": 35.75
+ },
+ "17": {
+  "node": 413,
+  "s": 1591604100,
+  "t": 1591625700,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": false,
+  "h": 6.25
+ },
+ "18": {
+  "node": 968,
+  "s": 1654158600,
+  "t": 1654254900,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 27.0
+ },
+ "19": {
+  "node": 274,
+  "s": 1619507700,
+  "t": 1619522100,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 4.25
+ },
+ "20": {
+  "node": 954,
+  "s": 1656942300,
+  "t": 1657029600,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 24.5
+ },
+ "21": {
+  "node": 839,
+  "s": 1639725300,
+  "t": 1639995300,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": true,
+  "h": 75.25
+ },
+ "22": {
+  "node": 895,
+  "s": 1638760500,
+  "t": 1638888300,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 35.75
+ },
+ "23": {
+  "node": 735,
+  "s": 1601455500,
+  "t": 1601468100,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 3.75
+ },
+ "24": {
+  "node": 786,
+  "s": 1642059900,
+  "t": 1642422600,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": true,
+  "h": 101.0
+ },
+ "25": {
+  "node": 734,
+  "s": 1592209800,
+  "t": 1592315100,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 29.5
+ },
+ "26": {
+  "node": 587,
+  "s": 1656958500,
+  "t": 1657029600,
+  "sh": true,
+  "dr0": false,
+  "dr": false,
+  "hw": true,
+  "h": 20.0
+ },
+ "27": {
+  "node": 48,
+  "s": 1594192500,
+  "t": 1594224000,
+  "sh": false,
+  "dr0": true,
+  "dr": true,
+  "hw": false,
+  "h": 9.0
+ },
+ "28": {
+  "node": 977,
+  "s": 1650216600,
+  "t": 1650226500,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 3.0
+ },
+ "29": {
+  "node": 222,
+  "s": 1647085500,
+  "t": 1647270000,
+  "sh": false,
+  "dr0": false,
+  "dr": true,
+  "hw": true,
+  "h": 51.5
+ },
+ "30": {
+  "node": 86,
+  "s": 1590567300,
+  "t": 1590570000,
+  "sh": false,
+  "dr0": false,
+  "dr": false,
+  "hw": false,
+  "h": 1.0
+ }
+}

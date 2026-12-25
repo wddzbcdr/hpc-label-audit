@@ -1,0 +1,233 @@
+{
+ "racks": 17,
+ "nodes": 292,
+ "val_nd": 8648.5625,
+ "nd": 30553.0,
+ "events": 884,
+ "shared": 668,
+ "A_5": {
+  "alerts": 1259,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 0,
+  "false1000": 41.2,
+  "recall": 0.0,
+  "chance": 1.812,
+  "chance95": [
+   0.0,
+   5.0
+  ]
+ },
+ "A_10": {
+  "alerts": 1883,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 0,
+  "false1000": 61.6,
+  "recall": 0.0,
+  "chance": 2.667,
+  "chance95": [
+   0.0,
+   6.0
+  ]
+ },
+ "A_50": {
+  "alerts": 4249,
+  "timely": 3,
+  "days": 2,
+  "top_day": 2,
+  "machine_wide": 2,
+  "late": 2,
+  "false1000": 139.0,
+  "recall": 0.0034,
+  "chance": 6.068,
+  "chance95": [
+   2.0,
+   11.0
+  ]
+ },
+ "B_5": {
+  "alerts": 191,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 103,
+  "false1000": 6.3,
+  "recall": 0.0,
+  "chance": 0.294,
+  "chance95": [
+   0.0,
+   2.0
+  ]
+ },
+ "B_10": {
+  "alerts": 262,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 107,
+  "false1000": 8.6,
+  "recall": 0.0,
+  "chance": 0.36,
+  "chance95": [
+   0.0,
+   2.0
+  ]
+ },
+ "B_50": {
+  "alerts": 1067,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 111,
+  "false1000": 34.9,
+  "recall": 0.0,
+  "chance": 1.564,
+  "chance95": [
+   0.0,
+   4.0
+  ]
+ },
+ "C_5": {
+  "alerts": 863,
+  "timely": 1,
+  "days": 1,
+  "top_day": 1,
+  "machine_wide": 0,
+  "late": 1,
+  "false1000": 28.2,
+  "recall": 0.0011,
+  "chance": 1.239,
+  "chance95": [
+   0.0,
+   4.0
+  ]
+ },
+ "C_10": {
+  "alerts": 1347,
+  "timely": 1,
+  "days": 1,
+  "top_day": 1,
+  "machine_wide": 0,
+  "late": 1,
+  "false1000": 44.1,
+  "recall": 0.0011,
+  "chance": 1.91,
+  "chance95": [
+   0.0,
+   5.0
+  ]
+ },
+ "C_50": {
+  "alerts": 4813,
+  "timely": 5,
+  "days": 5,
+  "top_day": 1,
+  "machine_wide": 2,
+  "late": 11,
+  "false1000": 157.4,
+  "recall": 0.0057,
+  "chance": 6.932,
+  "chance95": [
+   2.0,
+   12.024999999999977
+  ]
+ },
+ "graph_5": {
+  "alerts": 359,
+  "timely": 8,
+  "days": 2,
+  "top_day": 6,
+  "machine_wide": 7,
+  "late": 21,
+  "false1000": 11.5,
+  "recall": 0.009,
+  "chance": 0.507,
+  "chance95": [
+   0.0,
+   2.0
+  ]
+ },
+ "graph_10": {
+  "alerts": 416,
+  "timely": 8,
+  "days": 2,
+  "top_day": 6,
+  "machine_wide": 7,
+  "late": 26,
+  "false1000": 13.4,
+  "recall": 0.009,
+  "chance": 0.594,
+  "chance95": [
+   0.0,
+   2.0
+  ]
+ },
+ "graph_50": {
+  "alerts": 1062,
+  "timely": 10,
+  "days": 3,
+  "top_day": 7,
+  "machine_wide": 8,
+  "late": 37,
+  "false1000": 34.4,
+  "recall": 0.0113,
+  "chance": 1.514,
+  "chance95": [
+   0.0,
+   4.0
+  ]
+ },
+ "graph_noval_5": {
+  "alerts": 118,
+  "timely": 0,
+  "days": 0,
+  "top_day": 0,
+  "machine_wide": 0,
+  "late": 9,
+  "false1000": 3.9,
+  "recall": 0.0,
+  "chance": 0.16,
+  "chance95": [
+   0.0,
+   1.0
+  ]
+ },
+ "graph_noval_10": {
+  "alerts": 259,
+  "timely": 1,
+  "days": 1,
+  "top_day": 1,
+  "machine_wide": 1,
+  "late": 9,
+  "false1000": 8.4,
+  "recall": 0.0011,
+  "chance": 0.395,
+  "chance95": [
+   0.0,
+   2.0
+  ]
+ },
+ "graph_noval_50": {
+  "alerts": 1636,
+  "timely": 7,
+  "days": 1,
+  "top_day": 7,
+  "machine_wide": 7,
+  "late": 11,
+  "false1000": 53.2,
+  "recall": 0.0079,
+  "chance": 2.356,
+  "chance95": [
+   0.0,
+   6.0
+  ]
+ }
+}

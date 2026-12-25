@@ -1,0 +1,33 @@
+# Where each table and figure comes from
+All numbers in the text are macros in paper/numbers.tex, written by results.py from the files below. Raw data is public; paths are relative to the repository root; downloads and intermediate files go to work/ and data/.
+
+| Item | Script | Result file | Public source |
+|---|---|---|---|
+| Table I, Figs. 1 and 2 | planned.py, results.py | results.json (windows, events) | Zenodo 7541722; EUROfusion OC-61 minutes |
+| Label against the raw check | nagall.py, nag3.py | nagios summaries in data/nagios | raw Marconi100 months |
+| Drain share by sample, event, first sample | drain_ev.py | drain_events.json | scripts/months |
+| Other checks firing first | nagons846.py | months846/*.onset.json | data/nagios |
+| 30 events for human judgement | eye.py | eye_events.pdf, eye_key.json | public release, scripts/months |
+| NODE_FAIL timing | nfjob.py, nftime.py | nfjob.json, nftime.json | raw job table |
+| Fig. 3, job-table gap | quality2.py, match2.py, figjobs.py | quality2.json, match2.json | slurm_pub and job_table |
+| Table II, rolling test | rollfull4.py, weekblock.py | rollfull4_*_r5.json, weekblock.json | Zenodo 7541722 and raw jobs |
+| Outages counted once | rollstr_all.py | rollstr_all_r5.json | same |
+| Table III, Eq. 1 | cells.py | cells.json | same |
+| Sensor groups | attr.py, attrsum.py | attr.json | same |
+| Average precision, alarms per day | apfa.py | apfa.json | same |
+| Fig. 4 | figsteps.py | the files above, lisa_full_oct.json | |
+| Lisa | lisa_lab.py, lisa_feat.py, lisa_full.py, lisa_loo.py | lisa_full_oct.json, lisa_full_week.json, lisa_loo.json | Zenodo 13685426 |
+| Lisa, second log | lisapair.py | lisapair.json | Zenodo 12750561 |
+| Summit | sm_get.py, sm_ev.py, sm_score.py | summit_cc1.json | ClusterWise |
+| Adastra, CC-IN2P3, GWDG | adastra5.py, in2p3.py, gwdg.py | same names, .json | Zenodo 21834931, 18668107; GWDG release |
+| Table IV, graph model | graafe.py, no388.py | graafe.jsonl | Zenodo 7541722 |
+| Graph model on a real clock | graafe_t2.py | graafe_t.jsonl | same |
+| Prediction (appendix table) | antic_full.py, antic_job.py | antic_full.jsonl, antic_job.json | same |
+| Table V, VI, alert replay | replay_lib.py, replay1.py to replay4.py | replay_main, _short, _long .json | same |
+| Chance level, days | replay_chance.py, replay_days.py | replay_chance_*.json, replay_days.json | same |
+| Graph model in the replay | replay_g.py | replay_g.json | same |
+| Plans and outcomes, in time order | | PLAN_fleet.md | |
+| Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
+| Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |
+| Replay with sensor extremes | replay_x1.py to replay_x4.py, replay_xchance.py | replay_xmain.json, replay_chance_xmain.json, replay_x_days.json | public release |
+| Checks after the read-through | readthrough_a.py, readthrough_b.py, readthrough_c.py | readthrough_a.json, readthrough_b.json, readthrough_c.json | public release |

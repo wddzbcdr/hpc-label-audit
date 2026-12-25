@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+pytest
+# only for the graph model
+torch

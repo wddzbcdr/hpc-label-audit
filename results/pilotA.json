@@ -1,0 +1,318 @@
+{
+ "chron_dropna": [
+  {
+   "det": "low node power (1 sensor)",
+   "auc": 0.944,
+   "ap": 0.176,
+   "episodes": 9,
+   "hit": 2,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.0075
+  },
+  {
+   "det": "low power std (1 sensor)",
+   "auc": 0.923,
+   "ap": 0.111,
+   "episodes": 9,
+   "hit": 3,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.0069
+  },
+  {
+   "det": "label persistence (oracle, t-1)",
+   "auc": 0.985,
+   "ap": 0.939,
+   "episodes": 9,
+   "hit": 4,
+   "onset": 1,
+   "pos": 270,
+   "realfpr": 0.0006
+  },
+  {
+   "det": "PCA recon",
+   "auc": 0.136,
+   "ap": 0.026,
+   "episodes": 9,
+   "hit": 3,
+   "onset": 1,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s0",
+   "auc": 0.329,
+   "ap": 0.012,
+   "episodes": 9,
+   "hit": 0,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s1",
+   "auc": 0.268,
+   "ap": 0.011,
+   "episodes": 9,
+   "hit": 0,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s2",
+   "auc": 0.249,
+   "ap": 0.011,
+   "episodes": 9,
+   "hit": 0,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "RandomForest supervised s0",
+   "auc": 0.882,
+   "ap": 0.343,
+   "episodes": 9,
+   "hit": 2,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "RandomForest supervised s1",
+   "auc": 0.887,
+   "ap": 0.35,
+   "episodes": 9,
+   "hit": 3,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  },
+  {
+   "det": "RandomForest supervised s2",
+   "auc": 0.899,
+   "ap": 0.354,
+   "episodes": 9,
+   "hit": 3,
+   "onset": 0,
+   "pos": 270,
+   "realfpr": 0.01
+  }
+ ],
+ "random_dropna": [
+  {
+   "det": "low node power (1 sensor)",
+   "auc": 0.791,
+   "ap": 0.052,
+   "episodes": 28,
+   "hit": 1,
+   "onset": 0,
+   "pos": 173,
+   "realfpr": 0.0095
+  },
+  {
+   "det": "low power std (1 sensor)",
+   "auc": 0.803,
+   "ap": 0.03,
+   "episodes": 28,
+   "hit": 0,
+   "onset": 0,
+   "pos": 173,
+   "realfpr": 0.0
+  },
+  {
+   "det": "label persistence (oracle, t-1)",
+   "auc": 0.915,
+   "ap": 0.691,
+   "episodes": 28,
+   "hit": 22,
+   "onset": 16,
+   "pos": 173,
+   "realfpr": 0.002
+  },
+  {
+   "det": "PCA recon",
+   "auc": 0.202,
+   "ap": 0.013,
+   "episodes": 28,
+   "hit": 2,
+   "onset": 1,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "IsolationForest s0",
+   "auc": 0.401,
+   "ap": 0.011,
+   "episodes": 28,
+   "hit": 2,
+   "onset": 1,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "IsolationForest s1",
+   "auc": 0.416,
+   "ap": 0.013,
+   "episodes": 28,
+   "hit": 1,
+   "onset": 1,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "IsolationForest s2",
+   "auc": 0.4,
+   "ap": 0.012,
+   "episodes": 28,
+   "hit": 1,
+   "onset": 1,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "RandomForest supervised s0",
+   "auc": 0.983,
+   "ap": 0.777,
+   "episodes": 28,
+   "hit": 21,
+   "onset": 19,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "RandomForest supervised s1",
+   "auc": 0.983,
+   "ap": 0.783,
+   "episodes": 28,
+   "hit": 21,
+   "onset": 19,
+   "pos": 173,
+   "realfpr": 0.0101
+  },
+  {
+   "det": "RandomForest supervised s2",
+   "auc": 0.983,
+   "ap": 0.777,
+   "episodes": 28,
+   "hit": 21,
+   "onset": 18,
+   "pos": 173,
+   "realfpr": 0.0101
+  }
+ ],
+ "chron_keep": [
+  {
+   "det": "low node power (1 sensor)",
+   "auc": 0.933,
+   "ap": 0.15,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0
+  },
+  {
+   "det": "low power std (1 sensor)",
+   "auc": 0.915,
+   "ap": 0.117,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0
+  },
+  {
+   "det": "telemetry missing flag",
+   "auc": 0.479,
+   "ap": 0.019,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.01
+  },
+  {
+   "det": "label persistence (oracle, t-1)",
+   "auc": 0.987,
+   "ap": 0.951,
+   "episodes": 8,
+   "hit": 4,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0005
+  },
+  {
+   "det": "PCA recon",
+   "auc": 0.288,
+   "ap": 0.175,
+   "episodes": 8,
+   "hit": 3,
+   "onset": 1,
+   "pos": 319,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s0",
+   "auc": 0.312,
+   "ap": 0.014,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s1",
+   "auc": 0.321,
+   "ap": 0.014,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.01
+  },
+  {
+   "det": "IsolationForest s2",
+   "auc": 0.334,
+   "ap": 0.014,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.01
+  },
+  {
+   "det": "RandomForest supervised s0",
+   "auc": 0.919,
+   "ap": 0.151,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0
+  },
+  {
+   "det": "RandomForest supervised s1",
+   "auc": 0.909,
+   "ap": 0.144,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0
+  },
+  {
+   "det": "RandomForest supervised s2",
+   "auc": 0.905,
+   "ap": 0.146,
+   "episodes": 8,
+   "hit": 0,
+   "onset": 0,
+   "pos": 319,
+   "realfpr": 0.0
+  }
+ ]
+}

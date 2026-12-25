@@ -1,0 +1,134 @@
+import numpy as np, pandas as pd, pytest
+from sklearn.metrics import roc_auc_score
+import labelaudit as la
+
+
+def world(seed=0, nodes=30, slots=2000):
+    """Drained nodes are idle and labelled; the score is power, which only reflects idleness."""
+    r = np.random.default_rng(seed); t = pd.date_range("2024-01-01", periods=slots, freq="15min"); out = []
+    for n in range(nodes):
+        lab = np.zeros(slots, bool)
+        lab[500:560] = True                                  # machine-wide event
+        a = 900 + 20 * n; lab[a:a + 30] = True               # own event
+        busy = (r.random(slots) < .7) & ~lab
+        out.append(pd.DataFrame(dict(node=n, time=t, label=lab, busy=busy, score=-(busy * 100 + r.normal(0, 5, slots)))))
+    return pd.concat(out, ignore_index=True)
+
+
+def get(t, score, samples): return t[(t.score == score) & (t.samples == samples)].iloc[0]
+
+
+def test_auc_matches_sklearn_with_ties():
+    r = np.random.default_rng(1); y = r.random(500) < .2; s = r.integers(0, 5, 500)
+    assert la.auc(y, s) == pytest.approx(roc_auc_score(y, s))
+    assert np.isnan(la.auc(np.zeros(5), np.arange(5)))
+
+
+def test_idleness_only_score_drops_to_chance():
+    t = la.audit(world())
+    assert get(t, "score", "all").auc > .8 and abs(get(t, "score", "no job").auc - .5) < .06
+
+
+def test_real_signal_survives():
+    d = world(); d["score"] = d["score"] + 500 * d["label"]
+    assert get(la.audit(d), "score", "no job, not shared").auc == 1
+
+
+def test_shared_slots_and_describe():
+    d = world(); s = la.shared_slots(d)
+    assert len(s) >= 60 and pd.Timestamp("2024-01-01") + 500 * pd.Timedelta("15min") in s
+    x = la.describe(d); assert x.onsets == 60 and x.busy_if_anomalous == 0
+
+
+def test_forecast_target_and_persistence():
+    t = la.audit_forecast(world(), "1h")
+    assert get(t, "current state (baseline)", "all").auc > .9
+    assert abs(get(t, "score", "now normal").auc - .5) < .1
+
+
+def test_forecast_label_against_brute_force():
+    r = np.random.default_rng(3); T = pd.date_range("2024-01-01", periods=300, freq="15min"); keep = r.random(300) < .8
+    lab = r.random(300) < .1; d = pd.DataFrame(dict(node=0, time=T[keep], label=lab[keep]))
+    tt = d.time.to_numpy(); y = np.array([((tt > a) & (tt <= a + np.timedelta64(60, "m")) & d.label.to_numpy()).any() for a in tt])
+    d["score"] = y.astype(float)                             # a perfect forecast must score 1
+    la.MIN_POS, old = 1, la.MIN_POS
+    try: assert get(la.audit_forecast(d, "1h"), "score", "all").auc == 1
+    finally: la.MIN_POS = old
+
+
+def test_missing_scores_rank_lowest_and_are_reported():
+    d = world(); d.loc[d.label, "score"] = np.nan
+    t = la.audit(d); assert get(t, "reading is missing", "all").auc == 1 and get(t, "score", "all").auc == 0
+
+
+@pytest.mark.parametrize("bad", ["dup", "nan", "col"])
+def test_bad_input_is_refused(bad):
+    d = world(nodes=2, slots=600)
+    if bad == "dup": d = pd.concat([d, d.iloc[:1]])
+    if bad == "nan": d["busy"] = d["busy"].astype(object); d.loc[3, "busy"] = None
+    if bad == "col": d = d.drop(columns="score")
+    with pytest.raises(ValueError): la.audit(d)
+
+
+def test_weighted_auc_equals_repeating_the_samples():
+    r = np.random.default_rng(5); y = r.random(400) < .3; s = r.integers(0, 9, 400) / 3; b = np.repeat(np.arange(4), 100)
+    w = np.array([[1, 1, 1, 1], [2, 0, 1, 1.]]); got = la._weighted_auc(y, s, b, w)
+    i = np.r_[np.arange(100), np.arange(100), np.arange(200, 400)]
+    assert got == pytest.approx([roc_auc_score(y, s), roc_auc_score(y[i], s[i])])
+
+
+def test_weekly_blocks_are_wider_when_nodes_fail_together():
+    r = np.random.default_rng(6); d = world(); wk = (d.time - d.time.min()) // pd.Timedelta("7D")
+    d["label"] = False
+    for n in range(30): d.loc[(d.node == n) & (d.index % 2000 % 672 < 40), "label"] = True   # every week
+    d["score"] = r.normal(0, 1, len(d)) + d.label * wk.map({0: 0, 1: 1, 2: 3}).astype(float)
+    a, b = la.audit(d), la.audit(d, block=None)
+    f = lambda t: get(t, "score", "all").high - get(t, "score", "all").low
+    assert f(a) > 2 * f(b)
+
+
+def test_check_jobs_finds_the_week_with_missing_jobs():
+    r = np.random.default_rng(7); d = world(nodes=10); wk = ((d.time - d.time.min()) // pd.Timedelta("7D")).to_numpy()
+    d["label"] = False; busy = r.random(len(d)) < .5
+    d["power"] = np.where(busy, 800, 400) + r.normal(0, 5, len(d)); d["busy"] = busy & (wk != 1)
+    got = la.check_jobs(d); k = got.high_power_share
+    assert got.samples.sum() == (~d.busy).sum() and k.max() > .3 and k.min() < .01
+    assert (k > .01).sum() <= 2   # the bad week can straddle two calendar bins
+
+
+def test_check_jobs_needs_job_and_power_columns():
+    with pytest.raises(ValueError): la.check_jobs(world(nodes=2, slots=600).drop(columns="busy", errors="ignore"))
+
+
+def warned(lead_slots, nodes=20, slots=3000, seed=8):
+    """One own event per node in each half; the score jumps `lead_slots` before it."""
+    r = np.random.default_rng(seed); t = pd.date_range("2024-01-01", periods=slots, freq="15min"); out = []
+    for n in range(nodes):
+        lab = np.zeros(slots, bool); s = r.random(slots)
+        for a in (500 + 31 * n, 2000 + 31 * n):
+            lab[a:a + 20] = True; s[a - 1 - lead_slots] += 5
+        out.append(pd.DataFrame(dict(node=n, time=t, label=lab, busy=True, score=s)))
+    return pd.concat(out, ignore_index=True)
+
+
+HALF = pd.Timestamp("2024-01-01") + 1500 * pd.Timedelta("15min")
+
+
+def test_replay_counts_only_alerts_with_enough_lead():
+    good, late, early = (la.replay_alerts(warned(k), HALF, 5) for k in (3, 1, 9))
+    assert good.events == 20 and good.in_time == 20 and good.recall == 1 and good.chance < 2
+    assert late.in_time == 0 and early.in_time == 0
+
+
+def test_replay_keeps_the_budget_on_the_limit_period_and_near_it_later():
+    d = warned(3); d["score"] = np.random.default_rng(9).random(len(d))
+    x = la.replay_alerts(d, HALF, 50); assert 20 < x.false_per_1000_node_days < 100
+
+
+def test_replay_ignores_gaps_repeats_and_nodes_without_a_job():
+    d = warned(3)
+    gap = d[~((d.node == 0) & d.time.between(HALF, HALF + pd.Timedelta("20D")))]     # node 0 is not observed around its event
+    assert la.replay_alerts(gap, HALF, 5).events == 19
+    d2 = d.copy(); k = d2.index[(d2.score > 4)] + 1; d2.loc[k, "score"] += 5            # a second alert for the same event
+    assert la.replay_alerts(d2, HALF, 5).in_time == 20 and la.replay_alerts(d2, HALF, 5, quiet="15min").in_time == 20
+    d["busy"] = d.node > 4; assert la.replay_alerts(d, HALF, 5).events == 15

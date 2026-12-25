@@ -1,0 +1,13 @@
+{
+ "months": 28,
+ "stream_rows": 4735217,
+ "stream_keys": 4735217,
+ "stream_dup": 0.0,
+ "table_rows": 6236249,
+ "table_keys": 4402945,
+ "table_dup": 0.29397543298864426,
+ "stream_not_table_keys": 0.0803521781578331,
+ "stream_not_table_count": 0.0803521781578331,
+ "table_not_stream_keys": 0.010950170851555039,
+ "table_not_stream_count": 0.30170652262281383
+}

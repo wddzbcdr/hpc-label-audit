@@ -1,0 +1,87 @@
+{
+ "all": {
+  "A": {
+   "n": 16,
+   "drained": 7,
+   "drained_at_onset": 5,
+   "hw": 8
+  },
+  "B": {
+   "n": 3,
+   "drained": 1,
+   "drained_at_onset": 0,
+   "hw": 3
+  },
+  "C": {
+   "n": 2,
+   "drained": 0,
+   "drained_at_onset": 0,
+   "hw": 0
+  },
+  "D": {
+   "n": 9,
+   "drained": 3,
+   "drained_at_onset": 3,
+   "hw": 1
+  }
+ },
+ "isolated": {
+  "A": {
+   "n": 12,
+   "drained": 7,
+   "drained_at_onset": 5,
+   "hw": 6
+  },
+  "B": {
+   "n": 3,
+   "drained": 1,
+   "drained_at_onset": 0,
+   "hw": 3
+  },
+  "C": {
+   "n": 1,
+   "drained": 0,
+   "drained_at_onset": 0,
+   "hw": 0
+  },
+  "D": {
+   "n": 8,
+   "drained": 3,
+   "drained_at_onset": 3,
+   "hw": 1
+  }
+ },
+ "machine_wide": {
+  "A": {
+   "n": 4,
+   "drained": 0,
+   "drained_at_onset": 0,
+   "hw": 2
+  },
+  "C": {
+   "n": 1,
+   "drained": 0,
+   "drained_at_onset": 0,
+   "hw": 0
+  },
+  "D": {
+   "n": 1,
+   "drained": 0,
+   "drained_at_onset": 0,
+   "hw": 0
+  }
+ },
+ "fisher_A_vs_drain_isolated": [
+  [
+   [
+    7,
+    5
+   ],
+   [
+    4,
+    8
+   ]
+  ],
+  0.4136492125454301
+ ]
+}
