@@ -47,7 +47,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Candidate thresholds, shared hits, silence across blocks | review4_checks.py | review4.json | none needed |
 | Forest trained again with sensors from past rows | strict_rerun.py | strict_rerun.json | public release |
 | Boosting and logistic regression in the rolling test | roll_other.py, roll_other_sum.py | roll_other.json | public release |
-| Plans and outcomes, in time order | | PLAN_fleet.md | |
+| Plans and outcomes, in time order | | PLAN_LOG.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |
 | Replay with sensor extremes | replay_x1.py to replay_x4.py, replay_xchance.py | replay_xmain.json, replay_chance_xmain.json, replay_x_days.json | public release |

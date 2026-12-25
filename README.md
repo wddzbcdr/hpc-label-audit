@@ -36,7 +36,7 @@ This is the order of the steps behind the replay and the split of the AUC. It sh
 | 7 | `replay1.py`, `replay2.py`, `replay3.py`, `replay3u.py` | rack archives, `occ.npy`, `gapr5.npy` | training samples, models and scores in `work/rep/`; the 64 sensor statistics are listed in `results/replay_cols.json` |
 | 8 | `replay5.py main s3 follow`, `replay_cache.py` | step 7 | the alerts and counts in `results/`, `results/cache_main.npz` |
 
-The week rule uses finished jobs of the whole week. It selects the weeks of the study in hindsight; `test_no_future.py` keeps this selection fixed and checks only that nothing after a slot changes whether the slot can raise an alert.
+The week rule uses finished jobs of the whole week. It selects the weeks of the study in hindsight; `test_no_future.py` keeps this selection fixed and checks only that nothing after a slot changes whether the slot can raise an alert. `replay_weeks.py` repeats the replay with every week and with a rule that looks only at the week before.
 
 ## Data sources
 | Data | Address |
