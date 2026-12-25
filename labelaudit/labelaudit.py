@@ -183,7 +183,9 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
     to 400 fixed candidates that keeps false alerts within `budget` per 1,000 node-days before `limit_until`;
     it is then frozen. Every candidate is replayed, because a lower limit can give fewer false alerts: an
     earlier alert may silence a false one. `chance` gives the same slots random scores and raises about as
-    many alerts under the same rules.
+    many alerts under the same rules. `chance_same_times` keeps the time of every alert and draws only its
+    node at random among the nodes that could raise an alert then: hits far above it show that the score
+    finds the right node, not only the right moment.
     """
     df = _prepare(df, ["node", "time", "label", "score"])
     step = df.groupby("node")["time"].diff().min()
@@ -210,12 +212,13 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         return follow(key[mask & (score > limit)])
 
     def follow(alerts):
-        hit, sent, false, unknown = set(), 0, 0, 0
+        hit, sent, false, unknown, raised = set(), 0, 0, 0, []
         quiet_until = -1
         for k in alerts:
             if k < quiet_until:
                 continue
             quiet_until, sent = k + q, sent + 1
+            raised.append(k)
             i = np.searchsorted(events, k + 1)
             gap = events[i] - k - 1 if i < len(events) else width
             if lo <= gap <= hi:
@@ -224,7 +227,7 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
                 unknown += 1                                    # a slot of the window was not seen
             else:
                 false += 1
-        return hit, sent, false, unknown
+        return hit, sent, false, unknown, raised
 
     fit, test = ready & (slot + hi + 1 < cut), ready & (slot >= cut)
     days = lambda m: m.sum() * (step / pd.Timedelta("1D"))
@@ -235,7 +238,7 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
     deepest = max(int(min(len(levels) - 1, 60 * allowed)), 1) if len(levels) > 1 else 0
     tries = np.unique(np.r_[0, np.round(np.geomspace(1, deepest, 400)).astype(int)]) if deepest else np.array([0])
     a = max(m for m in tries if run_alerts(fit, levels[m])[2] <= allowed)       # score > levels[0] raises no alert
-    hit, sent, false, unknown = run_alerts(test, levels[a])
+    hit, sent, false, unknown, raised = run_alerts(test, levels[a])
     k = key[test]
     i = np.searchsorted(events, k + 1 + lo)
     after = np.r_[events, np.iinfo(np.int64).max][i]           # first event a timely alert could meet; none left: never
@@ -253,8 +256,21 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
         return len(got[0])
 
     chance = [random_hits() for _ in range(boot)] if sent else [0]
+    def same_times():                                           # each alert keeps its slot, its node is drawn among those ready then
+        at, ahead = np.asarray(raised, int) % width, np.where(e >= 0, events[np.maximum(e, 0)] if len(events) else -1, -1)
+        slots = k % width; order = np.argsort(slots, kind="stable"); quiet_until, taken, total = {}, set(), 0.0
+        for t in np.unique(at):
+            here = order[np.searchsorted(slots[order], t):np.searchsorted(slots[order], t, "right")]
+            free = np.array([quiet_until.get(x // width, -1) <= t for x in k[here]])
+            good = np.array([x >= 0 and x not in taken for x in ahead[here]])
+            batch = np.asarray(raised, int)[at == t]
+            total += len(batch) * (free & good).sum() / free.sum()
+            quiet_until.update((x // width, t + q) for x in batch)
+            taken.update(ahead[here][np.isin(k[here], batch)].tolist())
+        return total
+
     day = {int((x % width) * step / pd.Timedelta("1D")) for x in hit}
     return pd.Series({"node_days": days(test), "events": len(reachable), "alerts": sent, "in_time": len(hit), "unknown": unknown,
                       "days_with_hits": len(day), "recall": len(hit) / len(reachable) if len(reachable) else np.nan,
                       "false_per_1000_node_days": 1000 * false / max(days(test), 1e-9),
-                      "chance": float(np.mean(chance)), "limit": levels[a]})
+                      "chance": float(np.mean(chance)), "chance_same_times": same_times(), "limit": levels[a]})

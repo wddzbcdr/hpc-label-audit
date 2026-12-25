@@ -154,3 +154,10 @@ def test_replay_without_any_event_still_counts_false_alerts():
     x = la.replay_alerts(d, t[96], 5); assert x.events == x.alerts == 0 and np.isnan(x.recall)
     d.loc[100, "score"] = d.loc[30, "score"] = 1.0; x = la.replay_alerts(d, t[96], 11000)
     assert x.alerts >= 1 and x.false_per_1000_node_days > 0 and x.in_time == 0 and x.chance == 0
+
+
+def test_replay_tells_the_right_node_from_the_right_moment():
+    x = la.replay_alerts(warned(3), HALF, 5); assert x.in_time == 20 and x.chance_same_times < 4       # one node fails at a time and is picked
+    t = pd.date_range("2024-01-01", periods=3000, freq="15min"); d = pd.concat([pd.DataFrame({"node": n, "time": t, "label": 0, "score": 0.0}) for n in range(20)], ignore_index=True)
+    k = d.index % 3000; d.loc[k == 2500, "label"] = 1; d.loc[(k == 2496) & (d.node < 6), "score"] = 1.0; d.loc[(k == 700) & (d.node == 0), "score"] = .5
+    x = la.replay_alerts(d, HALF, 5); assert x.in_time == 6 and abs(x.chance_same_times - 6) < 1e-9   # all fail together: any node would do
