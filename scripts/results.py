@@ -96,7 +96,13 @@ _fo=json.load(open('results/folds_main.json'));_f1=json.load(open('results/first
 M.update(SrN='{:,}'.format(_sc['selection']['node_blocks']).replace(',','{,}'),ReSimpleX='%.1f'%_c1['B_50']['chance'],SrOldIdle='%.2f'%_o1['rf_idle'][0],ScNeg='%.1f'%(100*_sc['coverage']['neg_unscored']),**{'ReOld'+_s:str(_f1[_s+'_5'].get('timely',0)) for _s in 'ABC'})
 _fc=[x for x in _fo['folds'] if x['set']=='C' and x['bud']==5];M.update(RfCLo='%.1f'%min(x['test_false'] for x in _fc),RfCHi='%.1f'%max(x['test_false'] for x in _fc),RfCBlk=str(max(x['timely'] for x in _fc)))
 _p0=lambda v:'%.0f'%(100*v);_ci2=lambda v:'[%.0f, %.0f]'%(100*v[1],100*v[2]);_sg=lambda v:('%.2f'%v).replace('-','$-$');_ja=_ci['job_absence']
-_ho=[json.load(open(f'results/replay_main_hole_{z}.json')) for z in'fl'];assert all(h[f'{a}_{b}'].get('timely',0)==_rn[f'{a}_{b}'].get('timely',0) for h in _ho for a in'ABC' for b in(1,5,10,50));M.update(HoAdd=_n(_ho[0]['events']-_rn['events']),HoChance='%.1f'%json.load(open('results/replay_chance_main_hole_f.json'))['B_50']['chance'])
+_ho=[json.load(open(f'results/replay_main_hole_{z}.json')) for z in'fl'];assert all(h[f'{a}_{b}'].get('timely',0)==_rn[f'{a}_{b}'].get('timely',0) for h in _ho for a in'ABC' for b in(1,5,10,50));_se=json.load(open('results/seeds.json'))
+for _s in'ABC':
+    for _b,_w in((5,'Five'),(50,'Fifty')):
+        for _z,_y in((0,'a'),(1,'b'),(2,'c')):M['Se'+_s+_w+_y]=str(_se[f'{_z}_{_s}_{_b}']['timely'])
+    M['Se'+_s+'Iso']=str(max(_se[f'{z}_{_s}_5']['isolated'] for z in(0,1,2)));M['Se'+_s+'Days']=str(max(_se[f'{z}_{_s}_5']['days'] for z in(0,1,2)))
+assert all(_se[f'{z}_diff_C_A_{b}'][1]<=0<=_se[f'{z}_diff_C_A_{b}'][2] for z in(0,1,2) for b in(5,50))
+M.update(HoAdd=_n(_ho[0]['events']-_rn['events']),HoChance='%.1f'%json.load(open('results/replay_chance_main_hole_f.json'))['B_50']['chance'])
 M.update(**{'ReNine'+_s:str(_f2n[_s+'_5'].get('timely',0)) for _s in 'ABC'},**{'ReSt'+_s:str(_fs[_s+'_5'].get('timely',0)) for _s in 'ABC'},ReNineEv=_n(_f2n['events']),ReOpenSl='%.1f'%(100*_rn['open_slots']),ReOpenB=str(_rn['B_5'].get('open',0)),ReOpenBfifty=str(_rn['B_50'].get('open',0)),ReOpenBad=str(_rn['B_5']['next_label']['anomalous']),ReOpenBadFifty=str(_rn['B_50']['next_label']['anomalous']),GoBad=_n(_go['holes_then_anomalous']),GoAll=_n(_go['holes']),
  FcCI=_ci2(_ci['ratio']),FcYa=_p0(_ci['by']['year_2021']['ratio']),FcYb=_p0(_ci['by']['year_2022']['ratio']),FcLwLo=_p0(_ci['leave_week'][0]),FcLwHi=_p0(_ci['leave_week'][1]),FcLrLo=_p0(_ci['leave_rack'][0]),FcLrHi=_p0(_ci['leave_rack'][1]),FcDay=_p0(_ci['noday']['ratio'][0]),FcIso=_p0(_ci['iso']['ratio'][0]),FcIsoCI=_ci2(_ci['iso']['ratio']),JaMean='%.2f'%_ja['mean'][0],JaMed='%.2f'%_ja['median'][0],JaRfMean='%.2f'%_ja['rf_mean'][0],JaDiff=_sg(-_ja['diff_mean'][0]),JaDiffCI='[%.2f, %.2f]'%(-_ja['diff_mean'][2],-_ja['diff_mean'][1]))
 for _s in'ABC':
@@ -125,7 +131,7 @@ M['JiOnBad'],M['JiOnGood']='%.0f'%(100*JI['job_on_anom']),'%.0f'%(100*JI['job_on
 _c=lambda v:'{:,}'.format(v).replace(',','{,}')
 NT=json.load(open('results/nftime.json'));M['NtIsoOne']=str(NT['iso_single']['jobs']);M['NtIsoOneHit']='%.0f'%(100*NT['iso_single']['within30']);M['NtShared']='%.0f'%(100*NJ['shared'])
 MT=json.load(open('results/match2.json'));M['MtDup']='%.0f'%(100*MT['table_dup']);M['MtRev']='%.1f'%(100*MT['table_not_stream_keys'])
-GT=pd.DataFrame([json.loads(l) for l in open('results/graafe_t.jsonl')]).drop_duplicates(['rack','h'],keep='last');GT=GT[GT.rack.astype(int)%3==0];M['GtN']=str(len(GT));_gr=np.random.default_rng(0)
+GT=pd.DataFrame([json.loads(l) for l in open('results/graafe_t.jsonl')]).drop_duplicates(['rack','h'],keep='last');M['GtN']=str(len(GT));assert len(GT)==49;_g17=json.load(open('results/replay_g_17.json'));M.update(RgOldN=str(_g17['racks']),RgOldT=str(_g17['graph_50']['timely']),RgOldEv=str(_g17['events']),RgOldX='%.1f'%_g17['graph_50']['chance'],GtOldBusy='%.2f'%GT[GT.rack.astype(int)%3==0].time_busy.median());_gr=np.random.default_rng(0)
 def _mc(v):
     v=pd.to_numeric(v).dropna().values;b=np.median(_gr.choice(v,(2000,len(v))),1);return float(np.median(v)),*map(float,np.quantile(b,[.025,.975])),len(v)
 for _v,_V in(('row','Row'),('time','Time'),('time_noval','Nov')):
@@ -150,7 +156,7 @@ M['RsPct']='%.1f'%(100*_sh['B_5']['recall'][0])
 _de=json.load(open('results/drain_events.json'));M['PreN']=M['OnN'];M['OnDr']='%.0f'%(100*_de['first'])
 _d2=json.load(open('results/dur2h.json'));_k2=_d2['kept'];_i2='{:,}'
 M['DuEv']='{:,}'.format(_d2['events']).replace(',','{,}');M['DuKeep']='%.0f'%(100*_k2['event_share']);M['DuSamp']='%.0f'%(100*_k2['sample_share']);M['DuEither']='%.0f'%(100*_k2['either']);M['DuShared']='%.0f'%(100*_k2['machine_wide']);M['DuIso']='{:,}'.format(_k2['isolated']).replace(',','{,}');M['DuIsoDr']='%.0f'%(100*_k2['isolated_drained']);M['DuIsoHw']='%.0f'%(100*_k2['isolated_hw'])
-_rg=json.load(open('results/replay_g.json'));_kk=lambda v:'{:,}'.format(round(v)).replace(',','{,}');M['RgN']=str(_rg['nodes']);M['RgNd']=_kk(_rg['nd']);M['RgEv']=str(_rg['events'])
+_rg=json.load(open('results/replay_g.json'));_kk=lambda v:'{:,}'.format(round(v)).replace(',','{,}');M['RgN']=str(_rg['nodes']);M['RgNd']=_kk(_rg['nd']);M['RgEv']=_kk(_rg['events']);M['RgFiftyTop']=str(_rg['graph_50']['top_day']);M['RgFiftyXCI']='%.0f to %.0f'%tuple(_rg['graph_50']['chance95'])
 for _B,_bn in((5,'Five'),(50,'Fifty')):
     _x=_rg[f'graph_{_B}'];M['Rg'+_bn+'T']=str(_x['timely']);M['Rg'+_bn+'R']='%.1f'%(100*_x['recall']);M['Rg'+_bn+'X']='%.1f'%_x['chance'];M['Rg'+_bn+'D']=str(_x['days']);M['Rg'+_bn+'W']=str(_x['machine_wide']);M['Rg'+_bn+'F']='%.1f'%_x['false1000'];M['RgC'+_bn+'T']=str(_rg[f'C_{_B}']['timely'])
 WB=json.load(open('results/weekblock.json'));M['WbLo']='%.2f'%WB['rf_idle']['loo'][0];M['WbHi']='%.2f'%WB['rf_idle']['loo'][1]

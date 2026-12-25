@@ -32,7 +32,9 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Unknown outcomes, outages behind missing labels | replay5.py main s3 strict, holefirst, holelast; gaponset.py | replay_main_open_false.json, replay_main_hole_*.json, gaponset.json | same |
 | Nothing after a slot is used | test_no_future.py | printed only | same |
 | Chance level, days | replay5.py, replay_days.py | replay_chance_*.json, replay_days.json | same |
-| Graph model in the replay | replay_g6.py | replay_g.json | same |
+| Graph model in the replay, all racks | replay_g7.py | replay_g.json | same |
+| Graph model in the replay, every third rack | replay_g7.py 17 | replay_g_17.json | same |
+| Random seeds of the replay models | replay2s.py, replay3s.py, seed_split.py, seedsum.py | seeds.json | same |
 | Plans and outcomes, in time order | | PLAN_fleet.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |
