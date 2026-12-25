@@ -1,0 +1,426 @@
+{
+ "main": {
+  "events": 4900,
+  "shared": 3182,
+  "onset_slots": 746,
+  "days": 247,
+  "shared_days": 13,
+  "top_days": {
+   "2022-07-21": 802,
+   "2022-09-21": 787,
+   "2022-07-11": 585,
+   "2022-07-04": 507,
+   "2022-03-30": 348
+  },
+  "top5_share": 0.6181632653061224,
+  "unknown": 802,
+  "unknown_starts": {
+   "2022-07-21 07:30:00": 802
+  },
+  "isolated": 1718,
+  "A_1": {
+   "timely": 10,
+   "expected": 10.035548686244203,
+   "batches_with_hits": 2,
+   "batches_where_all_nodes_qualify": 2,
+   "known_state": 10,
+   "isolated": 0,
+   "without_4jul": 10,
+   "hw_without_4jul": 0
+  },
+  "A_5": {
+   "timely": 16,
+   "expected": 16.657467444026246,
+   "batches_with_hits": 2,
+   "batches_where_all_nodes_qualify": 2,
+   "known_state": 16,
+   "isolated": 0,
+   "without_4jul": 16,
+   "hw_without_4jul": 0
+  },
+  "A_10": {
+   "timely": 35,
+   "expected": 36.0280687994585,
+   "batches_with_hits": 3,
+   "batches_where_all_nodes_qualify": 3,
+   "known_state": 35,
+   "isolated": 0,
+   "without_4jul": 35,
+   "hw_without_4jul": 0
+  },
+  "A_50": {
+   "timely": 56,
+   "expected": 64.03427030155734,
+   "batches_with_hits": 5,
+   "batches_where_all_nodes_qualify": 2,
+   "known_state": 56,
+   "isolated": 10,
+   "without_4jul": 48,
+   "hw_without_4jul": 0
+  },
+  "B_1": {
+   "timely": 1,
+   "expected": 0.04155896062371831,
+   "batches_with_hits": 1,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 1,
+   "isolated": 1,
+   "without_4jul": 1,
+   "hw_without_4jul": 1
+  },
+  "B_5": {
+   "timely": 1,
+   "expected": 0.18826887228605083,
+   "batches_with_hits": 1,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 1,
+   "isolated": 1,
+   "without_4jul": 1,
+   "hw_without_4jul": 1
+  },
+  "B_10": {
+   "timely": 2,
+   "expected": 0.42668492158604315,
+   "batches_with_hits": 2,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 2,
+   "isolated": 2,
+   "without_4jul": 2,
+   "hw_without_4jul": 1
+  },
+  "B_50": {
+   "timely": 8,
+   "expected": 4.121124788048942,
+   "batches_with_hits": 7,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 8,
+   "isolated": 7,
+   "without_4jul": 7,
+   "hw_without_4jul": 3
+  },
+  "C_1": {
+   "timely": 6,
+   "expected": 6.152269752003594,
+   "batches_with_hits": 2,
+   "batches_where_all_nodes_qualify": 2,
+   "known_state": 6,
+   "isolated": 0,
+   "without_4jul": 6,
+   "hw_without_4jul": 0
+  },
+  "C_5": {
+   "timely": 18,
+   "expected": 18.310943141022676,
+   "batches_with_hits": 3,
+   "batches_where_all_nodes_qualify": 3,
+   "known_state": 18,
+   "isolated": 0,
+   "without_4jul": 18,
+   "hw_without_4jul": 0
+  },
+  "C_10": {
+   "timely": 27,
+   "expected": 26.599039426685714,
+   "batches_with_hits": 6,
+   "batches_where_all_nodes_qualify": 5,
+   "known_state": 27,
+   "isolated": 1,
+   "without_4jul": 27,
+   "hw_without_4jul": 1
+  },
+  "C_50": {
+   "timely": 57,
+   "expected": 50.482190785429424,
+   "batches_with_hits": 15,
+   "batches_where_all_nodes_qualify": 5,
+   "known_state": 56,
+   "isolated": 10,
+   "without_4jul": 56,
+   "hw_without_4jul": 6
+  },
+  "events_without_4jul": 4393
+ },
+ "short": {
+  "events": 4733,
+  "shared": 3007,
+  "onset_slots": 749,
+  "days": 248,
+  "shared_days": 13,
+  "top_days": {
+   "2022-07-21": 797,
+   "2022-09-21": 787,
+   "2022-07-11": 585,
+   "2022-07-04": 486,
+   "2022-03-30": 221
+  },
+  "top5_share": 0.6076484259454891,
+  "unknown": 797,
+  "unknown_starts": {
+   "2022-07-21 07:30:00": 797
+  },
+  "isolated": 1726,
+  "A_1": {
+   "timely": 0,
+   "expected": 0.04174149708019717,
+   "batches_with_hits": 0,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 0,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "A_5": {
+   "timely": 0,
+   "expected": 0.0810059727879131,
+   "batches_with_hits": 0,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 0,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "A_10": {
+   "timely": 1,
+   "expected": 0.375263849452335,
+   "batches_with_hits": 1,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 1,
+   "isolated": 1,
+   "without_4jul": 1,
+   "hw_without_4jul": 0
+  },
+  "A_50": {
+   "timely": 4,
+   "expected": 5.967798956809889,
+   "batches_with_hits": 4,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 4,
+   "isolated": 3,
+   "without_4jul": 4,
+   "hw_without_4jul": 1
+  },
+  "B_1": {
+   "timely": 316,
+   "expected": 307.28494021359063,
+   "batches_with_hits": 8,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 316,
+   "isolated": 8,
+   "without_4jul": 8,
+   "hw_without_4jul": 8
+  },
+  "B_5": {
+   "timely": 320,
+   "expected": 308.457043452343,
+   "batches_with_hits": 12,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 320,
+   "isolated": 11,
+   "without_4jul": 11,
+   "hw_without_4jul": 10
+  },
+  "B_10": {
+   "timely": 321,
+   "expected": 308.7583199658036,
+   "batches_with_hits": 13,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 321,
+   "isolated": 12,
+   "without_4jul": 12,
+   "hw_without_4jul": 11
+  },
+  "B_50": {
+   "timely": 330,
+   "expected": 311.356570577921,
+   "batches_with_hits": 20,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 330,
+   "isolated": 21,
+   "without_4jul": 21,
+   "hw_without_4jul": 13
+  },
+  "C_1": {
+   "timely": 0,
+   "expected": 0.03252225232198142,
+   "batches_with_hits": 0,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 0,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "C_5": {
+   "timely": 0,
+   "expected": 0.07017060169092815,
+   "batches_with_hits": 0,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 0,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "C_10": {
+   "timely": 11,
+   "expected": 9.991197274671611,
+   "batches_with_hits": 2,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 11,
+   "isolated": 1,
+   "without_4jul": 1,
+   "hw_without_4jul": 1
+  },
+  "C_50": {
+   "timely": 250,
+   "expected": 235.75156658867115,
+   "batches_with_hits": 15,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 250,
+   "isolated": 14,
+   "without_4jul": 15,
+   "hw_without_4jul": 8
+  },
+  "events_without_4jul": 4247
+ },
+ "long": {
+  "events": 5401,
+  "shared": 3718,
+  "onset_slots": 742,
+  "days": 247,
+  "shared_days": 14,
+  "top_days": {
+   "2022-07-21": 810,
+   "2022-09-21": 786,
+   "2022-07-11": 585,
+   "2022-03-30": 571,
+   "2022-07-04": 518
+  },
+  "top5_share": 0.6054434364006666,
+  "unknown": 840,
+  "unknown_starts": {
+   "2022-07-21 07:30:00": 810,
+   "2022-05-17 07:45:00": 30
+  },
+  "isolated": 1683,
+  "A_1": {
+   "timely": 85,
+   "expected": 87.82648792742728,
+   "batches_with_hits": 8,
+   "batches_where_all_nodes_qualify": 6,
+   "known_state": 85,
+   "isolated": 4,
+   "without_4jul": 85,
+   "hw_without_4jul": 4
+  },
+  "A_5": {
+   "timely": 102,
+   "expected": 102.07358458855826,
+   "batches_with_hits": 11,
+   "batches_where_all_nodes_qualify": 7,
+   "known_state": 101,
+   "isolated": 12,
+   "without_4jul": 95,
+   "hw_without_4jul": 5
+  },
+  "A_10": {
+   "timely": 106,
+   "expected": 106.9996791776354,
+   "batches_with_hits": 11,
+   "batches_where_all_nodes_qualify": 7,
+   "known_state": 105,
+   "isolated": 12,
+   "without_4jul": 99,
+   "hw_without_4jul": 5
+  },
+  "A_50": {
+   "timely": 110,
+   "expected": 120.11548013292153,
+   "batches_with_hits": 10,
+   "batches_where_all_nodes_qualify": 6,
+   "known_state": 109,
+   "isolated": 12,
+   "without_4jul": 103,
+   "hw_without_4jul": 6
+  },
+  "B_1": {
+   "timely": 0,
+   "expected": 0.025726858113453148,
+   "batches_with_hits": 0,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 0,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "B_5": {
+   "timely": 1,
+   "expected": 1.1316066013255097,
+   "batches_with_hits": 1,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 1,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "B_10": {
+   "timely": 1,
+   "expected": 1.356158097575788,
+   "batches_with_hits": 1,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 1,
+   "isolated": 0,
+   "without_4jul": 0,
+   "hw_without_4jul": 0
+  },
+  "B_50": {
+   "timely": 4,
+   "expected": 3.7068557739064394,
+   "batches_with_hits": 4,
+   "batches_where_all_nodes_qualify": 0,
+   "known_state": 4,
+   "isolated": 3,
+   "without_4jul": 3,
+   "hw_without_4jul": 0
+  },
+  "C_1": {
+   "timely": 34,
+   "expected": 35.18538358062845,
+   "batches_with_hits": 5,
+   "batches_where_all_nodes_qualify": 5,
+   "known_state": 33,
+   "isolated": 0,
+   "without_4jul": 34,
+   "hw_without_4jul": 3
+  },
+  "C_5": {
+   "timely": 76,
+   "expected": 82.76190579274267,
+   "batches_with_hits": 9,
+   "batches_where_all_nodes_qualify": 7,
+   "known_state": 75,
+   "isolated": 1,
+   "without_4jul": 76,
+   "hw_without_4jul": 4
+  },
+  "C_10": {
+   "timely": 101,
+   "expected": 109.42923365404063,
+   "batches_with_hits": 9,
+   "batches_where_all_nodes_qualify": 7,
+   "known_state": 101,
+   "isolated": 1,
+   "without_4jul": 101,
+   "hw_without_4jul": 4
+  },
+  "C_50": {
+   "timely": 212,
+   "expected": 211.70384562668164,
+   "batches_with_hits": 17,
+   "batches_where_all_nodes_qualify": 9,
+   "known_state": 211,
+   "isolated": 10,
+   "without_4jul": 210,
+   "hw_without_4jul": 10
+  },
+  "events_without_4jul": 4883
+ }
+}

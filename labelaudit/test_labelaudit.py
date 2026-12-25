@@ -147,3 +147,10 @@ def test_replay_lists_alerts_with_an_unknown_outcome():
     d.loc[(d.node == 0) & (d.time == t0 + k * pd.Timedelta("15min")), "score"] = 9
     x = la.replay_alerts(d, HALF, 5); hole = d[~((d.node == 0) & (d.time == t0 + (k + 2) * pd.Timedelta("15min")))]; y = la.replay_alerts(hole, HALF, 5)
     assert x.unknown == 0 and y.unknown == 1 and y.in_time == x.in_time == 20
+
+
+def test_replay_without_any_event_still_counts_false_alerts():
+    t = pd.date_range("2024-01-01", periods=192, freq="15min"); d = pd.DataFrame({"node": 0, "time": t, "label": 0, "score": 0.0, "busy": True})
+    x = la.replay_alerts(d, t[96], 5); assert x.events == x.alerts == 0 and np.isnan(x.recall)
+    d.loc[100, "score"] = d.loc[30, "score"] = 1.0; x = la.replay_alerts(d, t[96], 11000)
+    assert x.alerts >= 1 and x.false_per_1000_node_days > 0 and x.in_time == 0 and x.chance == 0

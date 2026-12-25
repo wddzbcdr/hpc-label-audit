@@ -238,7 +238,8 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
     hit, sent, false, unknown = run_alerts(test, levels[a])
     k = key[test]
     i = np.searchsorted(events, k + 1 + lo)
-    e = np.where((i < len(events)) & (events[np.minimum(i, len(events) - 1)] <= k + 1 + hi), i, -1)
+    after = np.r_[events, np.iinfo(np.int64).max][i]           # first event a timely alert could meet; none left: never
+    e = np.where(after <= k + 1 + hi, i, -1)
     reachable = np.unique(e[e >= 0])
     rng = np.random.default_rng(seed)
 
@@ -254,6 +255,6 @@ def replay_alerts(df, limit_until, budget, lead=("30min", "90min"), quiet="60min
     chance = [random_hits() for _ in range(boot)] if sent else [0]
     day = {int((x % width) * step / pd.Timedelta("1D")) for x in hit}
     return pd.Series({"node_days": days(test), "events": len(reachable), "alerts": sent, "in_time": len(hit), "unknown": unknown,
-                      "days_with_hits": len(day), "recall": len(hit) / max(len(reachable), 1),
+                      "days_with_hits": len(day), "recall": len(hit) / len(reachable) if len(reachable) else np.nan,
                       "false_per_1000_node_days": 1000 * false / max(days(test), 1e-9),
                       "chance": float(np.mean(chance)), "limit": levels[a]})

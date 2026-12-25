@@ -22,6 +22,22 @@ This needs no download. It runs
 
 To run the experiments from the start you need the raw data (below). Run every script from the root of the repository. Downloads and intermediate files go to `work/` and `data/`. `MANIFEST.md` gives the order for the replay. The scripts come from a research log, not a package: they expect the intermediate files of earlier steps, and only the steps above have been tested from a clean copy.
 
+## From the raw data to the caches
+This is the order of the steps behind the replay and the split of the AUC. It shows what each step reads and writes; the whole chain has not been run again from a clean copy.
+
+| Step | Script | Reads | Writes |
+|---|---|---|---|
+| 1 | `occ.py` | job tables of the raw months (`plugin=job_table`: nodes, start, end, state) | `work/occ.npy`: one bit per node and 15-minute slot, 1 = a recorded job |
+| 2 | `reduce.py` | one archive per rack of the 15-minute release (`work/all/<rack>.tar`) | labels and a few columns per node in `work/red/` |
+| 3 | `shared.py` | labels | `work/shared.npy`: slots with at least 10% of the nodes anomalous |
+| 4 | `quality.py`, `quality2.py` | `occ.npy`, `slurm_pub` stream, job tables, labels | `work/gapr5.npy`: slots left out by the week rule; weekly counts in `results/quality2.parquet` |
+| 5 | `rolling.py`, `rollingall.py` | rack archives, `occ.npy` | forest scores per node; `strict_rerun.py` compares them with `rollstrict.py`, which chooses the sensors from past rows only |
+| 6 | `cells_cache.py` | step 5, `gapr5.npy` | `results/cache_pairs.npz` |
+| 7 | `replay1.py`, `replay2.py`, `replay3.py`, `replay3u.py` | rack archives, `occ.npy`, `gapr5.npy` | training samples, models and scores in `work/rep/`; the 64 sensor statistics are listed in `results/replay_cols.json` |
+| 8 | `replay5.py main s3 follow`, `replay_cache.py` | step 7 | the alerts and counts in `results/`, `results/cache_main.npz` |
+
+The week rule uses finished jobs of the whole week. It selects the weeks of the study in hindsight; `test_no_future.py` keeps this selection fixed and checks only that nothing after a slot changes whether the slot can raise an alert.
+
 ## Data sources
 | Data | Address |
 |---|---|

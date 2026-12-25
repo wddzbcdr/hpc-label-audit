@@ -1,0 +1,71 @@
+{
+ "weeks": {
+  "all_rules": 81,
+  "without_500": 81
+ },
+ "ranks": {
+  "calibrations": 72,
+  "lo": 221,
+  "hi": 321
+ },
+ "silence_main": [],
+ "main_5": {
+  "history": 16,
+  "both": 18,
+  "shared": 3,
+  "both_only": 15,
+  "history_only": 13
+ },
+ "main_50": {
+  "history": 56,
+  "both": 57,
+  "shared": 45,
+  "both_only": 12,
+  "history_only": 11
+ },
+ "silence_short": [
+  {
+   "set": "B",
+   "target": 10,
+   "node": 843,
+   "minutes": 30,
+   "kind": "unmatched"
+  },
+  {
+   "set": "B",
+   "target": 50,
+   "node": 843,
+   "minutes": 30,
+   "kind": "unmatched"
+  }
+ ],
+ "short_5": {
+  "history": 0,
+  "both": 0,
+  "shared": 0,
+  "both_only": 0,
+  "history_only": 0
+ },
+ "short_50": {
+  "history": 4,
+  "both": 250,
+  "shared": 0,
+  "both_only": 250,
+  "history_only": 4
+ },
+ "silence_long": [],
+ "long_5": {
+  "history": 102,
+  "both": 76,
+  "shared": 60,
+  "both_only": 16,
+  "history_only": 42
+ },
+ "long_50": {
+  "history": 110,
+  "both": 212,
+  "shared": 93,
+  "both_only": 119,
+  "history_only": 17
+ }
+}

@@ -3,16 +3,16 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 
 | Item | Script | Result file | Public source |
 |---|---|---|---|
-| Table I, Figs. 1 and 2 | planned.py, results.py | results.json (windows, events) | Zenodo 7541722; EUROfusion OC-61 minutes |
+| Table 1, Figs. 1 and 2 | planned.py, results.py | results.json (windows, events) | Zenodo 7541722; EUROfusion OC-61 minutes |
 | Label against the raw check | nagall.py, nag3.py | nagios summaries in data/nagios | raw Marconi100 months |
 | Drain share by sample, event, first sample | drain_ev.py | drain_events.json | scripts/months |
 | Other checks firing first | nagons846.py | months846/*.onset.json | data/nagios |
 | 30 events for human judgement | eye.py | eye_events.pdf, eye_key.json | public release, scripts/months |
 | NODE_FAIL timing | nfjob.py, nftime.py | nfjob.json, nftime.json | raw job table |
 | Fig. 3, job-table gap | quality2.py, match2.py, figjobs.py | quality2.json, match2.json | slurm_pub and job_table |
-| Table II, rolling test | rollfull4.py, weekblock.py | rollfull4_*_r5.json, weekblock.json | Zenodo 7541722 and raw jobs |
+| Table 3, rolling test | rollfull4.py, weekblock.py | rollfull4_*_r5.json, weekblock.json | Zenodo 7541722 and raw jobs |
 | Outages counted once | rollstr_all.py | rollstr_all_r5.json | same |
-| Table III, Eq. 1 | cells.py | cells.json | same |
+| Table 4, Eq. 1 | cells.py | cells.json | same |
 | Interval, years, racks, job-absence baseline | cells_ci.py | cells_ci.json | same |
 | Sensors chosen from past rows only | selcheck.py, selcheck80.py, covall.py | strictcmp.json | same |
 | Sensor groups | attr.py, attrsum.py | attr.json | same |
@@ -22,10 +22,10 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Lisa, second log | lisapair.py | lisapair.json | Zenodo 12750561 |
 | Summit | sm_get.py, sm_ev.py, sm_score.py | summit_cc1.json | ClusterWise |
 | Adastra, CC-IN2P3, GWDG | adastra5.py, in2p3.py, gwdg.py | same names, .json | Zenodo 21834931, 18668107; GWDG release |
-| Table IV, graph model | graafe.py, no388.py | graafe.jsonl | Zenodo 7541722 |
+| Table 5, graph model | graafe.py, no388.py | graafe.jsonl | Zenodo 7541722 |
 | Graph model on a real clock | graafe_t2.py | graafe_t.jsonl | same |
 | Prediction (appendix table) | antic_full.py, antic_job.py | antic_full.jsonl, antic_job.json | same |
-| Alert replay (Tables of Section VI) | replay_lib.py, replay1.py, replay2.py, replay3.py, replay3u.py, replay5.py WINDOW s3 follow (rules in replay_core.py) | replay_main, _short, _long .json, folds_*.json, alerts_*.parquet | same |
+| Alert replay (Tables 6 and 7) | replay_lib.py, replay1.py, replay2.py, replay3.py, replay3u.py, replay5.py WINDOW s3 follow (rules in replay_core.py) | replay_main, _short, _long .json, folds_*.json, alerts_*.parquet | same |
 | Recomputed from caches | replay_from_cache.py, cells_from_cache.py | cache_main.npz, cache_pairs.npz (written by replay_cache.py, cells_cache.py) | none needed |
 | False alerts against events caught (figure) | replay_curve.py | curve_main.json | same |
 | Earlier replay rules | replay4.py (first run), replay5.py main s3 (next nine labels required) | first_run/, rule_nine_labels/ | same |
@@ -41,6 +41,11 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Replay on Lisa (Appendix B) | lisa_lab.py, lisa_grid.py, lisa_replay.py | lisa_replay.json | Zenodo 13685426 |
 | Job occupancy rebuilt from the raw job tables with separate code | occupancy_check.py | compared with occ.npy | raw jobs |
 | Random seeds of the replay models | replay2s.py, replay3s.py, seed_split.py, seedsum.py | seeds.json | same |
+| Same alert times, nodes at random; events with the state unknown | fixed_time.py, fixed_time_alt.py | fixed_time.json, fixed_time_alt.json | none needed for the first script |
+| Samples without a score | unscored.py | unscored.json | public release |
+| Candidate thresholds, shared hits, silence across blocks | review4_checks.py | review4.json | none needed |
+| Forest trained again with sensors from past rows | strict_rerun.py | strict_rerun.json | public release |
+| Boosting and logistic regression in the rolling test | roll_other.py, roll_other_sum.py | roll_other.json | public release |
 | Plans and outcomes, in time order | | PLAN_fleet.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |

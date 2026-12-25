@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "anomalous_no_job": {
+   "samples": 405859,
+   "missing_reading": 73931,
+   "no_model": 4584,
+   "unscored": 0.19345388423073037
+  },
+  "anomalous_job": {
+   "samples": 22719,
+   "missing_reading": 246,
+   "no_model": 0,
+   "unscored": 0.01082794137065892
+  },
+  "normal_no_job": {
+   "samples": 2494244,
+   "missing_reading": 10218,
+   "no_model": 0,
+   "unscored": 0.004096632085714149
+  },
+  "normal_job": {
+   "samples": 26328800,
+   "missing_reading": 150886,
+   "no_model": 0,
+   "unscored": 0.005730834675336514
+  }
+ },
+ "scored": {
+  "nodes": 846,
+  "mean_auc": 0.8419155595690866,
+  "share": 0.9523773919760226,
+  "parts": [
+   0.0077,
+   0.3256,
+   -0.0017,
+   0.0102
+  ]
+ },
+ "high": {
+  "nodes": 846,
+  "mean_auc": 0.883602986712698,
+  "share": 0.9461136410868601,
+  "parts": [
+   0.0151,
+   0.3629,
+   -0.0011,
+   0.0067
+  ]
+ },
+ "low": {
+  "nodes": 846,
+  "mean_auc": 0.574192548461562,
+  "share": 0.9825341680950704,
+  "parts": [
+   -0.004,
+   0.0729,
+   -0.0011,
+   0.0065
+  ]
+ }
+}

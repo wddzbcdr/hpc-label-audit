@@ -1,0 +1,40 @@
+{
+ "short_B_5_without_4jul": {
+  "timely": 11,
+  "expected": 0.22258734096974597,
+  "batches_with_hits": 10,
+  "batches_where_all_nodes_qualify": 0,
+  "lead15": 8,
+  "nodes": 11
+ },
+ "R_B_50": {
+  "timely": 36,
+  "expected": 20.050345093296997,
+  "batches_with_hits": 26,
+  "batches_where_all_nodes_qualify": 1
+ },
+ "L_B_50": {
+  "timely": 4,
+  "expected": 3.2009919467991446,
+  "batches_with_hits": 3,
+  "batches_where_all_nodes_qualify": 0
+ },
+ "F_B_50": {
+  "timely": 6,
+  "expected": 3.682553901306962,
+  "batches_with_hits": 6,
+  "batches_where_all_nodes_qualify": 0
+ },
+ "Q_B_50": {
+  "timely": 10,
+  "expected": 4.871317208986762,
+  "batches_with_hits": 10,
+  "batches_where_all_nodes_qualify": 0
+ },
+ "S_B_50": {
+  "timely": 7,
+  "expected": 6.0214541093724785,
+  "batches_with_hits": 7,
+  "batches_where_all_nodes_qualify": 1
+ }
+}
