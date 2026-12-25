@@ -13,6 +13,8 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Table II, rolling test | rollfull4.py, weekblock.py | rollfull4_*_r5.json, weekblock.json | Zenodo 7541722 and raw jobs |
 | Outages counted once | rollstr_all.py | rollstr_all_r5.json | same |
 | Table III, Eq. 1 | cells.py | cells.json | same |
+| Interval, years, racks, job-absence baseline | cells_ci.py | cells_ci.json | same |
+| Sensors chosen from past rows only | selcheck.py, selcheck80.py, covall.py | strictcmp.json | same |
 | Sensor groups | attr.py, attrsum.py | attr.json | same |
 | Average precision, alarms per day | apfa.py | apfa.json | same |
 | Fig. 4 | figsteps.py | the files above, lisa_full_oct.json | |
@@ -23,9 +25,14 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Table IV, graph model | graafe.py, no388.py | graafe.jsonl | Zenodo 7541722 |
 | Graph model on a real clock | graafe_t2.py | graafe_t.jsonl | same |
 | Prediction (appendix table) | antic_full.py, antic_job.py | antic_full.jsonl, antic_job.json | same |
-| Table V, VI, alert replay | replay_lib.py, replay1.py to replay4.py | replay_main, _short, _long .json | same |
-| Chance level, days | replay_chance.py, replay_days.py | replay_chance_*.json, replay_days.json | same |
-| Graph model in the replay | replay_g.py | replay_g.json | same |
+| Alert replay (Tables of Section VI) | replay_lib.py, replay1.py, replay2.py, replay3.py, replay3u.py, replay5.py WINDOW s3 follow (rules in replay_core.py) | replay_main, _short, _long .json, folds_*.json, alerts_*.parquet | same |
+| Recomputed from caches | replay_from_cache.py, cells_from_cache.py | cache_main.npz, cache_pairs.npz (written by replay_cache.py, cells_cache.py) | none needed |
+| False alerts against events caught (figure) | replay_curve.py | curve_main.json | same |
+| Earlier replay rules | replay4.py (first run), replay5.py main s3 (next nine labels required) | first_run/, rule_nine_labels/ | same |
+| Unknown outcomes, outages behind missing labels | replay5.py main s3 strict, holefirst, holelast; gaponset.py | replay_main_open_false.json, replay_main_hole_*.json, gaponset.json | same |
+| Nothing after a slot is used | test_no_future.py | printed only | same |
+| Chance level, days | replay5.py, replay_days.py | replay_chance_*.json, replay_days.json | same |
+| Graph model in the replay | replay_g6.py | replay_g.json | same |
 | Plans and outcomes, in time order | | PLAN_fleet.md | |
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |

@@ -1,0 +1,15 @@
+{
+ "coverage": {
+  "nodes": 846,
+  "pos": 428578,
+  "neg": 28823044,
+  "pos_unscored": 0.18377284881631817,
+  "neg_unscored": 0.005589416579317552
+ },
+ "selection": {
+  "nodes": 846,
+  "node_blocks": 5069,
+  "differ": 0,
+  "nearest_to_half": 0.3118854556719916
+ }
+}

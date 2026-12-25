@@ -1,20 +1,29 @@
 {
  "win": "long",
+ "mode": "follow",
+ "open_slots": 0.007118816462701286,
  "weeks": 56,
- "node_days": 264925.65625,
+ "node_days": 266825.1354166667,
  "events": 5401,
  "shared": 3718,
  "nodes": 846,
+ "hits_outside_event_list": 0,
  "A_1": {
-  "alerts": 3548,
+  "alerts": 3552,
+  "next_label": {
+   "normal": 3,
+   "anomalous": 0,
+   "none": 0
+  },
   "unmatched": 3425,
   "timely": 85,
   "repeat": 22,
-  "late": 16,
+  "late": 17,
+  "open": 3,
   "false_per_1000nd": [
-   12.9885,
-   1.4758,
-   33.3931
+   12.8998,
+   1.4691,
+   33.0771
   ],
   "recall": [
    0.0157,
@@ -41,15 +50,21 @@
   "top2_racks": 0.36470588235294116
  },
  "A_5": {
-  "alerts": 5333,
+  "alerts": 5346,
+  "next_label": {
+   "normal": 11,
+   "anomalous": 0,
+   "none": 0
+  },
   "unmatched": 5184,
   "timely": 102,
   "repeat": 33,
-  "late": 14,
+  "late": 16,
+  "open": 11,
   "false_per_1000nd": [
-   19.6206,
-   3.0256,
-   50.1622
+   19.4884,
+   3.0031,
+   49.8111
   ],
   "recall": [
    0.0189,
@@ -69,22 +84,28 @@
   "precision": [
    0.0192,
    0.0012,
-   0.1541
+   0.154
   ],
   "lead_min": 120.0,
   "racks": 23,
   "top2_racks": 0.30392156862745096
  },
  "A_10": {
-  "alerts": 5561,
-  "unmatched": 5400,
+  "alerts": 5579,
+  "next_label": {
+   "normal": 15,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 5401,
   "timely": 106,
   "repeat": 35,
-  "late": 20,
+  "late": 22,
+  "open": 15,
   "false_per_1000nd": [
-   20.4586,
-   3.4087,
-   51.5408
+   20.3242,
+   3.3927,
+   51.0668
   ],
   "recall": [
    0.0196,
@@ -104,22 +125,28 @@
   "precision": [
    0.0192,
    0.0012,
-   0.1429
+   0.1418
   ],
   "lead_min": 120.0,
   "racks": 23,
   "top2_racks": 0.29245283018867924
  },
  "A_50": {
-  "alerts": 15298,
+  "alerts": 15392,
+  "next_label": {
+   "normal": 92,
+   "anomalous": 0,
+   "none": 0
+  },
   "unmatched": 15123,
   "timely": 110,
+  "open": 92,
   "repeat": 54,
-  "late": 11,
+  "late": 13,
   "false_per_1000nd": [
-   57.1255,
-   21.7773,
-   116.2971
+   56.7263,
+   21.6707,
+   115.6638
   ],
   "recall": [
    0.0204,
@@ -139,19 +166,25 @@
   "precision": [
    0.0072,
    0.0004,
-   0.0291
+   0.029
   ],
   "lead_min": 120.0,
   "racks": 22,
   "top2_racks": 0.2818181818181818
  },
  "B_1": {
-  "alerts": 150,
+  "alerts": 153,
+  "next_label": {
+   "normal": 3,
+   "anomalous": 0,
+   "none": 0
+  },
   "unmatched": 150,
+  "open": 3,
   "false_per_1000nd": [
-   0.5662,
-   0.3825,
-   0.7615
+   0.5622,
+   0.3798,
+   0.7577
   ],
   "recall": [
    0.0,
@@ -178,14 +211,20 @@
   "top2_racks": 0.0
  },
  "B_5": {
-  "alerts": 888,
-  "unmatched": 886,
+  "alerts": 903,
+  "next_label": {
+   "normal": 14,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 887,
+  "open": 14,
   "late": 1,
   "timely": 1,
   "false_per_1000nd": [
-   3.3481,
-   2.4885,
-   4.3199
+   3.328,
+   2.4642,
+   4.3146
   ],
   "recall": [
    0.0002,
@@ -205,21 +244,27 @@
   "precision": [
    0.0011,
    0.0,
-   0.0041
+   0.004
   ],
   "lead_min": 60.0,
   "racks": 1,
   "top2_racks": 1.0
  },
  "B_10": {
-  "alerts": 2058,
-  "unmatched": 2055,
-  "late": 2,
+  "alerts": 2080,
+  "next_label": {
+   "normal": 30,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 2048,
+  "open": 30,
+  "late": 1,
   "timely": 1,
   "false_per_1000nd": [
-   7.7644,
-   5.6391,
-   10.2301
+   7.6792,
+   5.5686,
+   10.121
   ],
   "recall": [
    0.0002,
@@ -246,14 +291,20 @@
   "top2_racks": 1.0
  },
  "B_50": {
-  "alerts": 11132,
-  "unmatched": 11120,
+  "alerts": 11152,
+  "next_label": {
+   "normal": 83,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 11057,
+  "open": 83,
   "late": 8,
   "timely": 4,
   "false_per_1000nd": [
-   42.0042,
-   30.8649,
-   54.7138
+   41.4691,
+   30.4181,
+   54.1462
   ],
   "recall": [
    0.0007,
@@ -280,15 +331,20 @@
   "top2_racks": 0.75
  },
  "C_1": {
-  "alerts": 861,
-  "unmatched": 797,
+  "alerts": 859,
+  "next_label": {
+   "normal": 0,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 794,
   "timely": 34,
-  "late": 29,
+  "late": 30,
   "repeat": 1,
   "false_per_1000nd": [
-   3.1179,
-   1.1709,
-   5.6602
+   3.0882,
+   1.1487,
+   5.6409
   ],
   "recall": [
    0.0063,
@@ -306,29 +362,35 @@
    0.0282
   ],
   "precision": [
-   0.0395,
+   0.0396,
    0.0,
-   0.1333
+   0.1339
   ],
   "lead_min": 75.0,
   "racks": 17,
   "top2_racks": 0.29411764705882354
  },
  "C_5": {
-  "alerts": 2474,
-  "unmatched": 2362,
-  "timely": 79,
+  "alerts": 2447,
+  "next_label": {
+   "normal": 7,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 2331,
+  "timely": 76,
   "late": 21,
   "repeat": 12,
+  "open": 7,
   "false_per_1000nd": [
-   8.995,
-   3.4406,
-   15.7665
+   8.8148,
+   3.3144,
+   15.5393
   ],
   "recall": [
-   0.0146,
+   0.0141,
    0.0002,
-   0.0413
+   0.0397
   ],
   "recall_iso": [
    0.0006,
@@ -336,29 +398,35 @@
    0.0021
   ],
   "recall_shared": [
-   0.021,
+   0.0202,
    0.0,
-   0.0727
+   0.07
   ],
   "precision": [
-   0.0321,
+   0.0313,
    0.0005,
-   0.1123
+   0.1108
   ],
   "lead_min": 75.0,
-  "racks": 27,
-  "top2_racks": 0.24050632911392406
+  "racks": 26,
+  "top2_racks": 0.25
  },
  "C_10": {
-  "alerts": 3847,
-  "unmatched": 3709,
+  "alerts": 3858,
+  "next_label": {
+   "normal": 24,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 3695,
   "timely": 101,
-  "repeat": 22,
-  "late": 15,
+  "open": 24,
+  "repeat": 21,
+  "late": 17,
   "false_per_1000nd": [
-   14.0568,
-   5.9212,
-   23.9436
+   13.9117,
+   5.8906,
+   23.8
   ],
   "recall": [
    0.0187,
@@ -376,7 +444,7 @@
    0.0932
   ],
   "precision": [
-   0.0264,
+   0.0265,
    0.0002,
    0.0897
   ],
@@ -385,15 +453,21 @@
   "top2_racks": 0.25742574257425743
  },
  "C_50": {
-  "alerts": 15240,
-  "unmatched": 14905,
+  "alerts": 15388,
+  "next_label": {
+   "normal": 317,
+   "anomalous": 0,
+   "none": 0
+  },
+  "unmatched": 14732,
+  "open": 317,
   "timely": 212,
-  "late": 90,
-  "repeat": 33,
+  "late": 92,
+  "repeat": 35,
   "false_per_1000nd": [
-   56.6008,
-   31.8036,
-   86.2552
+   55.557,
+   31.2942,
+   84.8802
   ],
   "recall": [
    0.0393,
@@ -411,9 +485,9 @@
    0.1678
   ],
   "precision": [
-   0.0139,
+   0.0141,
    0.0008,
-   0.0425
+   0.0429
   ],
   "lead_min": 75.0,
   "racks": 48,
@@ -430,9 +504,9 @@
   -0.0003
  ],
  "diff_C_A_5": [
-  -0.0043,
-  -0.0202,
-  0.0055
+  -0.0048,
+  -0.0215,
+  0.005
  ],
  "diff_B_A_5": [
   -0.0187,

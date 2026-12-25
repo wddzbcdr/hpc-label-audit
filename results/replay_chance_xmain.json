@@ -1,35 +1,39 @@
 {
  "win": "main",
  "B_1": {
-  "alerts": 606,
+  "alerts": 597,
+  "random_alerts": 596.9999999999618,
   "timely": 1,
-  "chance": 0.581,
+  "chance": 0.584,
   "lo": 0.0,
   "hi": 2.0,
-  "p_ge": 0.444
+  "p_ge": 0.441
  },
  "B_5": {
-  "alerts": 1660,
+  "alerts": 1663,
+  "random_alerts": 1663.0000000000161,
   "timely": 3,
-  "chance": 1.073,
+  "chance": 1.082,
   "lo": 0.0,
-  "hi": 4.0,
-  "p_ge": 0.096
+  "hi": 3.0,
+  "p_ge": 0.098
  },
  "B_10": {
-  "alerts": 3070,
+  "alerts": 3099,
+  "random_alerts": 3098.9999999999222,
   "timely": 3,
-  "chance": 1.785,
+  "chance": 1.852,
   "lo": 0.0,
   "hi": 5.0,
-  "p_ge": 0.277
+  "p_ge": 0.309
  },
  "B_50": {
-  "alerts": 13472,
+  "alerts": 13403,
+  "random_alerts": 13402.999999999698,
   "timely": 10,
-  "chance": 8.096,
+  "chance": 8.04,
   "lo": 3.0,
   "hi": 14.0,
-  "p_ge": 0.288
+  "p_ge": 0.289
  }
 }

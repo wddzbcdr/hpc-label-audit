@@ -1,0 +1,19 @@
+{
+ "win": {
+  "main": 4900,
+  "short": 4733,
+  "long": 5401
+ },
+ "long_not_main": 581,
+ "main_not_long": 80,
+ "long_not_main_shared": 0.9672977624784854,
+ "long_not_main_nojob_in_last_30_90": 1.0,
+ "late_B_5": {
+  "15.0": 295,
+  "0.0": 22
+ },
+ "late_B_5_top_day": [
+  "2022-07-04",
+  294
+ ]
+}

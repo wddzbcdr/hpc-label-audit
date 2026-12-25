@@ -1,19 +1,28 @@
 {
  "win": "main",
+ "mode": "follow",
+ "open_slots": 0.005544127234077655,
  "weeks": 56,
- "node_days": 264925.65625,
- "events": 4898,
- "shared": 3181,
+ "node_days": 266825.1354166667,
+ "events": 4900,
+ "shared": 3182,
  "nodes": 846,
+ "hits_outside_event_list": 0,
  "B_1": {
-  "alerts": 606,
-  "late": 325,
-  "unmatched": 280,
+  "alerts": 597,
+  "next_label": {
+   "normal": 2,
+   "anomalous": 2,
+   "none": 1
+  },
+  "late": 326,
+  "unmatched": 265,
+  "open": 5,
   "timely": 1,
   "false_per_1000nd": [
-   2.2837,
-   0.8441,
-   4.7778
+   2.2149,
+   0.8266,
+   4.6766
   ],
   "recall": [
    0.0002,
@@ -33,21 +42,27 @@
   "precision": [
    0.0017,
    0.0,
-   0.0095
+   0.01
   ],
   "lead_min": 30.0,
   "racks": 1,
   "top2_racks": 1.0
  },
  "B_5": {
-  "alerts": 1660,
-  "unmatched": 1315,
-  "late": 342,
+  "alerts": 1663,
+  "next_label": {
+   "normal": 10,
+   "anomalous": 2,
+   "none": 1
+  },
+  "unmatched": 1304,
+  "late": 343,
+  "open": 13,
   "timely": 3,
   "false_per_1000nd": [
-   6.2546,
-   3.7146,
-   9.5032
+   6.1726,
+   3.6491,
+   9.3908
   ],
   "recall": [
    0.0006,
@@ -67,21 +82,27 @@
   "precision": [
    0.0018,
    0.0,
-   0.0051
+   0.0052
   ],
   "lead_min": 45.0,
   "racks": 3,
   "top2_racks": 0.6666666666666666
  },
  "B_10": {
-  "alerts": 3070,
-  "unmatched": 2723,
-  "late": 344,
+  "alerts": 3099,
+  "next_label": {
+   "normal": 24,
+   "anomalous": 2,
+   "none": 1
+  },
+  "unmatched": 2724,
+  "late": 345,
+  "open": 27,
   "timely": 3,
   "false_per_1000nd": [
-   11.5768,
-   7.6644,
-   16.1764
+   11.5019,
+   7.6069,
+   16.0903
   ],
   "recall": [
    0.0006,
@@ -108,14 +129,20 @@
   "top2_racks": 0.6666666666666666
  },
  "B_50": {
-  "alerts": 13472,
-  "unmatched": 13111,
-  "late": 351,
+  "alerts": 13403,
+  "next_label": {
+   "normal": 94,
+   "anomalous": 2,
+   "none": 1
+  },
+  "unmatched": 12944,
+  "late": 352,
+  "open": 97,
   "timely": 10,
   "false_per_1000nd": [
-   50.8143,
-   36.735,
-   66.8588
+   49.8304,
+   35.995,
+   65.6845
   ],
   "recall": [
    0.002,
@@ -125,7 +152,7 @@
   "recall_iso": [
    0.0052,
    0.0018,
-   0.0102
+   0.0101
   ],
   "recall_shared": [
    0.0003,
@@ -133,7 +160,7 @@
    0.0011
   ],
   "precision": [
-   0.0007,
+   0.0008,
    0.0003,
    0.0015
   ],

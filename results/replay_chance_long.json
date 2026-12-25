@@ -1,98 +1,110 @@
 {
  "win": "long",
  "A_1": {
-  "alerts": 3548,
+  "alerts": 3552,
+  "random_alerts": 3552.000000000305,
   "timely": 85,
-  "chance": 2.283,
+  "chance": 2.291,
   "lo": 0.0,
   "hi": 6.0,
   "p_ge": 0.0
  },
  "A_5": {
-  "alerts": 5333,
+  "alerts": 5346,
+  "random_alerts": 5345.999999999364,
   "timely": 102,
-  "chance": 3.591,
+  "chance": 3.524,
   "lo": 0.0,
-  "hi": 8.0,
+  "hi": 7.0,
   "p_ge": 0.0
  },
  "A_10": {
-  "alerts": 5561,
+  "alerts": 5579,
+  "random_alerts": 5578.999999999917,
   "timely": 106,
-  "chance": 3.794,
+  "chance": 3.831,
   "lo": 1.0,
   "hi": 8.0,
   "p_ge": 0.0
  },
  "A_50": {
-  "alerts": 15298,
+  "alerts": 15392,
+  "random_alerts": 15391.999999999049,
   "timely": 110,
-  "chance": 13.331,
+  "chance": 13.407,
   "lo": 6.0,
   "hi": 21.0,
   "p_ge": 0.0
  },
  "B_1": {
-  "alerts": 150,
+  "alerts": 153,
+  "random_alerts": 153.00000000000475,
   "timely": 0,
-  "chance": 0.103,
+  "chance": 0.104,
   "lo": 0.0,
   "hi": 1.0,
   "p_ge": 1.0
  },
  "B_5": {
-  "alerts": 888,
+  "alerts": 903,
+  "random_alerts": 903.0000000000192,
   "timely": 1,
-  "chance": 0.655,
+  "chance": 0.616,
   "lo": 0.0,
   "hi": 3.0,
-  "p_ge": 0.463
+  "p_ge": 0.455
  },
  "B_10": {
-  "alerts": 2058,
+  "alerts": 2080,
+  "random_alerts": 2079.999999999889,
   "timely": 1,
-  "chance": 1.403,
+  "chance": 1.452,
   "lo": 0.0,
   "hi": 4.0,
-  "p_ge": 0.767
+  "p_ge": 0.762
  },
  "B_50": {
-  "alerts": 11132,
+  "alerts": 11152,
+  "random_alerts": 11151.999999999005,
   "timely": 4,
-  "chance": 7.821,
+  "chance": 7.885,
   "lo": 3.0,
-  "hi": 13.0,
-  "p_ge": 0.956
+  "hi": 14.0,
+  "p_ge": 0.947
  },
  "C_1": {
-  "alerts": 861,
+  "alerts": 859,
+  "random_alerts": 858.9999999999799,
   "timely": 34,
-  "chance": 0.616,
+  "chance": 0.577,
   "lo": 0.0,
   "hi": 2.0,
   "p_ge": 0.0
  },
  "C_5": {
-  "alerts": 2474,
-  "timely": 79,
-  "chance": 1.678,
+  "alerts": 2447,
+  "random_alerts": 2446.99999999984,
+  "timely": 76,
+  "chance": 1.657,
   "lo": 0.0,
-  "hi": 4.024999999999977,
+  "hi": 4.0,
   "p_ge": 0.0
  },
  "C_10": {
-  "alerts": 3847,
+  "alerts": 3858,
+  "random_alerts": 3857.9999999999,
   "timely": 101,
-  "chance": 2.781,
+  "chance": 2.808,
   "lo": 0.0,
-  "hi": 7.0,
+  "hi": 6.0,
   "p_ge": 0.0
  },
  "C_50": {
-  "alerts": 15240,
+  "alerts": 15388,
+  "random_alerts": 15388.000000001026,
   "timely": 212,
-  "chance": 14.106,
-  "lo": 7.0,
+  "chance": 14.503,
+  "lo": 8.0,
   "hi": 22.0,
   "p_ge": 0.0
  }

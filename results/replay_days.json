@@ -1,9 +1,9 @@
 {
  "main_A_1": {
-  "timely": 9,
+  "timely": 10,
   "days": 1,
   "top": "2022-03-30",
-  "top_n": 9,
+  "top_n": 10,
   "rest": 0
  },
  "main_A_5": {
@@ -14,11 +14,11 @@
   "rest": 2
  },
  "main_A_10": {
-  "timely": 34,
+  "timely": 35,
   "days": 2,
   "top": "2022-01-25",
   "top_n": 20,
-  "rest": 14
+  "rest": 15
  },
  "main_A_50": {
   "timely": 56,
@@ -63,25 +63,25 @@
   "rest": 1
  },
  "main_C_5": {
-  "timely": 16,
-  "days": 2,
+  "timely": 18,
+  "days": 3,
   "top": "2022-01-25",
   "top_n": 14,
-  "rest": 2
+  "rest": 4
  },
  "main_C_10": {
-  "timely": 23,
+  "timely": 27,
   "days": 4,
   "top": "2022-01-25",
   "top_n": 18,
-  "rest": 5
+  "rest": 9
  },
  "main_C_50": {
-  "timely": 56,
+  "timely": 57,
   "days": 12,
   "top": "2022-01-25",
   "top_n": 30,
-  "rest": 26
+  "rest": 27
  },
  "short_A_1": {
   "timely": 0,
@@ -154,18 +154,18 @@
   "rest": 0
  },
  "short_C_10": {
-  "timely": 12,
+  "timely": 11,
   "days": 2,
   "top": "2022-07-04",
-  "top_n": 11,
+  "top_n": 10,
   "rest": 1
  },
  "short_C_50": {
-  "timely": 253,
-  "days": 16,
+  "timely": 250,
+  "days": 15,
   "top": "2022-07-04",
-  "top_n": 237,
-  "rest": 16
+  "top_n": 235,
+  "rest": 15
  },
  "long_A_1": {
   "timely": 85,
@@ -231,11 +231,11 @@
   "rest": 13
  },
  "long_C_5": {
-  "timely": 79,
+  "timely": 76,
   "days": 4,
   "top": "2022-01-25",
-  "top_n": 46,
-  "rest": 33
+  "top_n": 44,
+  "rest": 32
  },
  "long_C_10": {
   "timely": 101,

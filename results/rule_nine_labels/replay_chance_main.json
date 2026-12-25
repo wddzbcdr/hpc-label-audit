@@ -1,0 +1,111 @@
+{
+ "win": "main",
+ "A_1": {
+  "alerts": 1381,
+  "random_alerts": 1381.0000000000068,
+  "timely": 9,
+  "chance": 1.252,
+  "lo": 0.0,
+  "hi": 4.0,
+  "p_ge": 0.0
+ },
+ "A_5": {
+  "alerts": 2739,
+  "random_alerts": 2738.9999999999222,
+  "timely": 16,
+  "chance": 2.347,
+  "lo": 0.0,
+  "hi": 6.0,
+  "p_ge": 0.0
+ },
+ "A_10": {
+  "alerts": 3673,
+  "random_alerts": 3673.0000000002424,
+  "timely": 34,
+  "chance": 2.943,
+  "lo": 0.0,
+  "hi": 7.0,
+  "p_ge": 0.0
+ },
+ "A_50": {
+  "alerts": 12947,
+  "random_alerts": 12946.999999999985,
+  "timely": 56,
+  "chance": 11.892,
+  "lo": 6.0,
+  "hi": 19.0,
+  "p_ge": 0.0
+ },
+ "B_1": {
+  "alerts": 538,
+  "random_alerts": 537.9999999999421,
+  "timely": 1,
+  "chance": 0.482,
+  "lo": 0.0,
+  "hi": 2.0249999999999773,
+  "p_ge": 0.371
+ },
+ "B_5": {
+  "alerts": 1582,
+  "random_alerts": 1581.999999999951,
+  "timely": 1,
+  "chance": 0.932,
+  "lo": 0.0,
+  "hi": 3.0,
+  "p_ge": 0.612
+ },
+ "B_10": {
+  "alerts": 2806,
+  "random_alerts": 2805.9999999997463,
+  "timely": 2,
+  "chance": 1.559,
+  "lo": 0.0,
+  "hi": 4.0,
+  "p_ge": 0.46
+ },
+ "B_50": {
+  "alerts": 12985,
+  "random_alerts": 12985.000000001342,
+  "timely": 8,
+  "chance": 7.387,
+  "lo": 3.0,
+  "hi": 13.0,
+  "p_ge": 0.444
+ },
+ "C_1": {
+  "alerts": 1676,
+  "random_alerts": 1676.0000000000002,
+  "timely": 6,
+  "chance": 1.194,
+  "lo": 0.0,
+  "hi": 4.0,
+  "p_ge": 0.002
+ },
+ "C_5": {
+  "alerts": 3077,
+  "random_alerts": 3077.000000000072,
+  "timely": 16,
+  "chance": 2.326,
+  "lo": 0.0,
+  "hi": 5.024999999999977,
+  "p_ge": 0.0
+ },
+ "C_10": {
+  "alerts": 4029,
+  "random_alerts": 4028.9999999997453,
+  "timely": 23,
+  "chance": 3.176,
+  "lo": 0.0,
+  "hi": 8.0,
+  "p_ge": 0.0
+ },
+ "C_50": {
+  "alerts": 10838,
+  "random_alerts": 10838.000000000364,
+  "timely": 56,
+  "chance": 10.169,
+  "lo": 4.0,
+  "hi": 17.0,
+  "p_ge": 0.0
+ }
+}

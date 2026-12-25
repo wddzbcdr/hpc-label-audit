@@ -8,19 +8,19 @@ Code, logs and result files for the paper "Auditing Scheduler-Based Anomaly Labe
 - `labelaudit/`: a small tool that runs the main checks of the paper on your own table of node, time, label and score.
 - `PLAN_LOG.md`: plans, expectations, outcomes and corrections in time order. Names of people were replaced by roles. The log and some scripts use older words: "jobless" is "unallocated" in the paper, and "nodes at work" is "busy nodes".
 
-## Rebuild the numbers of the paper
+## Check the results in about one minute
 ```
-pip install -r requirements.txt
-python scripts/results.py
+pip install -r requirements.txt     # Python 3.13; torch is only needed for the graph model
+make
 ```
-This needs no download and writes `paper/numbers.tex` and the tables from `results/`.
+This needs no download. It runs
+1. the tests of the audit tool and of the replay rules (`make test`);
+2. `replay_from_cache.py`, which picks every threshold again and replays every alert of the main window, and `cells_from_cache.py`, which recomputes the split of the forest's AUC, its interval and the job-absence baseline (`make check`). Both compare their output with the stored files and stop on a difference;
+3. `results.py`, which writes `paper/numbers.tex`, the tables and Figures 1, 2 and 5 from `results/` (`make tables`).
 
-To run the experiments again you need the raw data (below). Run every script from the root of the repository. Downloads and intermediate files go to `work/` and `data/`. The scripts come from a research log, not a package: they expect the intermediate files of earlier steps, and only the step above and the tool have been tested from a clean copy.
+`replay_from_cache.py` was written separately from the code that produced the results (`replay_core.py`), from the rules in the paper. The caches (`results/cache_main.npz`, `results/cache_pairs.npz`) hold model scores and pair counts, so step 2 does not train the models again.
 
-## Try the tool
-```
-cd labelaudit && python -m pytest -q
-```
+To run the experiments from the start you need the raw data (below). Run every script from the root of the repository. Downloads and intermediate files go to `work/` and `data/`. `MANIFEST.md` gives the order for the replay. The scripts come from a research log, not a package: they expect the intermediate files of earlier steps, and only the steps above have been tested from a clean copy.
 
 ## Data sources
 | Data | Address |
