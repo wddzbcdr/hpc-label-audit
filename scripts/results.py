@@ -510,7 +510,9 @@ for _s, _b, _k in (("B", 5, "Five"), ("B", 50, "Fifty"), ("C", 5, "Five"), ("C",
     M["Tr" + _s + _k + "F"] = "%.0f" % _x["false"]
     M["Tr" + _s + _k + "XCI"] = "%.0f to %.0f" % tuple(_x["chance95"])
 _cd = json.load(open("results/check_drain.json"))
-_rt = [(m["month"], m["checks"]["nvidia::memory::retirement"]) for m in _cd if "nvidia::memory::retirement" in m["checks"]]
+_rt = [
+    (m["month"], m["checks"]["nvidia::memory::retirement"]) for m in _cd if "nvidia::memory::retirement" in m["checks"]
+]
 _lv = lambda level, months=_rt: [sum(c["levels"][level][i] for _, c in months) for i in (0, 1)]
 M["CdN"], M["CdD"] = map(str, _lv("2"))
 M["CdP"] = "%.0f" % (100 * _lv("2")[1] / _lv("2")[0])
@@ -523,7 +525,12 @@ M["CdMonths"] = str(len(_rt))
 M["CdMassA"] = "{:,}".format(sum(c["mass"][0] for _, c in _rt)).replace(",", "{,}")
 M["CdOn"] = "{:,}".format(sum(c["onsets"] for _, c in _rt)).replace(",", "{,}")
 _cr = json.load(open("results/counter_rule.json"))
-for _k, _n in (("march_august", "Pa"), ("september", "Ps"), ("corrected_march_august", "Pe"), ("xid_march_august", "Px")):
+for _k, _n in (
+    ("march_august", "Pa"),
+    ("september", "Ps"),
+    ("corrected_march_august", "Pe"),
+    ("xid_march_august", "Px"),
+):
     _x = _cr[_k]
     M[_n + "Al"], M[_n + "T"], M[_n + "Fa"] = str(_x["alerts"]), str(_x["timely"]), str(_x["false"])
     M[_n + "Ev"] = "{:,}".format(_x["events"]).replace(",", "{,}")
@@ -531,6 +538,10 @@ for _k, _n in (("march_august", "Pa"), ("september", "Ps"), ("corrected_march_au
     M[_n + "Nd"] = "{:,}".format(round(_x["node_days"])).replace(",", "{,}")
     M[_n + "Rate"] = "%.1f" % _x["false_rate"]
 assert _cr["march_august"]["timely_isolated"] == 23 and _cr["september"]["timely_isolated"] == 9
+_of = _cr["march_august"]["minutes_to_event"] + _cr["september"]["minutes_to_event"]
+_of = [v - 15 for v in _of]  # a reading counts as available at the end of its slot
+assert sum(15 <= v <= 90 for v in _of) == len(_of) - 1
+M["CrN"], M["CrMed"] = str(len(_of)), "%.0f" % np.median(_of)
 M["PaRate"] = "%.3f" % _cr["march_august"]["false_rate"]
 M["PaShare"] = "%.0f" % (100 * _cr["march_august"]["timely_isolated"] / _cr["march_august"]["isolated"])
 _ey = json.load(open("results/eye_compare.json"))
@@ -926,14 +937,22 @@ for _s, _t in _nm.items():
         _c = []
         for _x in _rw:
             _u, _v = _x[f"{_s}_{_m}_5"], _x[f"{_s}_{_m}_50"]
-            _c += [f"{_q['timely']} ({_q['isolated']})" for _q in (_u, _v)] + ["%.1f" % _v["chance"], "%.0f" % _v["false"]]
-        _rows.append(f"{_t if _m == 'trees' else ''} & {_m if _m == 'trees' else 'logistic'} & " + " & ".join(_c) + "\\\\")
+            _c += [f"{_q['timely']} ({_q['isolated']})" for _q in (_u, _v)] + [
+                "%.1f" % _v["chance"],
+                "%.0f" % _v["false"],
+            ]
+        _rows.append(
+            f"{_t if _m == 'trees' else ''} & {_m if _m == 'trees' else 'logistic'} & " + " & ".join(_c) + "\\\\"
+        )
 _big = lambda v: "{:,}".format(v).replace(",", "{,}")
 open(OUT + "table_raw.tex", "w").write(
     "\\begin{table*}[t]\\centering\\footnotesize\\caption{Replay with the finer raw metrics of 2022. Events caught in time at targets of 5 and 50, with isolated events in brackets, the mean for random alerts at 50, and the measured false alerts per 1{,}000 node-days at 50. First test: May to August, "
-    + _big(_rw[0]["events"]) + " events; second: July and August, " + _big(_rw[1]["events"])
+    + _big(_rw[0]["events"])
+    + " events; second: July and August, "
+    + _big(_rw[1]["events"])
     + " events.}\\label{tab:raw}\n\\begin{tabular}{@{}llcccccccc@{}}\\toprule & & \\multicolumn{4}{c}{Training to 26 March} & \\multicolumn{4}{c}{Training to 31 May}\\\\\nInputs & Model & 5 & 50 & Random & False & 5 & 50 & Random & False\\\\\\midrule\n"
-    + "\n".join(_rows) + "\\bottomrule\\end{tabular}\\end{table*}\n"
+    + "\n".join(_rows)
+    + "\\bottomrule\\end{tabular}\\end{table*}\n"
 )
 for _k, _x in zip(("Ra", "Rb"), _rw):
     M[_k + "Ev"], M[_k + "Iso"] = _big(_x["events"]), _big(_x["events"] - _x["shared"])
