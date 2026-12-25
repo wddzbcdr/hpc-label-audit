@@ -156,6 +156,17 @@ M['RsPct']='%.1f'%(100*_sh['B_5']['recall'][0])
 _de=json.load(open('results/drain_events.json'));M['PreN']=M['OnN'];M['OnDr']='%.0f'%(100*_de['first'])
 _d2=json.load(open('results/dur2h.json'));_k2=_d2['kept'];_i2='{:,}'
 M['DuEv']='{:,}'.format(_d2['events']).replace(',','{,}');M['DuKeep']='%.0f'%(100*_k2['event_share']);M['DuSamp']='%.0f'%(100*_k2['sample_share']);M['DuEither']='%.0f'%(100*_k2['either']);M['DuShared']='%.0f'%(100*_k2['machine_wide']);M['DuIso']='{:,}'.format(_k2['isolated']).replace(',','{,}');M['DuIsoDr']='%.0f'%(100*_k2['isolated_drained']);M['DuIsoHw']='%.0f'%(100*_k2['isolated_hw'])
+_gz=[json.load(open(f'results/replay_g_s{z}.json')) for z in(1,2)];_gt=pd.read_json('results/graafe_t_seeds.jsonl',lines=True);assert (_gt.groupby('seed').size()==49).all()
+M.update(RgSbT=str(_gz[0]['graph_50']['timely']),RgScT=str(_gz[1]['graph_50']['timely']),RgSbW=str(_gz[0]['graph_50']['machine_wide']),RgScW=str(_gz[1]['graph_50']['machine_wide']),RgSX='%.1f and %.1f'%tuple(z['graph_50']['chance'] for z in _gz),RgSD=str(max(z['graph_50']['days'] for z in _gz)),GtSb='%.2f'%_gt[_gt.seed==1].time_busy.median(),GtSc='%.2f'%_gt[_gt.seed==2].time_busy.median())
+_al=json.load(open('results/alt.json'))
+for _z in'LSR':
+    for _s in'ABC':
+        for _B,_bn in((5,'Five'),(50,'Fifty')):
+            _x=_al.get(f'{_z}_{_s}_{_B}')
+            if _x:M.update({f'Al{_z}{_s}{_bn}T':str(_x['timely']),f'Al{_z}{_s}{_bn}F':'%.0f'%_x['false'],f'Al{_z}{_s}{_bn}X':'%.1f'%_x['chance'],f'Al{_z}{_s}{_bn}CI':'%.0f to %.0f'%tuple(_x['chance95']),f'Al{_z}{_s}{_bn}I':str(_x['isolated']),f'Al{_z}{_s}{_bn}D':str(_x['days'])})
+M['AlRBFiftyR']='%.1f'%(100*_al['R_B_50']['timely']/4900)
+_lr=json.load(open('results/lisa_replay.json'));_r3=lambda k,t,f='timely':[_lr[f'{k}_{t}_{q}'][f] for q in(0,1,2)];_l3=lambda v:'%d, %d and %d'%tuple(v)
+M.update(LrEv=str(_lr['events']),LrDays=str(_lr['event_days']),LrNd='{:,}'.format(round(_lr['node_days'])).replace(',','{,}'),LrMax=str(max(max(_r3(k,5)) for k in('history','sensors','both'))),LrHist=_l3(_r3('history',50)),LrSens=_l3(_r3('sensors',50)),LrBoth=_l3(_r3('both',50)),LrCh='%.1f to %.1f'%(min(_r3('sensors',50,'chance')),max(_r3('sensors',50,'chance'))))
 _rg=json.load(open('results/replay_g.json'));_kk=lambda v:'{:,}'.format(round(v)).replace(',','{,}');M['RgN']=str(_rg['nodes']);M['RgNd']=_kk(_rg['nd']);M['RgEv']=_kk(_rg['events']);M['RgFiftyTop']=str(_rg['graph_50']['top_day']);M['RgFiftyXCI']='%.0f to %.0f'%tuple(_rg['graph_50']['chance95'])
 for _B,_bn in((5,'Five'),(50,'Fifty')):
     _x=_rg[f'graph_{_B}'];M['Rg'+_bn+'T']=str(_x['timely']);M['Rg'+_bn+'R']='%.1f'%(100*_x['recall']);M['Rg'+_bn+'X']='%.1f'%_x['chance'];M['Rg'+_bn+'D']=str(_x['days']);M['Rg'+_bn+'W']=str(_x['machine_wide']);M['Rg'+_bn+'F']='%.1f'%_x['false1000'];M['RgC'+_bn+'T']=str(_rg[f'C_{_B}']['timely'])
