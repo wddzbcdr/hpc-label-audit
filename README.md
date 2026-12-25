@@ -16,7 +16,7 @@ make
 This needs no download. It runs
 1. the tests of the audit tool and of the replay rules (`make test`);
 2. `replay_from_cache.py`, which picks every threshold again and replays every alert of the main window, and `cells_from_cache.py`, which recomputes the split of the forest's AUC, its interval and the job-absence baseline (`make check`). Both compare their output with the stored files and stop on a difference;
-3. `results.py`, which writes `paper/numbers.tex`, the tables and Figures 1, 2 and 5 from `results/` (`make tables`).
+3. `results.py`, which writes `paper/numbers.tex`, the tables and the figures from `results/` (`make tables`, which also runs `figjobs.py` and `figsteps.py`).
 
 `replay_from_cache.py` was written separately from the code that produced the results (`replay_core.py`), from the rules in the paper. The caches (`results/cache_main.npz`, `results/cache_pairs.npz`) hold model scores and pair counts, so step 2 does not train the models again.
 

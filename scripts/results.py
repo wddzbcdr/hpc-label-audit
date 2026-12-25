@@ -1026,17 +1026,16 @@ TI = [("Low power or missing", *[JI[k] for k in ("test_all", "test_idle", "test_
         ("Random forest", "rf"),
         ("Mean $|z|$", "zm"),
         ("PCA reconstruction", "pca"),
-        ("LSTM autoencoder$^*$", "ruad"),
+        ("LSTM autoencoder$^{\\mathrm{a}}$", "ruad"),
     )
 ]
 open(OUT + "table_idle.tex", "w").write(
     "\\begin{table}[t]\\centering\\caption{Detection on samples without a job: median per-node AUC with 95\\% bootstrap interval, test part. The last column also removes machine-wide slots and covers only the "
     + "%d to %d" % (min(JT["pw_iso"][3], JI["test_idle_iso"][3]), max(JT["pw_iso"][3], JI["test_idle_iso"][3]))
-    + " nodes with at least five anomalous samples left. $^*$One node per rack; "
-    + str(JT["ruad_iso"][3])
-    + " nodes remain in the last column, too few to report.}\\label{tab:idle}\\footnotesize\\setlength{\\tabcolsep}{1.5pt}\\begin{tabular}{lccc}\\toprule Score & All samples & No job & No job, isolated\\\\\\midrule\n"
+    + " nodes with at least five anomalous samples left.}\\label{tab:idle}\\footnotesize\\setlength{\\tabcolsep}{1.5pt}\\begin{tabular}{lccc}\\toprule Score & All samples & No job & No job, isolated\\\\\\midrule\n"
     + "".join("%s & %s & %s & %s\\\\\n" % (n, ci(a), ci(b), "--" if "LSTM" in n else ci(c)) for n, a, b, c in TI)
-    + "\\bottomrule\\end{tabular}\\end{table}\n"
+    + "\\bottomrule\\end{tabular}\\par\\smallskip $^{\\mathrm{a}}$One node per rack; %d nodes remain in the last column, too few to report\\end{table}\n"
+    % JT["ruad_iso"][3]
 )
 jp = pd.read_csv("results/jobpred.csv")
 jp["rack"] = jp.rack.astype(str)
@@ -1278,17 +1277,26 @@ json.dump(
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt, matplotlib.dates as mdates
 
-plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False})
-F, ax = plt.subplots(1, 2, figsize=(3.5, 1.9), sharey=True)
-for a, d in zip(ax, ("2021-06-29", "2021-09-28")):
+# Springer artwork rules: Arial or Helvetica (here Liberation Sans, the free font with the same widths), 8 to 12 pt, embedded fonts, 129 mm wide
+plt.rcParams.update(
+    {
+        "font.family": ["Liberation Sans", "DejaVu Sans"],
+        "font.size": 8,
+        "pdf.fonttype": 42,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+    }
+)
+F, ax = plt.subplots(1, 2, figsize=(5.08, 2.1), sharey=True)
+for a, d, p in zip(ax, ("2021-06-29", "2021-09-28"), "ab"):
     s = int(pd.Timestamp(d, tz="Europe/Rome").timestamp())
     x = g.loc[s : s + 86399]
     h = (x.index - s) / 3600
     a.plot(h, 100 * x.idle, color="#8a8a8a", lw=1.4, label="Idle")
     a.plot(h, 100 * x.bad, color="#1f6fd1", lw=1.6, label="Labelled anomalous")
-    a.set_title(d, fontsize=8)
+    a.set_title(f"{p}  {d}", fontsize=8, loc="left")
     a.set_xticks([0, 6, 12, 18, 24])
     a.set_xlabel("Local hour")
 ax[0].set_ylabel("Nodes (%)")
@@ -1296,7 +1304,7 @@ ax[0].set_ylim(-3, 118)
 F.legend(
     *ax[0].get_legend_handles_labels(),
     frameon=False,
-    fontsize=6.5,
+    fontsize=8,
     loc="lower center",
     ncol=2,
     bbox_to_anchor=(0.55, -0.04),
@@ -1304,7 +1312,7 @@ F.legend(
 F.tight_layout(rect=(0, 0.07, 1, 1))
 F.savefig(OUT + "fig_windows.pdf")
 F.savefig(OUT + "fig_windows.png", dpi=200)
-F, a = plt.subplots(figsize=(7.1, 1.25))
+F, a = plt.subplots(figsize=(5.08, 1.35))
 dt = lambda L: [loc(t).tz_localize(None) for t in L]
 rows = [
     ("Idle window, not labelled", [t for t, x in zip(pl, mb) if x < 0.5], "#c2571a"),
@@ -1317,9 +1325,11 @@ a.set_yticks(range(3), [x[0] for x in rows])
 a.set_ylim(-0.5, 2.5)
 a.grid(axis="x", lw=0.4, color="#dddddd")
 a.set_axisbelow(True)
+a.xaxis.set_major_locator(mdates.MonthLocator([1, 7]))
+a.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
 F.tight_layout()
 F.savefig(OUT + "fig_timeline.pdf")
-F, ax = plt.subplots(1, 2, figsize=(3.5, 2.0))
+F, ax = plt.subplots(1, 2, figsize=(5.08, 2.4))
 _cc = json.load(open("results/replay_chance_main.json"))
 for a, iso in zip(ax, (0, 1)):
     for _s, l, c, k in (
@@ -1346,14 +1356,14 @@ for a, iso in zip(ax, (0, 1)):
     a.set_xlim(1.5, 130)
     a.set_xticks([2, 10, 50, 100], ["2", "10", "50", "100"])
     a.minorticks_off()
-    a.set_title("Isolated events only" if iso else "All events", fontsize=8)
+    a.set_title("b  Isolated events only" if iso else "a  All events", fontsize=8, loc="left")
     a.set_xlabel("Measured false alerts")
     a.set_ylim(-2, 82 if not iso else 25)
 ax[0].set_ylabel("Events caught in time")
 F.legend(
     *ax[0].get_legend_handles_labels(),
     frameon=False,
-    fontsize=6.3,
+    fontsize=8,
     loc="lower center",
     ncol=4,
     bbox_to_anchor=(0.52, -0.03),

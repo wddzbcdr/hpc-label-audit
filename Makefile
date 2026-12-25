@@ -13,9 +13,11 @@ check:
 	$(PYTHON) scripts/replay_from_cache.py
 	$(PYTHON) scripts/cells_from_cache.py
 
-# numbers, tables and figures 1, 2 and 5 of the paper
+# numbers, tables and figures of the paper
 tables:
 	$(PYTHON) scripts/results.py > /dev/null
+	$(PYTHON) scripts/figjobs.py
+	$(PYTHON) scripts/figsteps.py
 	@echo "written to paper/"
 
 .PHONY: all test check tables
