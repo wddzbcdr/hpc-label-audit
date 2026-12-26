@@ -2,7 +2,7 @@
 import numpy as np, json
 
 exec(open("scripts/lisa_full.py").read().replace("sys.argv[1]", "'oct'").split("S = {k: np.full")[0])
-S = np.load("work/lisa_full_oct.npz")
+S = np.load("work/lisa_full_oct_unknown.npz")
 te = ar >= oct1
 P = U & te & use[:, None]
 cnt = np.bincount((day - day.min()), weights=P.sum(0))

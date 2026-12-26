@@ -1,0 +1,95 @@
+{
+ "nodes": 10,
+ "slots_with_both": 2750,
+ "slots_without_label": 130,
+ "slots_without_raw_check": 130,
+ "slots_that_differ": 0,
+ "anomalous_slots": 218,
+ "most_nodes_down_in_one_slot": 10,
+ "outages": [
+  {
+   "node": 103,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 105,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 107,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 109,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 110,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 111,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 112,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 116,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 117,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 3,
+   "drained_slots": 0,
+   "drained_at_start": false
+  },
+  {
+   "node": 118,
+   "first_slot": "2022-03-14 09:45",
+   "slots": 185,
+   "drained_slots": 185,
+   "drained_at_start": true
+  },
+  {
+   "node": 118,
+   "first_slot": "2022-03-16 09:30",
+   "slots": 1,
+   "drained_slots": 1,
+   "drained_at_start": true
+  },
+  {
+   "node": 118,
+   "first_slot": "2022-03-16 11:30",
+   "slots": 5,
+   "drained_slots": 0,
+   "drained_at_start": false
+  }
+ ]
+}

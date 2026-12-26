@@ -1,7 +1,7 @@
 # Everything here runs from the files in this repository, without a download. About one minute in total.
 PYTHON ?= python
 
-all: test check tables
+all: test check example tables
 
 # tests of the audit tool and of the replay rules
 test:
@@ -13,6 +13,10 @@ check:
 	$(PYTHON) scripts/replay_from_cache.py
 	$(PYTHON) scripts/cells_from_cache.py
 
+# one rack, three days: from the raw records to the published label
+example:
+	$(PYTHON) example/run_example.py > /dev/null
+
 # numbers, tables and figures of the paper
 tables:
 	$(PYTHON) scripts/results.py > /dev/null
@@ -20,4 +24,4 @@ tables:
 	$(PYTHON) scripts/figsteps.py
 	@echo "written to paper/"
 
-.PHONY: all test check tables
+.PHONY: all test check example tables

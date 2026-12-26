@@ -1183,10 +1183,10 @@ for _B, _bn in ((1, "One"), (5, "Five"), (10, "Ten"), (50, "Fifty")):
     _rows.append((_B, _bn))
 _nm = {"A": "Job history", "B": "Sensors", "C": "Both"}
 open(OUT + "table_replay.tex", "w").write(
-    "\\begin{table}[t]\\centering\\footnotesize\\caption{Alert replay on \\ReNd{} node-days and \\ReEv{} new events. The threshold is set on the previous four months for the validation target in the first column (false alerts per 1{,}000 node-days) and then frozen. False: the rate measured on the test data, in the same unit. Late: less than 30 minutes of warning. Days: days on which the events caught in time fall. Random: mean count for the same number of random alerts under the same rules. Same times: count expected when each alert keeps its time and only its node is drawn at random.}\\label{tab:replay}\n\\begin{tabular}{@{}l@{\\hspace{4pt}}lrrrrrr@{}}\\toprule & & & & In & & \\multicolumn{2}{c@{}}{By chance}\\\\ Target & Model & False & Late & time & Days & Random & Same times\\\\\\midrule\n"
+    "\\begin{table}[t]\\centering\\footnotesize\\caption{Alert replay on \\ReNd{} node-days and \\ReEv{} new events. The threshold is set on the previous four months for the validation target in the first column (false alerts per 1{,}000 node-days) and then frozen. False: the rate measured on the test data, in the same unit. Late: less than 30 minutes of warning. Isolated: events caught in time that start outside machine-wide slots. Days: days on which the events caught in time fall. Random: mean count for the same number of random alerts under the same rules. Same times: count expected when each alert keeps its time and only its node is drawn at random.}\\label{tab:replay}\n\\begin{tabular}{@{}l@{\\hspace{4pt}}lrrrrrrr@{}}\\toprule & & & & In & & & \\multicolumn{2}{c@{}}{By chance}\\\\ Target & Model & False & Late & time & Isolated & Days & Random & Same times\\\\\\midrule\n"
     + "\\midrule\n".join(
         "".join(
-            "%s & %s & \\Re%s%sF & \\Re%s%sL & \\Re%s%sT & %d & \\Re%s%sX & \\Fx%s%s\\\\\n"
+            "%s & %s & \\Re%s%sF & \\Re%s%sL & \\Re%s%sT & %d & %d & \\Re%s%sX & \\Fx%s%s\\\\\n"
             % (
                 (str(_B) if _a == "A" else ""),
                 _nm[_a],
@@ -1196,6 +1196,7 @@ open(OUT + "table_replay.tex", "w").write(
                 _bn,
                 _a,
                 _bn,
+                round(_r[f"{_a}_{_B}"]["recall_iso"][0] * (_r["events"] - _r["shared"])),
                 _dy.get(f"main_{_a}_{_B}", {}).get("days", 0),
                 _a,
                 _bn,
@@ -1222,11 +1223,74 @@ for _x, _b in zip(_cs, ("A", "B", "C")):
 M = {k: ("0.00" if v == "-0.00" else v) for k, v in M.items()}
 import re as _re
 
+# --- seventh review (plans SR21 to SR24)
+_pw = _L("pair_weights.json")
+M["PwNJ"] = "%.1f" % (100 * _c4["rf"]["mean"]["w01"])
+M["PwShare"] = "%.1f" % (100 * _L("cells_ci.json")["ratio"][0])
+M["PwPairs"] = "%.1f" % (_pw["pairs"] / 1e9)
+M["PwPoolNJ"] = "%.1f" % (100 * _pw["pooled_weight_nojob_job"][0])
+M["PwPoolShare"] = "%.1f" % (100 * _pw["pooled_share"][0])
+M["PwPoolAuc"], M["PwPoolSame"] = _f2(_pw["pooled_auc"][0]), _f2(_pw["pooled_auc_same"][0])
+M["PwDrop"], M["PwDropCI"] = _f2(_pw["median_drop"][0]), _ci(_pw["median_drop"])
+assert _pw["median_drop"][1] > 0
+_un = _L("unscored.json")
+M["UnHiA"], M["UnLoA"] = _f2(_un["high"]["mean_auc"]), _f2(_un["low"]["mean_auc"])
+_sa = _L("same_status_all.json")
+for _a, _b in (("pw", "Pw"), ("rf", "Rf"), ("gb", "Gb"), ("lr", "Lr"), ("zm", "Zm"), ("pc", "Pc")):
+    M["Sa" + _b], M["Sa" + _b + "CI"] = _f2(_sa[_a][0]), _ci(_sa[_a])
+assert _sa["nodes"] == 846 and M["SaRf"] == M["SsMed"]
+M["SaRfCI"] = M["SsMedCI"]  # one interval for one number; the two runs differ only in the random draws
+_ld = _L("lisa_full_oct_down.json")
+M["LkDownAll"], M["LkDownIdle"] = _f2(_ld["forest_all"]["node"][0]), _f2(_ld["forest_jobless"]["node"][0])
+_lo = _L("lisa_labels.json")
+M["LkEv"] = str(_lo["waits_over_seven_days"])
+_mv = {
+    s: max(
+        abs(_L(f"lisa_full_{s}.json")[k]["node"][0] - _L(f"lisa_full_{s}_first.json")[k]["node"][0])
+        for k in ("forest_all", "forest_jobless", "power_all", "power_jobless")
+    )
+    for s in ("oct", "week")
+}
+M["LkMaxOct"], M["LkMax"] = "%.3f" % _mv["oct"], "%.2f" % _mv["week"]
+assert _mv["oct"] < 0.005
+_g5 = _rg["graph_5"]
+M["RgFiveT"], M["RgFiveX"] = str(_g5["timely"]), "%.1f" % _g5["chance"]
+M["RgFiveW"], M["RgFiveF"] = str(_g5["machine_wide"]), "%.1f" % _g5["false1000"]
+_pa, _ps = _cr["march_august"], _cr["september"]
+M["PaAllP"] = "%.1f" % (100 * _pa["timely"] / _pa["events"])
+M["PsAllP"] = "%.1f" % (100 * _ps["timely"] / _ps["events"])
+M["PsIsoP"] = "%.0f" % (100 * _ps["timely_isolated"] / _ps["isolated"])
+_am = pd.read_parquet("results/alerts_main.parquet")
+_am = _am[(_am.set == "B") & (_am.bud == 5)]
+_ad = pd.to_datetime((_am.t + json.load(open("results/occ.json"))["t0"]) * 900, unit="s")
+for _n, _a, _b in (("A", "2022-03-01", "2022-09-01"), ("S", "2022-09-01", "2022-10-01")):
+    _q = _am[(_ad >= _a) & (_ad < _b)]
+    M["Pb" + _n], M["Pb" + _n + "T"] = str(len(_q)), str(int((_q.kind == "timely").sum()))
+M["PbST"] = {"0": "none"}.get(M["PbST"], M["PbST"])
+_wk7 = _L("antic_week_ci.json")
+M["AwN"], M["AwOnCI"], M["AwUnCI"] = str(_wk7["weeks"]), _ci(_wk7["onset_1"]), _ci(_wk7["onset_unshared_1"])
+assert _wk7["racks"] == 49
+_lv7 = _L("replay_live.json")
+for _m, _n in (("prev_past", "Lv"), ("prev_none", "Ln"), ("all_none", "La")):
+    _x = _lv7[_m]
+    M.update(
+        {
+            _n + "Wk": str(_x["weeks"]),
+            _n + "Ev": "{:,}".format(_x["events"]).replace(",", "{,}"),
+            _n + "X": "%.1f" % _x["B_5"]["chance"],
+            _n + "F": "%.1f" % _x["B_5"]["false"],
+            _n + "XF": "%.0f" % _x["B_50"]["chance"],
+        }
+    )
+    for _s in "ABC":
+        M[_n + _s], M[_n + _s + "F"] = str(_x[f"{_s}_5"]["timely"]), str(_x[f"{_s}_50"]["timely"])
+    assert all(_x[f"diff_{b}"][1] < 0 < _x[f"diff_{b}"][2] for b in (5, 50)), _m
 M = {k: (_re.sub(r"(?<![\w$])-(?=0\.\d)", "$-$", v) if k.startswith(("AtL", "JdOne")) else v) for k, v in M.items()}
 open(OUT + "numbers.tex", "w").write(
     "% generated by pilot/results.py\n" + "".join("\\newcommand{\\%s}{%s}\n" % (k, v) for k, v in M.items())
 )
 T.insert(1, T0)
+_aw = _L("antic_week_ci.json")
 f = lambda a: "%.2f [%.2f, %.2f]" % a[:3]
 t = (
     "\\begin{table}[t]\\centering\\caption{Detection on the last 20\\%% of each node (%d nodes with anomalies in the test part). Median per-node AUC with 95\\%% bootstrap interval; episode and first-sample recall at a 1\\%% false-positive budget set on test normals.}\\label{tab:main}\\footnotesize\\setlength{\\tabcolsep}{2pt}\\begin{tabular}{lccc}\\toprule Score & AUC & Episode & First\\\\\\midrule\n"
@@ -1238,12 +1302,12 @@ t += (
     + "\\bottomrule\\end{tabular}\\end{table}\n"
 )
 t += (
-    "\\begin{table}[t]\\centering\\caption{Prediction with all sensors: median per-rack AUC with 95\\%% bootstrap interval over %d racks.}\\label{tab:ant}\\footnotesize\\setlength{\\tabcolsep}{2pt}\\begin{tabular}{lccc}\\toprule & 1 h & 6 h & 24 h\\\\\\midrule\n"
+    "\\begin{table}[t]\\centering\\caption{Prediction with all sensors: median per-rack AUC over %d racks. First line: 95\\%% interval from resampling racks; second line: from resampling the test weeks for all racks at once.}\\label{tab:ant}\\footnotesize\\setlength{\\tabcolsep}{2pt}\\begin{tabular}{lccc}\\toprule & 1 h & 6 h & 24 h\\\\\\midrule\n"
     % S[1]["all"][3]
 )
 t += (
     "".join(
-        nm + " & " + " & ".join(f(S[h][k]) for h in (1, 6, 24)) + "\\\\\n"
+        nm + " & " + " & ".join(f(S[h][k]) for h in (1, 6, 24)) + "\\\\\n & " + " & ".join("\\quad[%.2f, %.2f]" % tuple(_aw[f"{k}_{h}"][1:]) for h in (1, 6, 24)) + "\\\\\n"
         for k, nm in (
             ("all", "All samples"),
             ("last", "Last state only"),

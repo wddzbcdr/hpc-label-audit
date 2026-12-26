@@ -6,6 +6,7 @@ Code, logs and result files for the paper "Auditing Scheduler-Based Anomaly Labe
 - `scripts/`: the scripts used for the paper. `MANIFEST.md` says which script and which result file stand behind each table and figure. Scripts that it does not list are earlier steps, exploratory runs and dead ends, kept for the record.
 - `results/`: the result files the scripts wrote. `results/months/` lists every anomalous sample of Marconi100 with its scheduler state and flags.
 - `labelaudit/`: a small tool that runs the main checks of the paper on your own table of node, time, label and score.
+- `example/`: one rack and three days from the raw monitoring records to the label, with the expected output.
 - `PLAN_LOG.md`: plans, expectations, outcomes and corrections in time order. Names of people were replaced by roles. The log and some scripts use older words: "jobless" is "unallocated" in the paper, and "nodes at work" is "busy nodes".
 
 ## Check the results in about one minute
@@ -16,7 +17,8 @@ make
 This needs no download. It runs
 1. the tests of the audit tool and of the replay rules (`make test`);
 2. `replay_from_cache.py`, which picks every threshold again and replays every alert of the main window, and `cells_from_cache.py`, which recomputes the split of the forest's AUC, its interval and the job-absence baseline (`make check`). Both compare their output with the stored files and stop on a difference;
-3. `results.py`, which writes `paper/numbers.tex`, the tables and the figures from `results/` (`make tables`, which also runs `figjobs.py` and `figsteps.py`).
+3. `example/run_example.py`, which builds the label of one rack from raw records and compares it with the published label (`make example`);
+4. `results.py`, which writes `paper/numbers.tex`, the tables and the figures from `results/` (`make tables`, which also runs `figjobs.py` and `figsteps.py`).
 
 `replay_from_cache.py` was written separately from the code that produced the results (`replay_core.py`), from the rules in the paper. The caches (`results/cache_main.npz`, `results/cache_pairs.npz`) hold model scores and pair counts, so step 2 does not train the models again.
 
@@ -36,7 +38,13 @@ This is the order of the steps behind the replay and the split of the AUC. It sh
 | 7 | `replay1.py`, `replay2.py`, `replay3.py`, `replay3u.py` | rack archives, `occ.npy`, `gapr5.npy` | training samples, models and scores in `work/rep/`; the 64 sensor statistics are listed in `results/replay_cols.json` |
 | 8 | `replay5.py main s3 follow`, `replay_cache.py` | step 7 | the alerts and counts in `results/`, `results/cache_main.npz` |
 
-The week rule uses finished jobs of the whole week. It selects the weeks of the study in hindsight; `test_no_future.py` keeps this selection fixed and checks only that nothing after a slot changes whether the slot can raise an alert. `replay_weeks.py` repeats the replay with every week and with a rule that looks only at the week before.
+Two small files that the scripts expect in `work/`:
+- `work/tarindex.json`, the list of labelled nodes with their place in the archives: `python scripts/tarindex.py`.
+- `work/rep/cols.json`, the names of the 64 sensor statistics: a copy of `results/replay_cols.json`.
+
+One archive also holds node 388, which we used for exploration and leave out. The scripts for prediction and for the graph model do not remove it themselves. Run them through `no388.py`, for example `python scripts/no388.py scripts/antic_full.py 19` or `python scripts/no388.py scripts/graafe.py 19`.
+
+The week rule uses finished jobs of the whole week. It selects the weeks of the study in hindsight; `test_no_future.py` keeps this selection fixed and checks only that nothing after a slot changes whether the slot can raise an alert. `replay_weeks.py` repeats the replay with every week and with a rule that looks only at the week before; `replay3v.py` and `replay_live.py` also drop the mask that looks ahead.
 
 ## Data sources
 | Data | Address |

@@ -39,6 +39,7 @@ f = f[(f.e // 900 - t0 >= 0) & (f.e // 900 - t0 < T)]
 g = J[(J.state != "NODE_FAIL") & (J.e - J.a >= 60)]
 st = {n: np.sort(h.a.values) for n, h in g.groupby("i")}
 bad = np.zeros((len(N), T), bool)
+unk = np.zeros((len(N), T), bool)  # no job for more than seven days after a failure, or none seen: state unknown
 ev = []
 for n, e in zip(f.i.values, f.e.values):
     a = st.get(n, np.array([]))
@@ -46,10 +47,13 @@ for n, e in zip(f.i.values, f.e.values):
     x = a[k] if k < len(a) else 1 << 60
     if x - e <= 7 * 86400:
         bad[n, e // 900 - t0 + 1 : max(e // 900 - t0 + 2, x // 900 - t0)] = 1
+    else:
+        unk[n, e // 900 - t0 + 1 : min(T, x // 900 - t0)] = 1
     sh = len(set(f.i.values[abs(f.e.values - e) <= 900])) >= 0.1 * 338
     ev.append((n, e // 900 - t0, x - e, sh))
 ev = np.array(ev, float)
-np.savez("work/lisa_lab.npz", busy=busy, bad=bad, ev=ev, t0=t0, N=np.array(N))
+unk &= ~bad
+np.savez("work/lisa_lab.npz", busy=busy, bad=bad, unk=unk, ev=ev, t0=t0, N=np.array(N))
 if __name__ == "__main__":
     d = pd.to_datetime((ev[:, 1] + t0) * 900, unit="s")
     print(len(ev), pd.Series(d.date).value_counts().sort_index().to_string())
@@ -58,6 +62,12 @@ if __name__ == "__main__":
         "unshared",
         len(u),
         pd.Series(pd.to_datetime((u[:, 1] + t0) * 900, unit="s").strftime("%Y-%m")).value_counts().to_dict(),
+    )
+    long = ev[ev[:, 2] > 7 * 86400]
+    print("waits over seven days", len(long), "no later job", int((long[:, 2] > 1e12).sum()), "unknown jobless slots", int((unk & ~busy).sum()))
+    json.dump(
+        dict(failures=len(ev), waits_over_seven_days=len(long), no_later_job=int((long[:, 2] > 1e12).sum()), unknown_jobless_slots=int((unk & ~busy).sum())),
+        open("results/lisa_labels.json", "w"),
     )
     B = bad & ~busy
     m = pd.to_datetime((np.arange(T) + t0) * 900, unit="s").strftime("%Y-%m")

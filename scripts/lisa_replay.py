@@ -35,7 +35,7 @@ def past(a, w):
     return c[:, slot + 1] - c[:, np.maximum(slot + 1 - w, 0)]
 
 
-down = fail | bad
+down = fail | bad | lab["unk"]  # also the slots whose state is unknown because no job followed for a week
 clean = past(down, 24) == 0
 clean[:, :23] = False
 start = np.zeros((N, T), bool)

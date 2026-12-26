@@ -6,9 +6,16 @@ from sklearn.decomposition import PCA
 from sklearn.metrics import roc_auc_score as auc
 
 split = sys.argv[1]
+# what to do with a failed node that gets no job for more than seven days: "first" leaves it in the normal class (an error of the
+# first version, kept for comparison), "unknown" leaves it out of both classes, "down" counts it as unavailable
+rule = sys.argv[2] if len(sys.argv) > 2 else "unknown"
+tag = split if rule == "first" else f"{split}_{rule}"
 L = np.load("work/lisa_lab.npz")
 busy, bad, ev, t0, N = L["busy"], L["bad"], L["ev"], int(L["t0"]), list(L["N"])
 T = busy.shape[1]
+unk = L["unk"] if rule == "unknown" else np.zeros_like(bad)
+if rule == "down":
+    bad = bad | L["unk"]
 ix = {n: i for i, n in enumerate(N)}
 D = pd.concat([pd.read_parquet(f) for f in glob.glob("work/lisaf/*.parquet")], ignore_index=True)
 D = D.groupby(["node", "t"], as_index=False).mean()
@@ -37,7 +44,7 @@ for j, c in enumerate(F):
         X[..., j] = np.log1p(np.clip(X[..., j], 0, None))
 use = life.sum(1) > 96
 U = bad & life & ~busy
-norm = life & ~bad
+norm = life & ~bad & ~unk
 # failures shared with at least 10% of nodes: drop the slots in which a tenth of nodes is unavailable
 shs = (U.sum(0) / life.sum(0).clip(1)) >= 0.1
 on = np.zeros((len(N), T), bool)
@@ -55,6 +62,7 @@ def ahead(a, h=4):
 
 
 Y1 = ahead(bad)
+open1 = unk | (ahead(unk) & ~Y1)  # no answer for the hour ahead
 YS = ahead(on & osh)
 day = (ar + t0) // 96
 wk = (ar + t0 - 3 * 0) // 672
@@ -72,12 +80,15 @@ S = {k: np.full((len(N), T), np.nan, "f4") for k in ("power", "z", "pca", "fores
 FO = np.full(T, -1)
 rng = np.random.default_rng(0)
 imp = np.zeros(len(F) + 1)
+fb = []
 for q, (tr, te) in enumerate(folds):
     trn = norm & tr[None]
+    few = np.zeros(len(N), bool)
     Z = np.zeros_like(X)
     for n in np.nonzero(use)[0]:
         g = X[n][trn[n]]
         if len(g) < 96:
+            few[n] = 1
             g = X[n][life[n] & tr] if (life[n] & tr).sum() >= 96 else X[n]
         m = np.nanmedian(g, 0)
         s = np.nanstd(g, 0)
@@ -86,9 +97,12 @@ for q, (tr, te) in enumerate(folds):
         Z[n] = np.clip(np.where(np.isnan(X[n]), 0, (X[n] - m) / s), -10, 10)
     ms = (miss & life)[..., None].astype("f4")
     G = np.concatenate([Z, ms], -1)
-    A = life & te[None] & use[:, None]
+    print("nodes with fewer than 96 normal training slots", int(few.sum()), flush=True)
+    fb.append(int(few.sum()))
+    ok = use if rule == "first" else use & ~few
+    A = life & te[None] & ok[:, None]
     FO[te] = q
-    TR = life & tr[None] & use[:, None]
+    TR = life & tr[None] & ok[:, None] & ~unk
     S["power"][A] = np.where(miss[A], 1e3, -Z[A][:, pw])
     S["z"][A] = np.where(miss[A], 1e3, np.abs(Z[A]).mean(1))
     a, b = np.nonzero(norm & TR & ~miss)
@@ -114,15 +128,17 @@ for q, (tr, te) in enumerate(folds):
     r = fit(U, TR & (U | norm))
     S["forest"][A] = r.predict_proba(G[A])[:, 1]
     imp += r.feature_importances_ / len(folds)
-    r = fit(Y1, TR)
+    r = fit(Y1, TR & ~open1)
     S["ahead"][A] = r.predict_proba(G[A])[:, 1]
     print(q, int(U[:, te].sum()), flush=True)
-np.savez_compressed(f"work/lisa_full_{split}.npz", **S)
+np.savez_compressed(f"work/lisa_full_{tag}.npz", **S)
 R = {
     "split": split,
     "folds": len(folds),
     "nodes": int(use.sum()),
     "features": len(F),
+    "rule": rule,
+    "few_training_slots": fb,
     "top": [((F + ["missing"])[j], round(float(imp[j]), 3)) for j in np.argsort(-imp)[:6]],
 }
 ud = np.unique(day)
@@ -186,9 +202,10 @@ with np.errstate(all="ignore"):
         ):
             R[k + "_" + v] = ev_(S[k], U, M)
             print(k, v, R[k + "_" + v], flush=True)
+    life &= ~open1
     cur = life & ~bad
     for v, M in (("all", life), ("normal_now", cur), ("busy", cur & busy), ("busy_unshared", cur & busy & ~YS)):
         R["ahead_" + v] = ev_(S["ahead"], Y1, M)
         print("ahead", v, R["ahead_" + v], flush=True)
-json.dump(R, open(f"work/lisa_full_{split}.json", "w"), indent=1)
+json.dump(R, open(f"work/lisa_full_{tag}.json", "w"), indent=1)
 print(R["top"])

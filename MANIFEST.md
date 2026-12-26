@@ -57,6 +57,11 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Two-hour rule | dur2h.py | dur2h.json | scripts/months, data/nagios |
 | Judgement of 30 events against flags | eye_compare.py | eye_judge1.json, eye_compare.json | eye_key.json |
 | Replay with sensor extremes | replay_x1.py to replay_x4.py, replay_xchance.py | replay_xmain.json, replay_chance_xmain.json, replay_x_days.json | public release |
+| Checks after the last review: pair weights, same job status for all scores | pair_weights.py, same_status_all.py | pair_weights.json, same_status_all.json | results/, public release |
+| Replay without looking ahead | replay3v.py, replay_live.py | replay_live.json | public release |
+| Intervals by weeks in the prediction table | antic_week.py, antic_week_ci.py | antic_week_ci.json | public release |
+| Lisa with other label rules | lisa_lab.py, lisa_full.py (first, unknown, down) | lisa_full_oct_first.json, lisa_full_week_first.json, lisa_full_oct_down.json, lisa_labels.json | Zenodo 13685426 |
+| Example from raw records to the label | example/run_example.py | example/expected.json | excerpts in example/ |
 | Checks after the read-through | readthrough_a.py, readthrough_b.py, readthrough_c.py | readthrough_a.json, readthrough_b.json, readthrough_c.json | public release |
 
 Scripts that are in no row are helper modules imported by the listed ones, steps between two listed ones, or earlier exploration that is kept so that the log can be followed.
