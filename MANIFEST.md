@@ -24,7 +24,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Adastra, CC-IN2P3, GWDG | adastra5.py, in2p3.py, gwdg.py | same names, .json | Zenodo 21834931, 18668107; GWDG release |
 | Table 5, graph model | graafe.py, no388.py | graafe.jsonl | Zenodo 7541722 |
 | Graph model on a real clock | graafe_t2.py | graafe_t.jsonl | same |
-| Prediction (appendix table) | antic_full.py, antic_job.py | antic_full.jsonl, antic_job.json | same |
+| Prediction (Table S2 of Online Resource 1) | antic_full.py, antic_job.py | antic_full.jsonl, antic_job.json | same |
 | Alert replay (Tables 6 and 7) | replay_lib.py, replay1.py, replay2.py, replay3.py, replay3u.py, replay5.py WINDOW s3 follow (rules in replay_core.py) | replay_main, _short, _long .json, folds_*.json, alerts_*.parquet | same |
 | Recomputed from caches | replay_from_cache.py, cells_from_cache.py | cache_main.npz, cache_pairs.npz (written by replay_cache.py, cells_cache.py) | none needed |
 | False alerts against events caught (figure) | replay_curve.py | curve_main.json | same |
@@ -38,7 +38,7 @@ All numbers in the text are macros in paper/numbers.tex, written by results.py f
 | Graph model, two more seeds | graafe_t3.py, replay_g7.py s1, replay_g7.py s2 | graafe_t_seeds.jsonl, replay_g_s1.json, replay_g_s2.json | same |
 | Other model settings in the replay | alt_models.py, replay_alt_train.py, replay_alt_score.py, replay5.py, altsum.py | alt.json | same |
 | Model setting chosen on the validation block | select_model.py, select_diff.py, altR_same.py | select.json, select_diff.json, altR_same.json | same |
-| Replay on Lisa (Appendix B) | lisa_lab.py, lisa_grid.py, lisa_replay.py | lisa_replay.json | Zenodo 13685426 |
+| Replay on Lisa (Section S2 of Online Resource 1) | lisa_lab.py, lisa_grid.py, lisa_replay.py | lisa_replay.json | Zenodo 13685426 |
 | Job occupancy rebuilt from the raw job tables with separate code | occupancy_check.py | compared with occ.npy | raw jobs |
 | Random seeds of the replay models | replay2s.py, replay3s.py, seed_split.py, seedsum.py | seeds.json | same |
 | Same alert times, nodes at random; events with the state unknown | fixed_time.py, fixed_time_alt.py | fixed_time.json, fixed_time_alt.json | none needed for the first script |

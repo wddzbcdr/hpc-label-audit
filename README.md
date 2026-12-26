@@ -50,7 +50,7 @@ The week rule uses finished jobs of the whole week. It selects the weeks of the 
 | Data | Address |
 |---|---|
 | Marconi100, 15-minute release | doi:10.5281/zenodo.7541722 |
-| Marconi100, raw months | gitlab.com/ecs-lab/exadata |
+| Marconi100, raw months | twelve Zenodo records, from doi:10.5281/zenodo.7588815 (20-03 to 20-12) to doi:10.5281/zenodo.7590583 (22-09); all are listed in doi:10.1038/s41597-023-02174-3; documentation at gitlab.com/ecs-lab/exadata |
 | SURF Lisa telemetry and jobs | doi:10.5281/zenodo.13685426, doi:10.5281/zenodo.12750561 |
 | Adastra jobs | doi:10.5281/zenodo.21834931 |
 | CC-IN2P3 jobs | doi:10.5281/zenodo.18668107 |
@@ -59,7 +59,7 @@ The week rule uses finished jobs of the whole week. It selects the weeks of the 
 GWDG incident data: see the paper. The files in `results/` are derived from these sources; cite the sources when you use them.
 
 ## Use of AI
-The code was written and run by an AI assistant (Claude, Anthropic) under the direction of the author.
+The author conceived and designed the study and defined the research questions and the most important checks. Under the author's direction, an AI assistant (Claude, Anthropic, via Claude Code) suggested some of the checks, drafted the code and ran it during development; the commits carry its co-author tag. The author read and ran the most important scripts, but not every script here. "Mock review" in `PLAN_LOG.md` means a review of a draft written by a friend of the author. Section 3 of the paper describes the use of AI in the study and the text.
 
 ## Licence
 Code: MIT (see `LICENSE`). Derived result files: CC BY 4.0, with credit to the data sources above.
