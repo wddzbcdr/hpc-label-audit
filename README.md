@@ -59,7 +59,7 @@ The week rule uses finished jobs of the whole week. It selects the weeks of the 
 GWDG incident data: see the paper. The files in `results/` are derived from these sources; cite the sources when you use them.
 
 ## Use of AI
-The author conceived and designed the study and defined the research questions and the most important checks. Under the author's direction, an AI assistant (Claude, Anthropic, via Claude Code) suggested some of the checks, drafted the code and ran it during development; the commits carry its co-author tag. The author read and ran the most important scripts, but not every script here. "Mock review" in `PLAN_LOG.md` means a review of a draft written by a friend of the author. Section 3 of the paper describes the use of AI in the study and the text.
+The author designed the study, set the evaluation criteria, reviewed key implementations and verified the figures and main results. At the author's direction, Claude (Anthropic) helped implement the analysis, ran some experiments and assisted with validation and plotting scripts. Some commits record this assistance through a co-author tag. The mock reviews mentioned in `PLAN_LOG.md` came from ChatGPT (OpenAI) and Claude. The author decided which suggestions to adopt and takes responsibility for the code and conclusions.
 
 ## Licence
 Code: MIT (see `LICENSE`). Derived result files: CC BY 4.0, with credit to the data sources above.
